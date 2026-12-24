@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Nod DaoLempoGiaiDo10Robot 1",
+    "x": 1870.073,
+    "y": 235.831,
+    "z": 9366.705,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DaoLempoGiaiDo10Robot 2",
+    "x": 1870.195,
+    "y": 235.573,
+    "z": 9342.562,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DaoLempoGiaiDo10Robot 3",
+    "x": 2070.879,
+    "y": 288.088,
+    "z": 9379.625,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DaoLempoGiaiDo10Robot 4",
+    "x": 1959.288,
+    "y": 253.699,
+    "z": 9455.936,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DaoLempoGiaiDo10Robot 5",
+    "x": 1944.258,
+    "y": 254.034,
+    "z": 9465.748,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DaoLempoGiaiDo10Robot 6",
+    "x": 1945.172,
+    "y": 252.128,
+    "z": 9464.44,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DaoLempoGiaiDo10Robot 7",
+    "x": 1969.743,
+    "y": 253.817,
+    "z": 9462.342,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DaoLempoGiaiDo10Robot 8",
+    "x": 1906.518,
+    "y": 235.772,
+    "z": 9309.005,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DaoLempoGiaiDo10Robot 9",
+    "x": 1909.709,
+    "y": 236.895,
+    "z": 9311.363,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DaoLempoGiaiDo10Robot 10",
+    "x": 1910.607,
+    "y": 237.347,
+    "z": 9313.238,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DaoLempoGiaiDo10Robot 11",
+    "x": 1699.782,
+    "y": 298.863,
+    "z": 9419.935,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DaoLempoGiaiDo10Robot 12",
+    "x": 1732.743,
+    "y": 269.426,
+    "z": 9367.37,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DaoLempoGiaiDo10Robot 13",
+    "x": 1729.24,
+    "y": 272.021,
+    "z": 9363.636,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DaoLempoGiaiDo10Robot 14",
+    "x": 1857.029,
+    "y": 238.962,
+    "z": 9354.99,
+    "delay_ms": 0
+  }
+]

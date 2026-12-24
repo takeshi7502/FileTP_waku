@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Snez FrostPeakPuzzle 1",
+    "x": 8482.717,
+    "y": 203.923,
+    "z": 7220.835,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakPuzzle 2",
+    "x": 8505.714,
+    "y": 224.421,
+    "z": 7094.737,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakPuzzle 3",
+    "x": 8504.274,
+    "y": 234.041,
+    "z": 7002.47,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakPuzzle 4",
+    "x": 8867.863,
+    "y": 237.866,
+    "z": 6893.114,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakPuzzle 5",
+    "x": 8372.134,
+    "y": 320.003,
+    "z": 6629.607,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakPuzzle 6",
+    "x": 7923.516,
+    "y": 200.213,
+    "z": 6632.192,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakPuzzle 7",
+    "x": 8320.519,
+    "y": 487.362,
+    "z": 6245.611,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakPuzzle 8",
+    "x": 8317.461,
+    "y": 487.362,
+    "z": 6223.853,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakPuzzle 9",
+    "x": 8289.128,
+    "y": 490.357,
+    "z": 6193.507,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakPuzzle 10",
+    "x": 8241.153,
+    "y": 490.376,
+    "z": 6205.611,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakPuzzle 11",
+    "x": 8331.706,
+    "y": 524.403,
+    "z": 6165.26,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakPuzzle 12",
+    "x": 8669.208,
+    "y": 243.886,
+    "z": 6033.002,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakPuzzle 13",
+    "x": 9093.808,
+    "y": 269.607,
+    "z": 6129.139,
+    "delay_ms": 0
+  }
+]

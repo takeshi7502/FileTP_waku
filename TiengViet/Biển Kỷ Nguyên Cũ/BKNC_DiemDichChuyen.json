@@ -1,0 +1,107 @@
+[
+  {
+    "name": "BKNC DiemDichChuyen 1",
+    "x": 1417.578,
+    "y": 825.779,
+    "z": 4847.847,
+    "delay_ms": 0
+  },
+  {
+    "name": "BKNC DiemDichChuyen 2",
+    "x": 1477.824,
+    "y": 610.779,
+    "z": 4547.437,
+    "delay_ms": 0
+  },
+  {
+    "name": "BKNC DiemDichChuyen 3",
+    "x": 1549.342,
+    "y": 675.911,
+    "z": 4525.375,
+    "delay_ms": 0
+  },
+  {
+    "name": "BKNC DiemDichChuyen 4",
+    "x": 1668.695,
+    "y": 550.645,
+    "z": 4495.09,
+    "delay_ms": 0
+  },
+  {
+    "name": "BKNC DiemDichChuyen 5",
+    "x": 1573.038,
+    "y": 573.134,
+    "z": 4379.785,
+    "delay_ms": 0
+  },
+  {
+    "name": "BKNC DiemDichChuyen 6",
+    "x": 1355.812,
+    "y": 607.797,
+    "z": 4742.229,
+    "delay_ms": 0
+  },
+  {
+    "name": "BKNC DiemDichChuyen 7",
+    "x": 1767.568,
+    "y": 576.897,
+    "z": 4656.876,
+    "delay_ms": 0
+  },
+  {
+    "name": "BKNC DiemDichChuyen 8",
+    "x": 1335.016,
+    "y": 131.953,
+    "z": 4006.486,
+    "delay_ms": 0
+  },
+  {
+    "name": "BKNC DiemDichChuyen 9",
+    "x": 1361.483,
+    "y": 223.45,
+    "z": 3835.71,
+    "delay_ms": 0
+  },
+  {
+    "name": "BKNC DiemDichChuyen 10",
+    "x": 1460.074,
+    "y": 254.083,
+    "z": 3777.359,
+    "delay_ms": 0
+  },
+  {
+    "name": "BKNC DiemDichChuyen 11",
+    "x": 1541.394,
+    "y": 346.711,
+    "z": 3638.06,
+    "delay_ms": 0
+  },
+  {
+    "name": "BKNC DiemDichChuyen 12",
+    "x": 1354.508,
+    "y": 339.565,
+    "z": 3506.849,
+    "delay_ms": 0
+  },
+  {
+    "name": "BKNC DiemDichChuyen 13",
+    "x": 1378.456,
+    "y": 240.102,
+    "z": 3538.448,
+    "delay_ms": 0
+  },
+  {
+    "name": "BKNC DiemDichChuyen 14",
+    "x": 1607.798,
+    "y": 160.787,
+    "z": 3975.212,
+    "delay_ms": 0
+  },
+  {
+    "name": "BKNC DiemDichChuyen 15",
+    "x": 1424.782,
+    "y": 178.802,
+    "z": 4057.224,
+    "delay_ms": 0
+  }
+]

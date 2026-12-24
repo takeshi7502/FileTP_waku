@@ -1,0 +1,100 @@
+[
+  {
+    "name": "SN NguyetThanDong 1",
+    "x": 1150.095,
+    "y": 144.234,
+    "z": -238.42,
+    "delay_ms": 0
+  },
+  {
+    "name": "SN NguyetThanDong 2",
+    "x": 1160.452,
+    "y": 95.68,
+    "z": -42.251,
+    "delay_ms": 0
+  },
+  {
+    "name": "SN NguyetThanDong 3",
+    "x": 1090.246,
+    "y": 151.18,
+    "z": 41.429,
+    "delay_ms": 0
+  },
+  {
+    "name": "SN NguyetThanDong 4",
+    "x": 1083.127,
+    "y": 122.5,
+    "z": 202.862,
+    "delay_ms": 0
+  },
+  {
+    "name": "SN NguyetThanDong 5",
+    "x": 569.924,
+    "y": 65.825,
+    "z": 532.605,
+    "delay_ms": 0
+  },
+  {
+    "name": "SN NguyetThanDong 6",
+    "x": 635.588,
+    "y": 77.284,
+    "z": 401.055,
+    "delay_ms": 0
+  },
+  {
+    "name": "SN NguyetThanDong 7",
+    "x": 600.104,
+    "y": 95.131,
+    "z": 313.863,
+    "delay_ms": 0
+  },
+  {
+    "name": "SN NguyetThanDong 8",
+    "x": 615.349,
+    "y": 11.218,
+    "z": -23.709,
+    "delay_ms": 0
+  },
+  {
+    "name": "SN NguyetThanDong 9",
+    "x": 653.364,
+    "y": 8.495,
+    "z": -98.776,
+    "delay_ms": 0
+  },
+  {
+    "name": "SN NguyetThanDong 10",
+    "x": 1645.842,
+    "y": 91.229,
+    "z": 589.937,
+    "delay_ms": 0
+  },
+  {
+    "name": "SN NguyetThanDong 11",
+    "x": 2115.128,
+    "y": 58.158,
+    "z": 283.886,
+    "delay_ms": 0
+  },
+  {
+    "name": "SN NguyetThanDong 12",
+    "x": 2286.881,
+    "y": 184.74,
+    "z": -14.313,
+    "delay_ms": 0
+  },
+  {
+    "name": "SN NguyetThanDong 13",
+    "x": 2340.564,
+    "y": 66.645,
+    "z": 98.088,
+    "delay_ms": 0
+  },
+  {
+    "name": "SN NguyetThanDong 14",
+    "x": 2676.844,
+    "y": 90.896,
+    "z": 458.8,
+    "delay_ms": 0
+  }
+]

@@ -1,0 +1,1703 @@
+[
+  {
+    "name": "Mob Whopperflower 1",
+    "x": 1615.111,
+    "y": 204.619,
+    "z": -2690.579,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 2",
+    "x": 1495.435,
+    "y": 310.625,
+    "z": -1948.338,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 3",
+    "x": 1302.87,
+    "y": 302.778,
+    "z": -1745.718,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 4",
+    "x": 1309.885,
+    "y": 271.487,
+    "z": -1585.821,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 5",
+    "x": 1380.615,
+    "y": 318.967,
+    "z": -1319.711,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 6",
+    "x": 1295.837,
+    "y": 272.134,
+    "z": -1155.757,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 7",
+    "x": 1207.115,
+    "y": 312.409,
+    "z": -1077.491,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 8",
+    "x": 1344.633,
+    "y": 292.786,
+    "z": -925.027,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 9",
+    "x": 1322.948,
+    "y": 357.329,
+    "z": -926.585,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 10",
+    "x": 1338.68,
+    "y": 354.908,
+    "z": -881.991,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 11",
+    "x": 1427.828,
+    "y": 337.068,
+    "z": -910.511,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 12",
+    "x": 1363.509,
+    "y": 295.209,
+    "z": -1037.331,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 13",
+    "x": 1361.439,
+    "y": 291.953,
+    "z": -1013.887,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 14",
+    "x": 1417.833,
+    "y": 270.08,
+    "z": -1124.882,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 15",
+    "x": 1549.466,
+    "y": 297.804,
+    "z": -1222.255,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 16",
+    "x": 1628.385,
+    "y": 282.153,
+    "z": -1160.818,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 17",
+    "x": 1729.716,
+    "y": 274.864,
+    "z": -1046.451,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 18",
+    "x": 1757.563,
+    "y": 255.209,
+    "z": -1195.636,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 19",
+    "x": 1827.469,
+    "y": 195.762,
+    "z": -1536.2,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 20",
+    "x": 2007.274,
+    "y": 200.339,
+    "z": -1621.207,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 21",
+    "x": 2048.245,
+    "y": 225.25,
+    "z": -1581.644,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 22",
+    "x": 2095.793,
+    "y": 222.723,
+    "z": -1624.486,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 23",
+    "x": 2536.508,
+    "y": 255.294,
+    "z": -1576.74,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 24",
+    "x": 2746.038,
+    "y": 260.034,
+    "z": -1653.887,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 25",
+    "x": 2868.347,
+    "y": 273.847,
+    "z": -1599.133,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 26",
+    "x": 2916.52,
+    "y": 258.745,
+    "z": -1411.662,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 27",
+    "x": 2808.095,
+    "y": 271.002,
+    "z": -1193.51,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 28",
+    "x": 2555.165,
+    "y": 256.742,
+    "z": -422.613,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 29",
+    "x": 2897.133,
+    "y": 212.032,
+    "z": 55.651,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 30",
+    "x": 2534.756,
+    "y": 183.792,
+    "z": 380.726,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 31",
+    "x": 2494.036,
+    "y": 262.413,
+    "z": -289.572,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 32",
+    "x": 1736.214,
+    "y": 256.134,
+    "z": -982.728,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 33",
+    "x": 1579.352,
+    "y": 268.552,
+    "z": -945.071,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 34",
+    "x": 1665.845,
+    "y": 293.775,
+    "z": -895.935,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 35",
+    "x": 1836.735,
+    "y": 234.298,
+    "z": -898.351,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 36",
+    "x": 1801.058,
+    "y": 243.619,
+    "z": -721.597,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 37",
+    "x": 1818.026,
+    "y": 244.068,
+    "z": -535.78,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 38",
+    "x": 1812.38,
+    "y": 244.382,
+    "z": -519.881,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 39",
+    "x": 1690.65,
+    "y": 207.223,
+    "z": -224.521,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 40",
+    "x": 1566.118,
+    "y": 242.715,
+    "z": -108.706,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 41",
+    "x": 1487.341,
+    "y": 262.805,
+    "z": -110.165,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 42",
+    "x": 1657.369,
+    "y": 201.169,
+    "z": 107.484,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 43",
+    "x": 1755.144,
+    "y": 218.088,
+    "z": 852.943,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 44",
+    "x": 1439.876,
+    "y": 224.664,
+    "z": 1166.356,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 45",
+    "x": 1537.795,
+    "y": 223.878,
+    "z": 1220.538,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 46",
+    "x": 1564.393,
+    "y": 228.47,
+    "z": 1269.934,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 47",
+    "x": 1386.179,
+    "y": 270.071,
+    "z": 1555.338,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 48",
+    "x": 1363.203,
+    "y": 235.634,
+    "z": 1186.127,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 49",
+    "x": 1198.898,
+    "y": 255.808,
+    "z": 1235.262,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 50",
+    "x": 1088.877,
+    "y": 311.807,
+    "z": 1273.272,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 51",
+    "x": 1046.631,
+    "y": 317.452,
+    "z": 1404.038,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 52",
+    "x": 990.03,
+    "y": 345.757,
+    "z": 1497.28,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 53",
+    "x": 874.197,
+    "y": 261.586,
+    "z": 1603.543,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 54",
+    "x": 964.658,
+    "y": 232.374,
+    "z": 1697.093,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 55",
+    "x": 729.646,
+    "y": 424.842,
+    "z": 1809.879,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 56",
+    "x": 677.278,
+    "y": 243.758,
+    "z": 1583.779,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 57",
+    "x": 556.617,
+    "y": 249.529,
+    "z": 1525.291,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 58",
+    "x": 625.233,
+    "y": 294.329,
+    "z": 1418.2,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 59",
+    "x": 781.246,
+    "y": 277.006,
+    "z": 1366.443,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 60",
+    "x": 463.305,
+    "y": 332.124,
+    "z": 1481.547,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 61",
+    "x": 296.532,
+    "y": 297.372,
+    "z": 1794.392,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 62",
+    "x": 189.494,
+    "y": 377.651,
+    "z": 1928.629,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 63",
+    "x": 160.071,
+    "y": 384.821,
+    "z": 2138.312,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 64",
+    "x": -40.321,
+    "y": 365.586,
+    "z": 2019.452,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 65",
+    "x": -187.219,
+    "y": 339.151,
+    "z": 1849.027,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 66",
+    "x": -320.388,
+    "y": 275.714,
+    "z": 2167.126,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 67",
+    "x": -396.153,
+    "y": 210.725,
+    "z": 2376.684,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 68",
+    "x": -260.69,
+    "y": 201.0,
+    "z": 2707.276,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 69",
+    "x": -201.37,
+    "y": 201.148,
+    "z": 2725.05,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 70",
+    "x": 73.016,
+    "y": 245.891,
+    "z": 2494.134,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 71",
+    "x": 194.407,
+    "y": 300.034,
+    "z": 2509.492,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 72",
+    "x": 143.228,
+    "y": 260.595,
+    "z": 2891.396,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 73",
+    "x": -269.699,
+    "y": 224.23,
+    "z": 3019.88,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 74",
+    "x": -222.555,
+    "y": 277.798,
+    "z": 3278.054,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 75",
+    "x": -227.368,
+    "y": 274.762,
+    "z": 3332.171,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 76",
+    "x": -193.971,
+    "y": 260.404,
+    "z": 3451.939,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 77",
+    "x": -227.409,
+    "y": 237.633,
+    "z": 3493.711,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 78",
+    "x": -167.254,
+    "y": 249.336,
+    "z": 3556.058,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 79",
+    "x": -505.731,
+    "y": 200.948,
+    "z": 3788.083,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 80",
+    "x": -694.846,
+    "y": 222.682,
+    "z": 3638.147,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 81",
+    "x": -862.243,
+    "y": 179.665,
+    "z": 3766.22,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 82",
+    "x": -168.483,
+    "y": -46.777,
+    "z": 4834.816,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 83",
+    "x": -1028.843,
+    "y": 18.185,
+    "z": 4740.434,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 84",
+    "x": -1041.928,
+    "y": 8.503,
+    "z": 4723.184,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 85",
+    "x": -2251.319,
+    "y": 227.749,
+    "z": 4488.799,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 86",
+    "x": -1658.056,
+    "y": 292.464,
+    "z": 3799.052,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 87",
+    "x": -1964.189,
+    "y": 376.726,
+    "z": 3490.672,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 88",
+    "x": -1769.97,
+    "y": 147.209,
+    "z": 3511.331,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 89",
+    "x": -1007.553,
+    "y": 184.897,
+    "z": 3594.761,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 90",
+    "x": -729.853,
+    "y": 240.833,
+    "z": 3460.592,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 91",
+    "x": -777.085,
+    "y": 286.522,
+    "z": 3350.612,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 92",
+    "x": -856.39,
+    "y": 231.102,
+    "z": 2893.07,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 93",
+    "x": -697.648,
+    "y": 201.0,
+    "z": 2925.301,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 94",
+    "x": -644.22,
+    "y": 163.144,
+    "z": 2730.337,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 95",
+    "x": -977.72,
+    "y": 208.5,
+    "z": 2742.71,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 96",
+    "x": -914.7,
+    "y": 213.995,
+    "z": 2643.542,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 97",
+    "x": -1070.029,
+    "y": 221.791,
+    "z": 2325.164,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 98",
+    "x": -1595.404,
+    "y": 93.51,
+    "z": 2186.062,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 99",
+    "x": -1565.39,
+    "y": 117.823,
+    "z": 2139.375,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 100",
+    "x": -1638.85,
+    "y": 455.541,
+    "z": 2104.803,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 101",
+    "x": -1488.439,
+    "y": 356.792,
+    "z": 2052.808,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 102",
+    "x": -1390.632,
+    "y": 336.618,
+    "z": 2086.454,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 103",
+    "x": -608.273,
+    "y": 286.24,
+    "z": 2229.292,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 104",
+    "x": -560.844,
+    "y": 257.729,
+    "z": 2022.173,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 105",
+    "x": -862.478,
+    "y": 213.507,
+    "z": 1847.399,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 106",
+    "x": -876.157,
+    "y": 139.462,
+    "z": 1722.585,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 107",
+    "x": -828.392,
+    "y": 155.575,
+    "z": 1632.929,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 108",
+    "x": -835.425,
+    "y": 191.208,
+    "z": 1589.448,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 109",
+    "x": -846.227,
+    "y": 189.821,
+    "z": 1554.217,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 110",
+    "x": -673.58,
+    "y": 136.581,
+    "z": 1638.161,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 111",
+    "x": -547.008,
+    "y": 226.235,
+    "z": 1291.764,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 112",
+    "x": -763.433,
+    "y": 213.765,
+    "z": 1341.805,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 113",
+    "x": -956.979,
+    "y": 199.228,
+    "z": 899.272,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 114",
+    "x": -589.6,
+    "y": 211.652,
+    "z": 902.435,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 115",
+    "x": -581.204,
+    "y": 167.509,
+    "z": 1069.881,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 116",
+    "x": -209.583,
+    "y": 274.974,
+    "z": 1310.23,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 117",
+    "x": 218.195,
+    "y": 187.603,
+    "z": 1296.495,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 118",
+    "x": 45.804,
+    "y": 233.628,
+    "z": 1114.421,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 119",
+    "x": 29.933,
+    "y": 236.956,
+    "z": 1114.213,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 120",
+    "x": 40.243,
+    "y": 234.474,
+    "z": 1096.332,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 121",
+    "x": 99.003,
+    "y": 260.212,
+    "z": 973.51,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 122",
+    "x": 179.516,
+    "y": 250.353,
+    "z": 962.912,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 123",
+    "x": 287.562,
+    "y": 220.414,
+    "z": 906.132,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 124",
+    "x": 205.145,
+    "y": 208.214,
+    "z": 883.683,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 125",
+    "x": 195.655,
+    "y": 208.173,
+    "z": 862.746,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 126",
+    "x": 72.389,
+    "y": 234.047,
+    "z": 844.024,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 127",
+    "x": 3.522,
+    "y": 256.133,
+    "z": 756.484,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 128",
+    "x": -363.709,
+    "y": 271.166,
+    "z": 587.085,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 129",
+    "x": -347.142,
+    "y": 271.536,
+    "z": 580.894,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 130",
+    "x": 181.186,
+    "y": 223.608,
+    "z": 321.524,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 131",
+    "x": 148.268,
+    "y": 240.672,
+    "z": 144.245,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 132",
+    "x": -157.075,
+    "y": 253.797,
+    "z": -28.054,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 133",
+    "x": 146.225,
+    "y": 200.782,
+    "z": -55.92,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 134",
+    "x": 264.485,
+    "y": 201.575,
+    "z": -5.202,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 135",
+    "x": 344.827,
+    "y": 201.339,
+    "z": 49.705,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 136",
+    "x": 391.502,
+    "y": 201.154,
+    "z": -311.019,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 137",
+    "x": 415.474,
+    "y": 201.266,
+    "z": -373.799,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 138",
+    "x": 531.531,
+    "y": 201.467,
+    "z": -285.063,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 139",
+    "x": 610.677,
+    "y": 311.769,
+    "z": -291.38,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 140",
+    "x": 642.641,
+    "y": 273.925,
+    "z": -179.311,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 141",
+    "x": 600.951,
+    "y": 201.0,
+    "z": -64.108,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 142",
+    "x": 550.568,
+    "y": 210.784,
+    "z": 454.842,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 143",
+    "x": 655.919,
+    "y": 206.012,
+    "z": 633.873,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 144",
+    "x": 595.903,
+    "y": 230.279,
+    "z": 760.911,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 145",
+    "x": 437.02,
+    "y": 181.631,
+    "z": 861.897,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 146",
+    "x": 541.504,
+    "y": 182.634,
+    "z": 1159.35,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 147",
+    "x": 545.389,
+    "y": 191.898,
+    "z": 1019.601,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 148",
+    "x": 986.602,
+    "y": 269.124,
+    "z": 1076.778,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 149",
+    "x": 1184.08,
+    "y": 228.528,
+    "z": 1006.632,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 150",
+    "x": 1313.166,
+    "y": 201.98,
+    "z": 1035.708,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 151",
+    "x": 1238.283,
+    "y": 201.7,
+    "z": 902.1,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 152",
+    "x": 1064.559,
+    "y": 201.921,
+    "z": 753.386,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 153",
+    "x": 989.955,
+    "y": 225.072,
+    "z": 715.358,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 154",
+    "x": 1084.221,
+    "y": 201.009,
+    "z": 712.663,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 155",
+    "x": 1331.199,
+    "y": 201.762,
+    "z": 557.663,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 156",
+    "x": 1516.973,
+    "y": 241.958,
+    "z": 475.822,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 157",
+    "x": 1727.376,
+    "y": 232.763,
+    "z": 10.994,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 158",
+    "x": 2101.461,
+    "y": 275.684,
+    "z": -200.018,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 159",
+    "x": 2196.391,
+    "y": 280.214,
+    "z": -212.595,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 160",
+    "x": 1590.952,
+    "y": 243.149,
+    "z": -273.216,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 161",
+    "x": 1496.5,
+    "y": 268.356,
+    "z": -744.668,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 162",
+    "x": 1441.149,
+    "y": 273.756,
+    "z": -657.894,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 163",
+    "x": 1250.011,
+    "y": 270.603,
+    "z": -418.463,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 164",
+    "x": 941.522,
+    "y": 290.014,
+    "z": -395.225,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 165",
+    "x": 994.791,
+    "y": 305.27,
+    "z": -463.917,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 166",
+    "x": 991.789,
+    "y": 345.4,
+    "z": -558.317,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 167",
+    "x": 919.302,
+    "y": 340.889,
+    "z": -624.455,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 168",
+    "x": 914.5,
+    "y": 358.698,
+    "z": -661.201,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 169",
+    "x": 913.788,
+    "y": 383.051,
+    "z": -713.742,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 170",
+    "x": 1085.417,
+    "y": 411.412,
+    "z": -708.851,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 171",
+    "x": 1159.006,
+    "y": 401.153,
+    "z": -714.565,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 172",
+    "x": 935.59,
+    "y": 418.184,
+    "z": -829.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 173",
+    "x": 1004.1,
+    "y": 368.087,
+    "z": -939.472,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 174",
+    "x": 874.706,
+    "y": 293.127,
+    "z": -981.79,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 175",
+    "x": 840.928,
+    "y": 295.186,
+    "z": -975.502,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 176",
+    "x": 677.883,
+    "y": 205.131,
+    "z": -999.825,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 177",
+    "x": 658.763,
+    "y": 204.2,
+    "z": -929.659,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 178",
+    "x": 779.428,
+    "y": 201.987,
+    "z": -1303.418,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 179",
+    "x": -46.78,
+    "y": 203.416,
+    "z": -642.116,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 180",
+    "x": -144.859,
+    "y": 201.344,
+    "z": -544.714,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 181",
+    "x": -402.191,
+    "y": 201.614,
+    "z": -725.91,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 182",
+    "x": -297.802,
+    "y": 244.65,
+    "z": -973.37,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 183",
+    "x": -3573.512,
+    "y": 206.782,
+    "z": -609.957,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 184",
+    "x": -3560.016,
+    "y": 215.573,
+    "z": -657.343,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 185",
+    "x": -3562.694,
+    "y": 204.278,
+    "z": -730.579,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 186",
+    "x": -3588.403,
+    "y": 212.612,
+    "z": -939.832,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 187",
+    "x": -3745.494,
+    "y": 205.013,
+    "z": -1038.581,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 188",
+    "x": -3829.759,
+    "y": 201.602,
+    "z": -1274.284,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 189",
+    "x": -3981.36,
+    "y": 213.31,
+    "z": -1046.318,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 190",
+    "x": -4064.245,
+    "y": 215.148,
+    "z": -915.735,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 191",
+    "x": -4111.066,
+    "y": 201.123,
+    "z": -813.848,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 192",
+    "x": -4040.839,
+    "y": 216.25,
+    "z": -661.165,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 193",
+    "x": -3883.672,
+    "y": 129.073,
+    "z": -700.095,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 194",
+    "x": -3768.656,
+    "y": 133.156,
+    "z": -680.237,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 195",
+    "x": -3960.496,
+    "y": 208.206,
+    "z": -2083.21,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 196",
+    "x": -3939.431,
+    "y": 232.065,
+    "z": -2154.123,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 197",
+    "x": -3801.701,
+    "y": 281.86,
+    "z": -2409.14,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 198",
+    "x": -3613.571,
+    "y": 209.534,
+    "z": -2264.515,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 199",
+    "x": -3505.468,
+    "y": 218.888,
+    "z": -2222.863,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 200",
+    "x": -3581.463,
+    "y": 201.794,
+    "z": -2711.018,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 201",
+    "x": -3560.954,
+    "y": 201.216,
+    "z": -2725.029,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 202",
+    "x": -3498.543,
+    "y": 200.579,
+    "z": -2970.762,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 203",
+    "x": -3591.405,
+    "y": 225.996,
+    "z": -3044.844,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 204",
+    "x": -3578.066,
+    "y": 238.921,
+    "z": -3093.871,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 205",
+    "x": -3168.736,
+    "y": 202.418,
+    "z": -3213.786,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 206",
+    "x": -2787.977,
+    "y": 211.656,
+    "z": -4056.539,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 207",
+    "x": -2663.207,
+    "y": 211.289,
+    "z": -4161.27,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 208",
+    "x": -2546.368,
+    "y": 224.166,
+    "z": -4155.86,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 209",
+    "x": -2453.615,
+    "y": 200.887,
+    "z": -4646.738,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 210",
+    "x": -2497.644,
+    "y": 260.877,
+    "z": -4574.459,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 211",
+    "x": -2617.968,
+    "y": 358.485,
+    "z": -4462.852,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 212",
+    "x": -2829.428,
+    "y": 220.889,
+    "z": -4581.349,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 213",
+    "x": -2767.12,
+    "y": 238.196,
+    "z": -4397.424,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 214",
+    "x": -2859.52,
+    "y": 200.998,
+    "z": -4266.745,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 215",
+    "x": -2930.755,
+    "y": 204.047,
+    "z": -4213.059,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 216",
+    "x": -3473.592,
+    "y": 207.826,
+    "z": -3357.748,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 217",
+    "x": -3616.521,
+    "y": 240.664,
+    "z": -3233.182,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 218",
+    "x": -3633.618,
+    "y": 243.285,
+    "z": -3230.789,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 219",
+    "x": -3702.839,
+    "y": 294.589,
+    "z": -3102.526,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 220",
+    "x": -3717.58,
+    "y": 298.175,
+    "z": -3104.89,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 221",
+    "x": -3966.017,
+    "y": 255.959,
+    "z": -3152.673,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 222",
+    "x": -4167.952,
+    "y": 201.593,
+    "z": -3814.057,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 223",
+    "x": -4256.027,
+    "y": 211.79,
+    "z": -3898.448,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 224",
+    "x": -4255.213,
+    "y": 204.631,
+    "z": -4100.751,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 225",
+    "x": -4215.006,
+    "y": 204.393,
+    "z": -4477.666,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 226",
+    "x": -4323.399,
+    "y": 201.619,
+    "z": -4077.686,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 227",
+    "x": -4538.985,
+    "y": 210.293,
+    "z": -3798.911,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 228",
+    "x": -4542.75,
+    "y": 202.792,
+    "z": -4115.084,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 229",
+    "x": -5073.646,
+    "y": 206.305,
+    "z": -4286.762,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 230",
+    "x": -4775.799,
+    "y": 204.055,
+    "z": -3933.204,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 231",
+    "x": -4629.938,
+    "y": 201.572,
+    "z": -3720.316,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 232",
+    "x": -5007.114,
+    "y": 201.469,
+    "z": -2665.052,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 233",
+    "x": -5875.324,
+    "y": 201.0,
+    "z": -2583.126,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 234",
+    "x": -6036.223,
+    "y": 201.671,
+    "z": -2402.265,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 235",
+    "x": -6117.538,
+    "y": 202.438,
+    "z": -2543.277,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 236",
+    "x": -6084.894,
+    "y": 203.071,
+    "z": -2720.076,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 237",
+    "x": -6236.871,
+    "y": 247.215,
+    "z": -2748.713,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 238",
+    "x": -6061.876,
+    "y": 222.038,
+    "z": -2944.412,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 239",
+    "x": -6244.153,
+    "y": 203.905,
+    "z": -3090.18,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 240",
+    "x": -6131.276,
+    "y": 201.953,
+    "z": -3316.838,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 241",
+    "x": -6784.397,
+    "y": 201.468,
+    "z": -2666.304,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 242",
+    "x": -6495.357,
+    "y": 246.566,
+    "z": -2590.509,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Whopperflower 243",
+    "x": -6482.158,
+    "y": 217.408,
+    "z": -2443.005,
+    "delay_ms": 0
+  }
+]

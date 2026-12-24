@@ -1,0 +1,226 @@
+[
+  {
+    "name": "Snez FlamefeatherValleyChest 1",
+    "x": 9149.502,
+    "y": 187.161,
+    "z": 7795.765,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 2",
+    "x": 9153.478,
+    "y": 175.14,
+    "z": 7833.989,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 3",
+    "x": 9224.778,
+    "y": 178.079,
+    "z": 7914.027,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 4",
+    "x": 9182.66,
+    "y": 181.001,
+    "z": 8075.831,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 5",
+    "x": 9155.461,
+    "y": 145.079,
+    "z": 8157.746,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 6",
+    "x": 9049.428,
+    "y": 59.224,
+    "z": 8335.103,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 7",
+    "x": 9014.803,
+    "y": 94.645,
+    "z": 8301.674,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 8",
+    "x": 8984.464,
+    "y": 94.0,
+    "z": 8336.019,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 9",
+    "x": 9044.247,
+    "y": 56.722,
+    "z": 8402.379,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 10",
+    "x": 9120.457,
+    "y": 13.622,
+    "z": 8440.966,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 11",
+    "x": 9109.0,
+    "y": 5.584,
+    "z": 8443.458,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 12",
+    "x": 9089.381,
+    "y": -9.927,
+    "z": 8467.576,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 13",
+    "x": 9062.169,
+    "y": 5.707,
+    "z": 8472.79,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 14",
+    "x": 9082.256,
+    "y": -10.18,
+    "z": 8505.731,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 15",
+    "x": 9054.744,
+    "y": 9.582,
+    "z": 8437.098,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 16",
+    "x": 9026.884,
+    "y": 59.57,
+    "z": 8498.788,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 17",
+    "x": 8978.493,
+    "y": 54.794,
+    "z": 8546.628,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 18",
+    "x": 8956.972,
+    "y": 57.927,
+    "z": 8559.308,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 19",
+    "x": 8944.492,
+    "y": 41.455,
+    "z": 8500.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 20",
+    "x": 8959.954,
+    "y": 46.347,
+    "z": 8530.464,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 21",
+    "x": 8922.705,
+    "y": 48.44,
+    "z": 8458.996,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 22",
+    "x": 8924.799,
+    "y": 72.639,
+    "z": 8439.82,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 23",
+    "x": 8843.655,
+    "y": 41.035,
+    "z": 8530.822,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 24",
+    "x": 8824.198,
+    "y": 28.28,
+    "z": 8555.683,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 25",
+    "x": 8838.896,
+    "y": 35.442,
+    "z": 8579.373,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 26",
+    "x": 8775.767,
+    "y": 87.277,
+    "z": 8497.481,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 27",
+    "x": 8759.748,
+    "y": 87.311,
+    "z": 8509.146,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 28",
+    "x": 8766.962,
+    "y": 112.701,
+    "z": 8503.876,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 29",
+    "x": 8733.329,
+    "y": 111.466,
+    "z": 8506.778,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 30",
+    "x": 8715.744,
+    "y": 90.319,
+    "z": 8520.339,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 31",
+    "x": 8888.118,
+    "y": 46.621,
+    "z": 8569.382,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyChest 32",
+    "x": 8971.499,
+    "y": 93.168,
+    "z": 8295.808,
+    "delay_ms": 0
+  }
+]

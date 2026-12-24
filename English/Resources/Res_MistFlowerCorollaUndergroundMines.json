@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Res MistFlowerCorollaUndergroundMines 1",
+    "x": 841.909,
+    "y": 791.608,
+    "z": 603.843,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MistFlowerCorollaUndergroundMines 2",
+    "x": 799.335,
+    "y": 791.902,
+    "z": 602.841,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MistFlowerCorollaUndergroundMines 3",
+    "x": 748.469,
+    "y": 791.978,
+    "z": 674.883,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MistFlowerCorollaUndergroundMines 4",
+    "x": 495.628,
+    "y": 93.079,
+    "z": 1163.303,
+    "delay_ms": 0
+  }
+]

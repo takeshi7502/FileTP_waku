@@ -1,0 +1,1619 @@
+[
+  {
+    "name": "Res MintEnkanomiya 1",
+    "x": -389.225,
+    "y": 183.576,
+    "z": 1432.871,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 2",
+    "x": -368.183,
+    "y": 183.748,
+    "z": 1454.94,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 3",
+    "x": -354.117,
+    "y": 182.229,
+    "z": 1477.408,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 4",
+    "x": -373.373,
+    "y": 182.774,
+    "z": 1501.284,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 5",
+    "x": -325.821,
+    "y": 187.171,
+    "z": 1493.542,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 6",
+    "x": -316.588,
+    "y": 184.61,
+    "z": 1511.119,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 7",
+    "x": -253.661,
+    "y": 207.462,
+    "z": 1609.978,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 8",
+    "x": -220.914,
+    "y": 205.504,
+    "z": 1613.26,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 9",
+    "x": -196.013,
+    "y": 205.951,
+    "z": 1631.538,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 10",
+    "x": -149.249,
+    "y": 207.619,
+    "z": 1603.797,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 11",
+    "x": -179.541,
+    "y": 220.469,
+    "z": 1491.406,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 12",
+    "x": -164.561,
+    "y": 221.184,
+    "z": 1512.76,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 13",
+    "x": -140.798,
+    "y": 213.393,
+    "z": 1482.732,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 14",
+    "x": -87.145,
+    "y": 197.7,
+    "z": 1554.255,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 15",
+    "x": -44.106,
+    "y": 197.6,
+    "z": 1551.291,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 16",
+    "x": -43.696,
+    "y": 199.472,
+    "z": 1573.594,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 17",
+    "x": 14.476,
+    "y": 211.955,
+    "z": 1613.349,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 18",
+    "x": 50.251,
+    "y": 205.212,
+    "z": 1357.771,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 19",
+    "x": 121.068,
+    "y": 206.764,
+    "z": 1222.692,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 20",
+    "x": 110.853,
+    "y": 207.984,
+    "z": 1205.274,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 21",
+    "x": 308.244,
+    "y": 158.253,
+    "z": 931.29,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 22",
+    "x": 308.728,
+    "y": 156.923,
+    "z": 907.812,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 23",
+    "x": 288.83,
+    "y": 146.615,
+    "z": 896.44,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 24",
+    "x": 310.526,
+    "y": 147.607,
+    "z": 870.971,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 25",
+    "x": 332.751,
+    "y": 145.692,
+    "z": 882.302,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 26",
+    "x": 331.439,
+    "y": 157.013,
+    "z": 898.413,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 27",
+    "x": 356.076,
+    "y": 169.859,
+    "z": 956.506,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 28",
+    "x": 381.196,
+    "y": 178.086,
+    "z": 972.43,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 29",
+    "x": 394.602,
+    "y": 174.479,
+    "z": 952.235,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 30",
+    "x": 384.587,
+    "y": 165.117,
+    "z": 918.949,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 31",
+    "x": 461.269,
+    "y": 141.691,
+    "z": 934.874,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 32",
+    "x": 508.819,
+    "y": 156.496,
+    "z": 952.191,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 33",
+    "x": 488.047,
+    "y": 154.64,
+    "z": 892.402,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 34",
+    "x": 539.066,
+    "y": 219.722,
+    "z": 883.419,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 35",
+    "x": 589.703,
+    "y": 238.962,
+    "z": 896.95,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 36",
+    "x": 584.259,
+    "y": 243.508,
+    "z": 926.363,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 37",
+    "x": 569.589,
+    "y": 233.187,
+    "z": 907.275,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 38",
+    "x": 593.255,
+    "y": 238.618,
+    "z": 886.763,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 39",
+    "x": 589.543,
+    "y": 232.738,
+    "z": 853.597,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 40",
+    "x": 596.02,
+    "y": 230.284,
+    "z": 820.306,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 41",
+    "x": 587.703,
+    "y": 221.158,
+    "z": 800.017,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 42",
+    "x": 619.275,
+    "y": 174.479,
+    "z": 811.915,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 43",
+    "x": 646.664,
+    "y": 250.03,
+    "z": 808.546,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 44",
+    "x": 687.82,
+    "y": 273.243,
+    "z": 673.501,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 45",
+    "x": 751.023,
+    "y": 210.337,
+    "z": 648.404,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 46",
+    "x": 725.212,
+    "y": 208.056,
+    "z": 636.309,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 47",
+    "x": 670.088,
+    "y": 264.713,
+    "z": 622.881,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 48",
+    "x": 781.085,
+    "y": 216.286,
+    "z": 598.827,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 49",
+    "x": 746.815,
+    "y": 252.183,
+    "z": 544.949,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 50",
+    "x": 745.327,
+    "y": 222.43,
+    "z": 514.561,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 51",
+    "x": 727.618,
+    "y": 247.824,
+    "z": 508.387,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 52",
+    "x": 710.277,
+    "y": 257.311,
+    "z": 511.473,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 53",
+    "x": 662.288,
+    "y": 193.625,
+    "z": 487.026,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 54",
+    "x": 640.903,
+    "y": 258.414,
+    "z": 514.408,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 55",
+    "x": 615.715,
+    "y": 258.785,
+    "z": 536.1,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 56",
+    "x": 620.672,
+    "y": 233.606,
+    "z": 507.165,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 57",
+    "x": 588.498,
+    "y": 230.779,
+    "z": 495.267,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 58",
+    "x": 880.43,
+    "y": 216.911,
+    "z": 232.73,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 59",
+    "x": 896.441,
+    "y": 221.345,
+    "z": 210.762,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 60",
+    "x": 904.508,
+    "y": 213.969,
+    "z": 172.455,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 61",
+    "x": 932.645,
+    "y": 246.417,
+    "z": 161.446,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 62",
+    "x": 886.525,
+    "y": 245.835,
+    "z": 134.602,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 63",
+    "x": 880.173,
+    "y": 249.712,
+    "z": 93.449,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 64",
+    "x": 871.964,
+    "y": 227.147,
+    "z": 110.511,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 65",
+    "x": 854.926,
+    "y": 228.341,
+    "z": 149.284,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 66",
+    "x": 848.772,
+    "y": 242.986,
+    "z": 168.577,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 67",
+    "x": 629.111,
+    "y": 195.197,
+    "z": 308.205,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 68",
+    "x": 471.012,
+    "y": 182.502,
+    "z": 365.119,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 69",
+    "x": 473.083,
+    "y": 183.559,
+    "z": 389.144,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 70",
+    "x": 487.397,
+    "y": 180.542,
+    "z": 413.109,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 71",
+    "x": 522.183,
+    "y": 184.993,
+    "z": 452.227,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 72",
+    "x": 552.185,
+    "y": 193.318,
+    "z": 500.626,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 73",
+    "x": 574.429,
+    "y": 234.115,
+    "z": 538.229,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 74",
+    "x": 551.553,
+    "y": 194.197,
+    "z": 548.428,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 75",
+    "x": 493.765,
+    "y": 208.948,
+    "z": 616.106,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 76",
+    "x": 550.697,
+    "y": 198.253,
+    "z": 630.744,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 77",
+    "x": 580.958,
+    "y": 219.173,
+    "z": 598.821,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 78",
+    "x": 595.166,
+    "y": 249.586,
+    "z": 584.438,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 79",
+    "x": 619.542,
+    "y": 256.6,
+    "z": 576.489,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 80",
+    "x": 612.326,
+    "y": 257.155,
+    "z": 616.558,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 81",
+    "x": 605.431,
+    "y": 221.337,
+    "z": 641.443,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 82",
+    "x": 623.608,
+    "y": 232.528,
+    "z": 667.909,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 83",
+    "x": 662.775,
+    "y": 241.774,
+    "z": 693.047,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 84",
+    "x": 589.614,
+    "y": 242.068,
+    "z": 772.825,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 85",
+    "x": 562.854,
+    "y": 220.831,
+    "z": 711.983,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 86",
+    "x": 534.111,
+    "y": 217.143,
+    "z": 712.644,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 87",
+    "x": 513.139,
+    "y": 199.974,
+    "z": 727.354,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 88",
+    "x": 551.214,
+    "y": 209.113,
+    "z": 771.152,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 89",
+    "x": 539.65,
+    "y": 192.294,
+    "z": 792.457,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 90",
+    "x": 548.371,
+    "y": 217.91,
+    "z": 832.073,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 91",
+    "x": 560.293,
+    "y": 219.204,
+    "z": 820.627,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 92",
+    "x": 546.84,
+    "y": 218.78,
+    "z": 809.705,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 93",
+    "x": 493.1,
+    "y": 202.085,
+    "z": 827.568,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 94",
+    "x": 483.744,
+    "y": 193.402,
+    "z": 790.597,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 95",
+    "x": 468.188,
+    "y": 189.438,
+    "z": 743.367,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 96",
+    "x": 453.766,
+    "y": 184.913,
+    "z": 721.631,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 97",
+    "x": 451.818,
+    "y": 190.931,
+    "z": 789.707,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 98",
+    "x": 459.417,
+    "y": 197.671,
+    "z": 832.605,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 99",
+    "x": 467.799,
+    "y": 169.038,
+    "z": 865.289,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 100",
+    "x": 469.435,
+    "y": 170.262,
+    "z": 895.413,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 101",
+    "x": 451.34,
+    "y": 136.574,
+    "z": 908.896,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 102",
+    "x": 403.353,
+    "y": 141.917,
+    "z": 863.248,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 103",
+    "x": 284.107,
+    "y": 155.736,
+    "z": 863.052,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 104",
+    "x": 282.342,
+    "y": 160.14,
+    "z": 832.167,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 105",
+    "x": 260.769,
+    "y": 161.989,
+    "z": 824.941,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 106",
+    "x": 191.77,
+    "y": 296.302,
+    "z": 445.961,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 107",
+    "x": 224.246,
+    "y": 293.373,
+    "z": 422.58,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 108",
+    "x": 229.125,
+    "y": 269.924,
+    "z": 394.541,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 109",
+    "x": 197.438,
+    "y": 268.466,
+    "z": 386.867,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 110",
+    "x": 172.181,
+    "y": 266.295,
+    "z": 385.975,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 111",
+    "x": 132.481,
+    "y": 261.351,
+    "z": 386.4,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 112",
+    "x": 103.815,
+    "y": 259.134,
+    "z": 371.174,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 113",
+    "x": 89.558,
+    "y": 245.503,
+    "z": 339.028,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 114",
+    "x": 147.185,
+    "y": 304.947,
+    "z": 315.992,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 115",
+    "x": 118.694,
+    "y": 305.34,
+    "z": 286.597,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 116",
+    "x": 136.033,
+    "y": 305.378,
+    "z": 258.394,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 117",
+    "x": 149.63,
+    "y": 313.382,
+    "z": 261.985,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 118",
+    "x": 168.296,
+    "y": 316.866,
+    "z": 225.299,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 119",
+    "x": 136.488,
+    "y": 303.481,
+    "z": 186.675,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 120",
+    "x": 175.976,
+    "y": 324.75,
+    "z": 194.715,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 121",
+    "x": 220.218,
+    "y": 342.031,
+    "z": 155.443,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 122",
+    "x": 232.778,
+    "y": 346.684,
+    "z": 117.52,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 123",
+    "x": 255.065,
+    "y": 347.133,
+    "z": 129.305,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 124",
+    "x": 283.853,
+    "y": 344.132,
+    "z": 125.469,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 125",
+    "x": 297.117,
+    "y": 337.991,
+    "z": 145.518,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 126",
+    "x": 322.047,
+    "y": 336.831,
+    "z": 134.467,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 127",
+    "x": 492.191,
+    "y": 182.693,
+    "z": -156.115,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 128",
+    "x": 506.895,
+    "y": 179.368,
+    "z": -189.569,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 129",
+    "x": 536.718,
+    "y": 166.862,
+    "z": -252.791,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 130",
+    "x": 538.945,
+    "y": 168.759,
+    "z": -277.253,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 131",
+    "x": 552.889,
+    "y": 169.261,
+    "z": -319.274,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 132",
+    "x": 474.561,
+    "y": 181.155,
+    "z": -216.239,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 133",
+    "x": 444.351,
+    "y": 175.42,
+    "z": -221.63,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 134",
+    "x": 341.974,
+    "y": 171.522,
+    "z": -265.429,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 135",
+    "x": 309.193,
+    "y": 164.817,
+    "z": -222.711,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 136",
+    "x": 288.223,
+    "y": 182.225,
+    "z": -240.487,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 137",
+    "x": 319.396,
+    "y": 170.788,
+    "z": -266.865,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 138",
+    "x": 220.12,
+    "y": 210.117,
+    "z": -296.002,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 139",
+    "x": 200.854,
+    "y": 235.197,
+    "z": -343.508,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 140",
+    "x": 196.094,
+    "y": 251.918,
+    "z": -391.318,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 141",
+    "x": 206.2,
+    "y": 200.152,
+    "z": -417.708,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 142",
+    "x": 136.664,
+    "y": 194.478,
+    "z": -379.81,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 143",
+    "x": 141.58,
+    "y": 198.087,
+    "z": -440.257,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 144",
+    "x": 189.267,
+    "y": 198.913,
+    "z": -460.214,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 145",
+    "x": 246.251,
+    "y": 181.062,
+    "z": -414.303,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 146",
+    "x": 350.106,
+    "y": 178.935,
+    "z": -346.458,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 147",
+    "x": 350.721,
+    "y": 183.513,
+    "z": -364.857,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 148",
+    "x": 381.196,
+    "y": 181.561,
+    "z": -343.687,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 149",
+    "x": 385.94,
+    "y": 180.988,
+    "z": -317.498,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 150",
+    "x": 377.902,
+    "y": 166.603,
+    "z": -249.523,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 151",
+    "x": 389.441,
+    "y": 180.687,
+    "z": -176.628,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 152",
+    "x": 377.153,
+    "y": 188.909,
+    "z": -197.715,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 153",
+    "x": 362.306,
+    "y": 181.184,
+    "z": -155.48,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 154",
+    "x": 345.918,
+    "y": 180.752,
+    "z": 29.32,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 155",
+    "x": 374.306,
+    "y": 184.42,
+    "z": 21.256,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 156",
+    "x": 349.111,
+    "y": 233.041,
+    "z": 125.803,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 157",
+    "x": 361.326,
+    "y": 251.12,
+    "z": 142.028,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 158",
+    "x": 375.504,
+    "y": 229.956,
+    "z": 172.955,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 159",
+    "x": 368.138,
+    "y": 194.029,
+    "z": 202.343,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 160",
+    "x": 376.316,
+    "y": 181.915,
+    "z": 209.457,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 161",
+    "x": 399.178,
+    "y": 243.46,
+    "z": 215.699,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 162",
+    "x": 454.112,
+    "y": 209.004,
+    "z": 200.111,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 163",
+    "x": 410.121,
+    "y": 245.81,
+    "z": 239.862,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 164",
+    "x": 419.564,
+    "y": 236.05,
+    "z": 264.693,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 165",
+    "x": 418.481,
+    "y": 220.006,
+    "z": 296.548,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 166",
+    "x": 428.245,
+    "y": 211.801,
+    "z": 347.195,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 167",
+    "x": 443.463,
+    "y": 217.407,
+    "z": 365.57,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 168",
+    "x": 425.937,
+    "y": 212.479,
+    "z": 364.5,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 169",
+    "x": 418.953,
+    "y": 209.385,
+    "z": 380.277,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 170",
+    "x": 423.848,
+    "y": 253.647,
+    "z": 355.792,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 171",
+    "x": 396.265,
+    "y": 308.43,
+    "z": 223.587,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 172",
+    "x": 353.924,
+    "y": 333.616,
+    "z": 197.192,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 173",
+    "x": 317.574,
+    "y": 338.299,
+    "z": 185.296,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 174",
+    "x": 297.153,
+    "y": 338.972,
+    "z": 163.732,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 175",
+    "x": 276.981,
+    "y": 340.745,
+    "z": 147.767,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 176",
+    "x": 248.812,
+    "y": 342.424,
+    "z": 160.927,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 177",
+    "x": 196.979,
+    "y": 331.243,
+    "z": 197.51,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 178",
+    "x": 182.376,
+    "y": 318.684,
+    "z": 263.965,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 179",
+    "x": 190.329,
+    "y": 315.975,
+    "z": 301.354,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 180",
+    "x": 184.296,
+    "y": 304.715,
+    "z": 322.602,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 181",
+    "x": 230.948,
+    "y": 326.934,
+    "z": 306.854,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 182",
+    "x": -17.802,
+    "y": 172.126,
+    "z": 21.373,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 183",
+    "x": -78.51,
+    "y": 180.599,
+    "z": 9.913,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 184",
+    "x": -81.528,
+    "y": 170.746,
+    "z": 49.996,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 185",
+    "x": -93.069,
+    "y": 241.682,
+    "z": 144.231,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 186",
+    "x": -84.337,
+    "y": 214.273,
+    "z": 171.681,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 187",
+    "x": -85.982,
+    "y": 232.861,
+    "z": 204.073,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 188",
+    "x": -100.224,
+    "y": 238.122,
+    "z": 175.269,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 189",
+    "x": -115.702,
+    "y": 239.263,
+    "z": 141.853,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 190",
+    "x": -152.237,
+    "y": 240.769,
+    "z": 149.933,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 191",
+    "x": -149.739,
+    "y": 244.447,
+    "z": 183.204,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 192",
+    "x": -196.76,
+    "y": 178.918,
+    "z": 121.33,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 193",
+    "x": -235.441,
+    "y": 191.975,
+    "z": 117.4,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 194",
+    "x": -280.232,
+    "y": 205.358,
+    "z": 115.427,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 195",
+    "x": -294.636,
+    "y": 213.613,
+    "z": 152.321,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 196",
+    "x": -220.876,
+    "y": 235.484,
+    "z": 132.769,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 197",
+    "x": -226.712,
+    "y": 245.295,
+    "z": 165.84,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 198",
+    "x": -249.962,
+    "y": 218.233,
+    "z": 191.963,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 199",
+    "x": -209.344,
+    "y": 196.783,
+    "z": 228.914,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 200",
+    "x": -143.986,
+    "y": 229.68,
+    "z": 256.375,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 201",
+    "x": -113.269,
+    "y": 227.559,
+    "z": 257.611,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 202",
+    "x": -161.806,
+    "y": 231.971,
+    "z": 307.876,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 203",
+    "x": -124.971,
+    "y": 239.641,
+    "z": 328.132,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 204",
+    "x": -89.852,
+    "y": 242.354,
+    "z": 378.731,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 205",
+    "x": -181.84,
+    "y": 255.657,
+    "z": 468.696,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 206",
+    "x": -213.854,
+    "y": 244.599,
+    "z": 439.356,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 207",
+    "x": -224.819,
+    "y": 239.162,
+    "z": 356.565,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 208",
+    "x": -263.296,
+    "y": 228.222,
+    "z": 322.458,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 209",
+    "x": -282.125,
+    "y": 255.515,
+    "z": 316.986,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 210",
+    "x": -252.491,
+    "y": 236.388,
+    "z": 354.085,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 211",
+    "x": -277.649,
+    "y": 252.791,
+    "z": 346.906,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 212",
+    "x": -317.33,
+    "y": 261.516,
+    "z": 303.116,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 213",
+    "x": -338.354,
+    "y": 267.634,
+    "z": 352.467,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 214",
+    "x": -368.385,
+    "y": 215.15,
+    "z": 383.809,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 215",
+    "x": -472.153,
+    "y": 218.513,
+    "z": 353.52,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 216",
+    "x": -513.645,
+    "y": 241.944,
+    "z": 419.726,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 217",
+    "x": -497.578,
+    "y": 217.479,
+    "z": 457.682,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 218",
+    "x": -474.749,
+    "y": 212.012,
+    "z": 458.78,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 219",
+    "x": -474.764,
+    "y": 225.199,
+    "z": 491.403,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 220",
+    "x": -519.493,
+    "y": 250.468,
+    "z": 477.148,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 221",
+    "x": -582.282,
+    "y": 193.588,
+    "z": 484.203,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 222",
+    "x": -575.599,
+    "y": 226.226,
+    "z": 505.463,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 223",
+    "x": -584.46,
+    "y": 219.554,
+    "z": 539.354,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 224",
+    "x": -511.494,
+    "y": 204.495,
+    "z": 587.601,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 225",
+    "x": -479.877,
+    "y": 218.142,
+    "z": 559.849,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 226",
+    "x": -333.68,
+    "y": 255.142,
+    "z": 424.965,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 227",
+    "x": -289.48,
+    "y": 254.856,
+    "z": 390.532,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 228",
+    "x": -227.556,
+    "y": 241.545,
+    "z": 419.318,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 229",
+    "x": -235.419,
+    "y": 237.69,
+    "z": 492.405,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 230",
+    "x": -127.35,
+    "y": 251.067,
+    "z": 499.82,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintEnkanomiya 231",
+    "x": -107.179,
+    "y": 203.099,
+    "z": 508.654,
+    "delay_ms": 0
+  }
+]

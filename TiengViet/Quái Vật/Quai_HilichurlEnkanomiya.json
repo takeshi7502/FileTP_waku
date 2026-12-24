@@ -1,0 +1,415 @@
+[
+  {
+    "name": "Quai HilichurlEnkanomiya 1",
+    "x": 310.794,
+    "y": 146.25,
+    "z": 882.339,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 2",
+    "x": 361.168,
+    "y": 121.704,
+    "z": 952.726,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 3",
+    "x": 380.61,
+    "y": 147.622,
+    "z": 914.534,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 4",
+    "x": 436.004,
+    "y": 139.534,
+    "z": 880.634,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 5",
+    "x": 494.994,
+    "y": 150.592,
+    "z": 909.834,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 6",
+    "x": 476.735,
+    "y": 172.25,
+    "z": 876.065,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 7",
+    "x": 531.585,
+    "y": 184.356,
+    "z": 880.452,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 8",
+    "x": 582.555,
+    "y": 243.957,
+    "z": 931.829,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 9",
+    "x": 541.023,
+    "y": 218.193,
+    "z": 806.692,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 10",
+    "x": 515.2,
+    "y": 190.294,
+    "z": 784.392,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 11",
+    "x": 568.382,
+    "y": 213.544,
+    "z": 748.034,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 12",
+    "x": 592.691,
+    "y": 224.169,
+    "z": 729.109,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 13",
+    "x": 662.503,
+    "y": 262.654,
+    "z": 634.401,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 14",
+    "x": 659.99,
+    "y": 214.748,
+    "z": 620.951,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 15",
+    "x": 620.891,
+    "y": 260.596,
+    "z": 612.089,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 16",
+    "x": 651.804,
+    "y": 264.976,
+    "z": 570.982,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 17",
+    "x": 768.239,
+    "y": 251.457,
+    "z": 559.327,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 18",
+    "x": 665.033,
+    "y": 260.339,
+    "z": 521.591,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 19",
+    "x": 618.284,
+    "y": 260.423,
+    "z": 511.433,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 20",
+    "x": 619.054,
+    "y": 259.579,
+    "z": 532.668,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 21",
+    "x": 608.203,
+    "y": 253.269,
+    "z": 561.853,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 22",
+    "x": 587.042,
+    "y": 235.493,
+    "z": 522.274,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 23",
+    "x": 574.329,
+    "y": 235.011,
+    "z": 555.989,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 24",
+    "x": 496.108,
+    "y": 207.168,
+    "z": 582.544,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 25",
+    "x": 532.039,
+    "y": 191.139,
+    "z": 538.18,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 26",
+    "x": 612.742,
+    "y": 195.67,
+    "z": 268.308,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 27",
+    "x": 458.847,
+    "y": 228.499,
+    "z": 245.75,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 28",
+    "x": 423.183,
+    "y": 215.096,
+    "z": 315.069,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 29",
+    "x": 352.865,
+    "y": 290.099,
+    "z": 362.651,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 30",
+    "x": 398.593,
+    "y": 306.954,
+    "z": 275.349,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 31",
+    "x": 368.398,
+    "y": 331.212,
+    "z": 260.154,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 32",
+    "x": 318.949,
+    "y": 338.021,
+    "z": 267.641,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 33",
+    "x": 150.322,
+    "y": 264.19,
+    "z": 396.721,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 34",
+    "x": 137.268,
+    "y": 261.569,
+    "z": 352.142,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 35",
+    "x": 108.194,
+    "y": 258.115,
+    "z": 318.268,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 36",
+    "x": -141.578,
+    "y": 234.62,
+    "z": 311.607,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 37",
+    "x": -151.835,
+    "y": 236.762,
+    "z": 325.106,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 38",
+    "x": -193.003,
+    "y": 238.637,
+    "z": 361.057,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 39",
+    "x": -219.265,
+    "y": 175.184,
+    "z": 446.708,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 40",
+    "x": -248.127,
+    "y": 185.333,
+    "z": 494.548,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 41",
+    "x": -485.084,
+    "y": 224.213,
+    "z": 536.071,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 42",
+    "x": -558.153,
+    "y": 217.988,
+    "z": 551.633,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 43",
+    "x": -478.616,
+    "y": 224.419,
+    "z": 523.339,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 44",
+    "x": -264.749,
+    "y": 248.137,
+    "z": 388.832,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 45",
+    "x": -292.977,
+    "y": 254.395,
+    "z": 407.274,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 46",
+    "x": -275.966,
+    "y": 251.499,
+    "z": 366.879,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 47",
+    "x": -247.454,
+    "y": 229.407,
+    "z": 330.221,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 48",
+    "x": -116.681,
+    "y": 240.59,
+    "z": 166.341,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 49",
+    "x": -98.785,
+    "y": 237.999,
+    "z": 174.026,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 50",
+    "x": 127.147,
+    "y": 260.927,
+    "z": 229.737,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 51",
+    "x": 138.908,
+    "y": 302.589,
+    "z": 220.031,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 52",
+    "x": 355.742,
+    "y": 175.638,
+    "z": 160.136,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 53",
+    "x": 333.486,
+    "y": 187.991,
+    "z": 112.874,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 54",
+    "x": 368.229,
+    "y": 193.797,
+    "z": 58.157,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 55",
+    "x": 264.04,
+    "y": 205.607,
+    "z": -200.137,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 56",
+    "x": 272.653,
+    "y": 202.113,
+    "z": -212.31,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 57",
+    "x": 317.264,
+    "y": 134.631,
+    "z": -273.246,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 58",
+    "x": 363.65,
+    "y": 133.489,
+    "z": -249.343,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlEnkanomiya 59",
+    "x": 417.767,
+    "y": 140.119,
+    "z": -221.736,
+    "delay_ms": 0
+  }
+]

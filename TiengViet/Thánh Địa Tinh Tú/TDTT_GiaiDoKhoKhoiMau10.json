@@ -1,0 +1,23 @@
+[
+  {
+    "name": "TDTT GiaiDoKhoKhoiMau10 1",
+    "x": 272.033,
+    "y": 176.432,
+    "z": 484.895,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT GiaiDoKhoKhoiMau10 2",
+    "x": 289.492,
+    "y": 184.297,
+    "z": 485.256,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT GiaiDoKhoKhoiMau10 3",
+    "x": 301.362,
+    "y": 199.542,
+    "z": 501.443,
+    "delay_ms": 0
+  }
+]

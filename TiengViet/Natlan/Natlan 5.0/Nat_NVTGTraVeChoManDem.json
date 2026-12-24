@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Nat NVTGTraVeChoManDem 1",
+    "x": -2225.32,
+    "y": 228.078,
+    "z": 7973.748,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat NVTGTraVeChoManDem 2",
+    "x": -2190.665,
+    "y": 213.636,
+    "z": 7981.193,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat NVTGTraVeChoManDem 3",
+    "x": -2197.665,
+    "y": 214.332,
+    "z": 7979.325,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat NVTGTraVeChoManDem 4",
+    "x": -2208.414,
+    "y": 202.214,
+    "z": 7901.023,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat NVTGTraVeChoManDem 5",
+    "x": -2211.713,
+    "y": 202.49,
+    "z": 7938.018,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat NVTGTraVeChoManDem 6",
+    "x": -2199.054,
+    "y": 202.223,
+    "z": 7900.872,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat NVTGTraVeChoManDem 7",
+    "x": -2277.548,
+    "y": 197.386,
+    "z": 7967.143,
+    "delay_ms": 0
+  }
+]

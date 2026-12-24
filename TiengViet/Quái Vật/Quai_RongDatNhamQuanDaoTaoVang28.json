@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Quai RongDatNhamQuanDaoTaoVang28 1",
+    "x": -327.412,
+    "y": 120.769,
+    "z": -582.893,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamQuanDaoTaoVang28 2",
+    "x": -290.545,
+    "y": 122.594,
+    "z": -677.901,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamQuanDaoTaoVang28 3",
+    "x": -272.188,
+    "y": 121.034,
+    "z": -674.343,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamQuanDaoTaoVang28 4",
+    "x": -281.997,
+    "y": 121.462,
+    "z": -695.437,
+    "delay_ms": 0
+  }
+]

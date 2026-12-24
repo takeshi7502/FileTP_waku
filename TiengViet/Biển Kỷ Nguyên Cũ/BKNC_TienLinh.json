@@ -1,0 +1,51 @@
+[
+  {
+    "name": "BKNC TienLinh 1",
+    "x": 1726.065,
+    "y": 554.285,
+    "z": 4620.025,
+    "delay_ms": 0
+  },
+  {
+    "name": "BKNC TienLinh 2",
+    "x": 1747.285,
+    "y": 578.445,
+    "z": 4603.966,
+    "delay_ms": 0
+  },
+  {
+    "name": "BKNC TienLinh 3",
+    "x": 1706.401,
+    "y": 567.81,
+    "z": 4562.775,
+    "delay_ms": 0
+  },
+  {
+    "name": "BKNC TienLinh 4",
+    "x": 1387.354,
+    "y": 211.486,
+    "z": 3619.982,
+    "delay_ms": 0
+  },
+  {
+    "name": "BKNC TienLinh 5",
+    "x": 1421.901,
+    "y": 237.903,
+    "z": 3885.251,
+    "delay_ms": 0
+  },
+  {
+    "name": "BKNC TienLinh 6",
+    "x": 1425.756,
+    "y": 346.807,
+    "z": 3638.57,
+    "delay_ms": 0
+  },
+  {
+    "name": "BKNC TienLinh 7",
+    "x": 1493.723,
+    "y": 388.381,
+    "z": 3549.372,
+    "delay_ms": 0
+  }
+]

@@ -1,0 +1,660 @@
+[
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 1",
+    "x": -379.061,
+    "y": 224.303,
+    "z": -610.403,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 2",
+    "x": -361.194,
+    "y": 218.014,
+    "z": -620.375,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 3",
+    "x": -316.919,
+    "y": 250.24,
+    "z": -677.722,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 4",
+    "x": -337.886,
+    "y": 228.906,
+    "z": -671.325,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 5",
+    "x": -324.422,
+    "y": 154.698,
+    "z": -688.847,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 6",
+    "x": -310.15,
+    "y": 121.0,
+    "z": -727.213,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 7",
+    "x": -284.093,
+    "y": 124.671,
+    "z": -665.245,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 8",
+    "x": -306.67,
+    "y": 121.053,
+    "z": -621.653,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 9",
+    "x": -298.184,
+    "y": 121.155,
+    "z": -609.129,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 10",
+    "x": -316.245,
+    "y": 121.018,
+    "z": -587.129,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 11",
+    "x": -332.537,
+    "y": 122.187,
+    "z": -600.466,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 12",
+    "x": -394.708,
+    "y": 124.059,
+    "z": -560.067,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 13",
+    "x": -446.16,
+    "y": 121.0,
+    "z": -608.205,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 14",
+    "x": -421.616,
+    "y": 121.946,
+    "z": -552.377,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 15",
+    "x": -436.44,
+    "y": 121.0,
+    "z": -534.141,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 16",
+    "x": -399.584,
+    "y": 124.823,
+    "z": -354.643,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 17",
+    "x": -741.168,
+    "y": 131.899,
+    "z": -243.378,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 18",
+    "x": -650.762,
+    "y": 121.09,
+    "z": -233.928,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 19",
+    "x": -666.224,
+    "y": 121.0,
+    "z": -223.705,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 20",
+    "x": -685.594,
+    "y": 150.238,
+    "z": -159.231,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 21",
+    "x": -714.007,
+    "y": 128.724,
+    "z": -129.139,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 22",
+    "x": -737.595,
+    "y": 121.145,
+    "z": -99.711,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 23",
+    "x": -670.82,
+    "y": 121.0,
+    "z": -52.716,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 24",
+    "x": -705.109,
+    "y": 168.234,
+    "z": -16.574,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 25",
+    "x": -710.048,
+    "y": 222.439,
+    "z": -21.852,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 26",
+    "x": -787.434,
+    "y": 186.845,
+    "z": 21.105,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 27",
+    "x": -784.622,
+    "y": 121.755,
+    "z": 39.708,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 28",
+    "x": -742.414,
+    "y": 169.528,
+    "z": -0.239,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 29",
+    "x": -721.28,
+    "y": 181.58,
+    "z": 9.555,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 30",
+    "x": -723.429,
+    "y": 160.946,
+    "z": 38.848,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 31",
+    "x": -725.509,
+    "y": 121.0,
+    "z": 60.848,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 32",
+    "x": -691.844,
+    "y": 135.666,
+    "z": 29.255,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 33",
+    "x": -708.639,
+    "y": 109.974,
+    "z": 403.637,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 34",
+    "x": -521.75,
+    "y": 127.003,
+    "z": 408.519,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 35",
+    "x": -182.164,
+    "y": 121.446,
+    "z": 474.692,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 36",
+    "x": 188.468,
+    "y": 122.044,
+    "z": 481.788,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 37",
+    "x": 191.222,
+    "y": 125.715,
+    "z": 463.479,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 38",
+    "x": 150.746,
+    "y": 121.116,
+    "z": 444.327,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 39",
+    "x": 158.163,
+    "y": 121.447,
+    "z": 391.186,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 40",
+    "x": 279.13,
+    "y": 121.151,
+    "z": 414.6,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 41",
+    "x": 289.275,
+    "y": 121.214,
+    "z": 374.403,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 42",
+    "x": 295.272,
+    "y": 121.057,
+    "z": 335.742,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 43",
+    "x": 165.084,
+    "y": 121.579,
+    "z": 263.644,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 44",
+    "x": 251.032,
+    "y": 121.081,
+    "z": 244.769,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 45",
+    "x": 263.541,
+    "y": 121.006,
+    "z": 263.089,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 46",
+    "x": 295.472,
+    "y": 167.812,
+    "z": 185.435,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 47",
+    "x": 301.262,
+    "y": 181.5,
+    "z": 163.254,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 48",
+    "x": 320.046,
+    "y": 192.913,
+    "z": 150.584,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 49",
+    "x": 343.059,
+    "y": 199.832,
+    "z": 157.232,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 50",
+    "x": 332.376,
+    "y": 211.976,
+    "z": 201.057,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 51",
+    "x": 205.489,
+    "y": 122.009,
+    "z": -148.047,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 52",
+    "x": 160.928,
+    "y": 121.009,
+    "z": -118.66,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 53",
+    "x": 192.88,
+    "y": 121.991,
+    "z": -193.636,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 54",
+    "x": 152.911,
+    "y": 121.837,
+    "z": -256.66,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 55",
+    "x": 110.81,
+    "y": 126.359,
+    "z": -126.726,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 56",
+    "x": 83.779,
+    "y": 121.173,
+    "z": -121.684,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 57",
+    "x": -210.495,
+    "y": 121.893,
+    "z": -83.252,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 58",
+    "x": -212.453,
+    "y": 121.892,
+    "z": -55.097,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 59",
+    "x": 138.969,
+    "y": 127.137,
+    "z": 9.96,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 60",
+    "x": 303.926,
+    "y": 123.413,
+    "z": 165.197,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 61",
+    "x": 325.603,
+    "y": 133.062,
+    "z": 150.285,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 62",
+    "x": 350.124,
+    "y": 139.996,
+    "z": 155.385,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 63",
+    "x": 356.284,
+    "y": 147.662,
+    "z": 183.755,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 64",
+    "x": 485.177,
+    "y": 121.31,
+    "z": -67.391,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 65",
+    "x": 680.864,
+    "y": 131.449,
+    "z": -376.138,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 66",
+    "x": 612.163,
+    "y": 201.762,
+    "z": -404.946,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 67",
+    "x": 599.264,
+    "y": 135.94,
+    "z": -453.242,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 68",
+    "x": 586.583,
+    "y": 121.009,
+    "z": -607.495,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 69",
+    "x": 101.242,
+    "y": 126.43,
+    "z": -806.403,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 70",
+    "x": 46.877,
+    "y": 121.074,
+    "z": -819.173,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 71",
+    "x": -40.723,
+    "y": 121.5,
+    "z": -819.329,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 72",
+    "x": -55.525,
+    "y": 121.9,
+    "z": -816.19,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 73",
+    "x": -131.708,
+    "y": 121.519,
+    "z": -934.688,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 74",
+    "x": 40.273,
+    "y": 121.87,
+    "z": -807.872,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 75",
+    "x": 79.841,
+    "y": 132.461,
+    "z": -786.206,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 76",
+    "x": 301.353,
+    "y": 134.836,
+    "z": -582.498,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 77",
+    "x": 356.376,
+    "y": 121.026,
+    "z": -536.994,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 78",
+    "x": 428.31,
+    "y": 131.667,
+    "z": -423.744,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 79",
+    "x": 445.34,
+    "y": 121.454,
+    "z": -338.062,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 80",
+    "x": 549.63,
+    "y": 123.742,
+    "z": -94.725,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 81",
+    "x": 573.954,
+    "y": 121.0,
+    "z": -88.669,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 82",
+    "x": 660.22,
+    "y": 123.258,
+    "z": 112.869,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 83",
+    "x": 682.835,
+    "y": 121.0,
+    "z": 294.441,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 84",
+    "x": 693.034,
+    "y": 190.566,
+    "z": 324.022,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 85",
+    "x": 703.58,
+    "y": 177.525,
+    "z": 316.077,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 86",
+    "x": 757.82,
+    "y": 177.805,
+    "z": 308.004,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 87",
+    "x": 761.343,
+    "y": 193.604,
+    "z": 280.047,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 88",
+    "x": 752.359,
+    "y": 121.0,
+    "z": 259.437,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 89",
+    "x": 717.216,
+    "y": 121.233,
+    "z": 225.642,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 90",
+    "x": 748.378,
+    "y": 194.333,
+    "z": 221.051,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 91",
+    "x": 749.99,
+    "y": 203.033,
+    "z": 204.131,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 92",
+    "x": 790.594,
+    "y": 246.663,
+    "z": 289.768,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 93",
+    "x": 772.062,
+    "y": 195.122,
+    "z": 314.173,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlQuanDaoTaoVang28 94",
+    "x": 732.845,
+    "y": 123.022,
+    "z": 404.563,
+    "delay_ms": 0
+  }
+]

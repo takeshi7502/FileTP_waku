@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Nat NVTGChoHatGiongNoMam 1",
+    "x": -1900.655,
+    "y": 161.268,
+    "z": 8097.504,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat NVTGChoHatGiongNoMam 2",
+    "x": -1884.831,
+    "y": 159.765,
+    "z": 8096.778,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat NVTGChoHatGiongNoMam 3",
+    "x": -1889.875,
+    "y": 159.831,
+    "z": 8106.196,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat NVTGChoHatGiongNoMam 4",
+    "x": -1893.147,
+    "y": 159.929,
+    "z": 8101.781,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat NVTGChoHatGiongNoMam 5",
+    "x": -1886.983,
+    "y": 159.827,
+    "z": 8102.689,
+    "delay_ms": 0
+  }
+]

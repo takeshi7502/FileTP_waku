@@ -1,0 +1,37 @@
+[
+  {
+    "name": "SN NguyetThanDong 1",
+    "x": -666.828,
+    "y": -705.955,
+    "z": 6468.052,
+    "delay_ms": 0
+  },
+  {
+    "name": "SN NguyetThanDong 2",
+    "x": -584.466,
+    "y": -674.74,
+    "z": 6473.235,
+    "delay_ms": 0
+  },
+  {
+    "name": "SN NguyetThanDong 3",
+    "x": -617.206,
+    "y": -706.892,
+    "z": 6621.18,
+    "delay_ms": 0
+  },
+  {
+    "name": "SN NguyetThanDong 4",
+    "x": -527.906,
+    "y": -747.18,
+    "z": 6727.623,
+    "delay_ms": 0
+  },
+  {
+    "name": "SN NguyetThanDong 5",
+    "x": -630.924,
+    "y": -742.41,
+    "z": 6775.693,
+    "delay_ms": 0
+  }
+]

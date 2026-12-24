@@ -1,0 +1,268 @@
+[
+  {
+    "name": "Nat KhieuChienThoiGian 1",
+    "x": 21.935,
+    "y": 280.503,
+    "z": 13706.98,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 2",
+    "x": 97.947,
+    "y": 270.774,
+    "z": 13781.94,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 3",
+    "x": 347.09,
+    "y": 236.532,
+    "z": 13684.166,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 4",
+    "x": 378.658,
+    "y": 265.327,
+    "z": 13679.43,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 5",
+    "x": 485.343,
+    "y": 252.649,
+    "z": 13682.964,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 6",
+    "x": 816.587,
+    "y": 298.992,
+    "z": 13711.92,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 7",
+    "x": 821.502,
+    "y": 203.053,
+    "z": 13845.911,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 8",
+    "x": 1297.944,
+    "y": 134.626,
+    "z": 13964.965,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 9",
+    "x": 1279.756,
+    "y": 85.891,
+    "z": 14170.948,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 10",
+    "x": 830.102,
+    "y": 200.65,
+    "z": 14185.04,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 11",
+    "x": 983.693,
+    "y": 201.135,
+    "z": 14277.448,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 12",
+    "x": 782.76,
+    "y": 201.854,
+    "z": 14292.163,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 13",
+    "x": 787.271,
+    "y": 206.172,
+    "z": 14349.277,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 14",
+    "x": 726.378,
+    "y": 204.194,
+    "z": 14353.071,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 15",
+    "x": 687.252,
+    "y": 230.748,
+    "z": 14395.858,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 16",
+    "x": 710.834,
+    "y": 200.357,
+    "z": 14439.036,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 17",
+    "x": 738.374,
+    "y": 261.952,
+    "z": 14543.655,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 18",
+    "x": 913.756,
+    "y": 227.781,
+    "z": 14454.529,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 19",
+    "x": 963.156,
+    "y": 200.325,
+    "z": 14528.669,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 20",
+    "x": 862.987,
+    "y": 203.045,
+    "z": 14606.74,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 21",
+    "x": 842.855,
+    "y": 257.882,
+    "z": 14670.104,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 22",
+    "x": 850.205,
+    "y": 202.404,
+    "z": 14842.769,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 23",
+    "x": 607.215,
+    "y": 275.883,
+    "z": 14828.654,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 24",
+    "x": 533.214,
+    "y": 238.894,
+    "z": 14298.151,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 25",
+    "x": 424.714,
+    "y": 208.607,
+    "z": 14183.058,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 26",
+    "x": 459.986,
+    "y": 237.144,
+    "z": 14099.046,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 27",
+    "x": 549.705,
+    "y": 235.959,
+    "z": 14002.83,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 28",
+    "x": 485.734,
+    "y": 200.743,
+    "z": 13934.407,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 29",
+    "x": 393.67,
+    "y": 238.896,
+    "z": 13910.103,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 30",
+    "x": 248.47,
+    "y": 199.89,
+    "z": 14007.154,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 31",
+    "x": 334.992,
+    "y": 261.472,
+    "z": 14058.782,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 32",
+    "x": 1244.911,
+    "y": 205.313,
+    "z": 14839.212,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 33",
+    "x": 1344.803,
+    "y": 204.092,
+    "z": 15139.792,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 34",
+    "x": 1368.335,
+    "y": 228.025,
+    "z": 15233.898,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 35",
+    "x": 1547.358,
+    "y": 263.932,
+    "z": 15133.698,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 36",
+    "x": 1623.432,
+    "y": 221.679,
+    "z": 15114.615,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 37",
+    "x": 1631.09,
+    "y": 268.283,
+    "z": 15050.366,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat KhieuChienThoiGian 38",
+    "x": 1421.033,
+    "y": 210.536,
+    "z": 15024.729,
+    "delay_ms": 0
+  }
+]

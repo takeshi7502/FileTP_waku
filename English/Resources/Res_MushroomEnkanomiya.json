@@ -1,0 +1,751 @@
+[
+  {
+    "name": "Res MushroomEnkanomiya 1",
+    "x": -749.479,
+    "y": 184.598,
+    "z": -227.022,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 2",
+    "x": -774.692,
+    "y": 185.219,
+    "z": -221.457,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 3",
+    "x": -765.381,
+    "y": 181.721,
+    "z": -197.878,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 4",
+    "x": -67.631,
+    "y": 168.781,
+    "z": 59.253,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 5",
+    "x": -104.623,
+    "y": 169.256,
+    "z": 104.777,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 6",
+    "x": -203.82,
+    "y": 183.43,
+    "z": 123.87,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 7",
+    "x": -242.194,
+    "y": 194.286,
+    "z": 112.149,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 8",
+    "x": -274.72,
+    "y": 202.703,
+    "z": 107.638,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 9",
+    "x": -264.575,
+    "y": 218.406,
+    "z": 172.467,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 10",
+    "x": -218.205,
+    "y": 218.872,
+    "z": 187.674,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 11",
+    "x": -192.748,
+    "y": 220.762,
+    "z": 203.942,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 12",
+    "x": -152.915,
+    "y": 228.313,
+    "z": 212.733,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 13",
+    "x": -111.027,
+    "y": 233.541,
+    "z": 201.306,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 14",
+    "x": -109.907,
+    "y": 231.49,
+    "z": 221.603,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 15",
+    "x": -123.617,
+    "y": 229.633,
+    "z": 261.644,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 16",
+    "x": -249.525,
+    "y": 225.15,
+    "z": 314.424,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 17",
+    "x": -266.516,
+    "y": 227.851,
+    "z": 313.243,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 18",
+    "x": -483.923,
+    "y": 218.812,
+    "z": 354.076,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 19",
+    "x": -474.216,
+    "y": 215.472,
+    "z": 387.383,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 20",
+    "x": -494.8,
+    "y": 218.505,
+    "z": 376.12,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 21",
+    "x": -481.349,
+    "y": 214.063,
+    "z": 451.136,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 22",
+    "x": -502.623,
+    "y": 218.999,
+    "z": 486.056,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 23",
+    "x": -506.122,
+    "y": 217.695,
+    "z": 508.813,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 24",
+    "x": -465.901,
+    "y": 220.78,
+    "z": 531.877,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 25",
+    "x": -478.301,
+    "y": 224.259,
+    "z": 519.198,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 26",
+    "x": -520.743,
+    "y": 216.525,
+    "z": 547.367,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 27",
+    "x": -528.361,
+    "y": 216.591,
+    "z": 571.215,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 28",
+    "x": -541.653,
+    "y": 217.275,
+    "z": 534.116,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 29",
+    "x": -568.852,
+    "y": 217.883,
+    "z": 555.82,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 30",
+    "x": -589.391,
+    "y": 224.049,
+    "z": 523.543,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 31",
+    "x": -573.358,
+    "y": 225.861,
+    "z": 496.863,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 32",
+    "x": -507.353,
+    "y": 250.552,
+    "z": 481.969,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 33",
+    "x": -502.221,
+    "y": 243.035,
+    "z": 432.13,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 34",
+    "x": -309.155,
+    "y": 263.923,
+    "z": 338.609,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 35",
+    "x": -290.766,
+    "y": 258.95,
+    "z": 345.187,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 36",
+    "x": -237.228,
+    "y": 235.997,
+    "z": 354.591,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 37",
+    "x": -261.573,
+    "y": 243.852,
+    "z": 378.431,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 38",
+    "x": -226.82,
+    "y": 241.781,
+    "z": 426.387,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 39",
+    "x": -200.406,
+    "y": 238.417,
+    "z": 354.317,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 40",
+    "x": -104.88,
+    "y": 243.045,
+    "z": 348.533,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 41",
+    "x": -112.671,
+    "y": 246.54,
+    "z": 405.808,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 42",
+    "x": -99.882,
+    "y": 246.007,
+    "z": 422.772,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 43",
+    "x": -122.835,
+    "y": 251.371,
+    "z": 469.333,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 44",
+    "x": -160.926,
+    "y": 194.304,
+    "z": 450.414,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 45",
+    "x": -171.54,
+    "y": 185.372,
+    "z": 442.922,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 46",
+    "x": -190.291,
+    "y": 175.328,
+    "z": 447.253,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 47",
+    "x": -178.65,
+    "y": 178.331,
+    "z": 485.828,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 48",
+    "x": -197.126,
+    "y": 177.275,
+    "z": 511.875,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 49",
+    "x": -142.58,
+    "y": 180.393,
+    "z": 501.681,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 50",
+    "x": -120.34,
+    "y": 182.87,
+    "z": 479.131,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 51",
+    "x": 293.006,
+    "y": 150.614,
+    "z": 877.907,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 52",
+    "x": 313.372,
+    "y": 152.424,
+    "z": 849.976,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 53",
+    "x": 387.932,
+    "y": 144.588,
+    "z": 864.159,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 54",
+    "x": 390.817,
+    "y": 144.82,
+    "z": 904.76,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 55",
+    "x": 391.105,
+    "y": 166.483,
+    "z": 919.664,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 56",
+    "x": 378.797,
+    "y": 176.343,
+    "z": 964.444,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 57",
+    "x": 452.894,
+    "y": 138.504,
+    "z": 1004.009,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 58",
+    "x": 484.981,
+    "y": 147.906,
+    "z": 913.468,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 59",
+    "x": 485.089,
+    "y": 168.528,
+    "z": 863.209,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 60",
+    "x": 511.757,
+    "y": 157.306,
+    "z": 892.23,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 61",
+    "x": 509.99,
+    "y": 203.162,
+    "z": 813.835,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 62",
+    "x": 467.109,
+    "y": 190.005,
+    "z": 774.319,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 63",
+    "x": 501.967,
+    "y": 190.3,
+    "z": 781.576,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 64",
+    "x": 504.038,
+    "y": 189.616,
+    "z": 753.221,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 65",
+    "x": 480.649,
+    "y": 188.299,
+    "z": 726.746,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 66",
+    "x": 512.964,
+    "y": 191.193,
+    "z": 684.984,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 67",
+    "x": 503.102,
+    "y": 210.454,
+    "z": 631.811,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 68",
+    "x": 524.766,
+    "y": 198.781,
+    "z": 587.776,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 69",
+    "x": 542.783,
+    "y": 191.626,
+    "z": 549.713,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 70",
+    "x": 521.427,
+    "y": 184.408,
+    "z": 494.533,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 71",
+    "x": 503.823,
+    "y": 182.992,
+    "z": 466.295,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 72",
+    "x": 555.839,
+    "y": 197.829,
+    "z": 485.272,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 73",
+    "x": 655.999,
+    "y": 197.349,
+    "z": 320.876,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 74",
+    "x": 816.274,
+    "y": 248.673,
+    "z": 164.39,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 75",
+    "x": 875.242,
+    "y": 218.197,
+    "z": 130.984,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 76",
+    "x": 888.281,
+    "y": 222.645,
+    "z": 103.028,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 77",
+    "x": 903.556,
+    "y": 233.265,
+    "z": 122.613,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 78",
+    "x": 898.33,
+    "y": 246.231,
+    "z": 136.534,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 79",
+    "x": 900.989,
+    "y": 217.655,
+    "z": 155.819,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 80",
+    "x": 890.71,
+    "y": 213.834,
+    "z": 182.072,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 81",
+    "x": 858.514,
+    "y": 235.818,
+    "z": 187.847,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 82",
+    "x": 575.306,
+    "y": 233.698,
+    "z": 522.782,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 83",
+    "x": 624.926,
+    "y": 259.713,
+    "z": 548.298,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 84",
+    "x": 642.918,
+    "y": 260.976,
+    "z": 555.186,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 85",
+    "x": 613.514,
+    "y": 255.573,
+    "z": 558.63,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 86",
+    "x": 684.756,
+    "y": 243.512,
+    "z": 539.339,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 87",
+    "x": 710.177,
+    "y": 242.722,
+    "z": 565.866,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 88",
+    "x": 770.79,
+    "y": 216.001,
+    "z": 582.709,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 89",
+    "x": 741.16,
+    "y": 213.768,
+    "z": 599.053,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 90",
+    "x": 673.655,
+    "y": 245.681,
+    "z": 596.502,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 91",
+    "x": 652.798,
+    "y": 258.736,
+    "z": 613.513,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 92",
+    "x": 685.72,
+    "y": 269.269,
+    "z": 648.552,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 93",
+    "x": 624.084,
+    "y": 232.752,
+    "z": 705.537,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 94",
+    "x": 549.727,
+    "y": 195.118,
+    "z": 649.891,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 95",
+    "x": 610.41,
+    "y": 228.937,
+    "z": 726.338,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 96",
+    "x": 587.007,
+    "y": 220.953,
+    "z": 755.127,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 97",
+    "x": 573.213,
+    "y": 193.948,
+    "z": 788.461,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 98",
+    "x": 600.844,
+    "y": 189.516,
+    "z": 812.716,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 99",
+    "x": 592.197,
+    "y": 241.726,
+    "z": 767.036,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 100",
+    "x": 633.595,
+    "y": 245.544,
+    "z": 752.268,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 101",
+    "x": 643.195,
+    "y": 247.911,
+    "z": 785.638,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 102",
+    "x": 1276.198,
+    "y": 181.266,
+    "z": 848.976,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 103",
+    "x": 1289.915,
+    "y": 180.922,
+    "z": 855.772,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 104",
+    "x": 1368.866,
+    "y": 215.52,
+    "z": 826.623,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 105",
+    "x": 1341.758,
+    "y": 220.767,
+    "z": 811.689,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 106",
+    "x": 1348.896,
+    "y": 222.696,
+    "z": 792.203,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MushroomEnkanomiya 107",
+    "x": 1318.347,
+    "y": 233.041,
+    "z": 678.394,
+    "delay_ms": 0
+  }
+]

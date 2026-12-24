@@ -1,0 +1,380 @@
+[
+  {
+    "name": "Res StarshroomUndergroundMines 1",
+    "x": 1110.736,
+    "y": 715.775,
+    "z": 361.143,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 2",
+    "x": 1154.03,
+    "y": 741.397,
+    "z": 298.35,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 3",
+    "x": 1112.079,
+    "y": 737.423,
+    "z": 295.543,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 4",
+    "x": 1065.347,
+    "y": 737.541,
+    "z": 301.525,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 5",
+    "x": 1028.802,
+    "y": 734.974,
+    "z": 292.344,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 6",
+    "x": 850.461,
+    "y": 733.914,
+    "z": 432.54,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 7",
+    "x": 866.549,
+    "y": 743.32,
+    "z": 462.598,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 8",
+    "x": 850.924,
+    "y": 804.959,
+    "z": 579.747,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 9",
+    "x": 859.231,
+    "y": 809.155,
+    "z": 559.577,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 10",
+    "x": 874.3,
+    "y": 809.413,
+    "z": 537.632,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 11",
+    "x": 869.885,
+    "y": 805.163,
+    "z": 512.527,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 12",
+    "x": 783.407,
+    "y": 753.653,
+    "z": 518.118,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 13",
+    "x": 741.803,
+    "y": 761.569,
+    "z": 441.274,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 14",
+    "x": 749.389,
+    "y": 761.432,
+    "z": 424.889,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 15",
+    "x": 783.639,
+    "y": 764.108,
+    "z": 431.44,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 16",
+    "x": 800.187,
+    "y": 720.787,
+    "z": 422.186,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 17",
+    "x": 772.641,
+    "y": 706.11,
+    "z": 441.102,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 18",
+    "x": 767.976,
+    "y": 712.118,
+    "z": 485.468,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 19",
+    "x": 827.588,
+    "y": 708.943,
+    "z": 492.15,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 20",
+    "x": 721.963,
+    "y": 402.43,
+    "z": 595.549,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 21",
+    "x": 719.941,
+    "y": 390.482,
+    "z": 623.208,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 22",
+    "x": 708.328,
+    "y": 385.423,
+    "z": 651.744,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 23",
+    "x": 692.361,
+    "y": 385.805,
+    "z": 654.543,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 24",
+    "x": 693.666,
+    "y": 387.153,
+    "z": 631.494,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 25",
+    "x": 689.622,
+    "y": 391.842,
+    "z": 599.069,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 26",
+    "x": 627.063,
+    "y": 395.989,
+    "z": 560.666,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 27",
+    "x": 439.631,
+    "y": 192.226,
+    "z": 704.245,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 28",
+    "x": 406.09,
+    "y": 181.476,
+    "z": 735.043,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 29",
+    "x": 404.795,
+    "y": 182.367,
+    "z": 771.132,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 30",
+    "x": 389.931,
+    "y": 184.417,
+    "z": 774.3,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 31",
+    "x": 345.368,
+    "y": 176.372,
+    "z": 811.433,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 32",
+    "x": 358.203,
+    "y": 180.376,
+    "z": 844.671,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 33",
+    "x": 363.977,
+    "y": 185.371,
+    "z": 884.887,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 34",
+    "x": 288.118,
+    "y": 175.051,
+    "z": 824.283,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 35",
+    "x": 256.624,
+    "y": 158.037,
+    "z": 781.509,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 36",
+    "x": 181.272,
+    "y": 154.642,
+    "z": 786.671,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 37",
+    "x": 191.467,
+    "y": 147.921,
+    "z": 725.521,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 38",
+    "x": 133.565,
+    "y": 146.489,
+    "z": 693.786,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 39",
+    "x": 81.144,
+    "y": 147.538,
+    "z": 716.25,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 40",
+    "x": 79.537,
+    "y": 144.64,
+    "z": 654.773,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 41",
+    "x": 127.723,
+    "y": 146.84,
+    "z": 643.357,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 42",
+    "x": 151.805,
+    "y": 266.671,
+    "z": 511.435,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 43",
+    "x": 135.537,
+    "y": 235.239,
+    "z": 431.18,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 44",
+    "x": 147.57,
+    "y": 232.683,
+    "z": 407.379,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 45",
+    "x": 117.245,
+    "y": 312.926,
+    "z": 321.766,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 46",
+    "x": 122.178,
+    "y": 234.673,
+    "z": 364.607,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 47",
+    "x": 142.031,
+    "y": 233.703,
+    "z": 386.538,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 48",
+    "x": 174.697,
+    "y": 233.429,
+    "z": 415.035,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 49",
+    "x": 192.31,
+    "y": 234.326,
+    "z": 391.034,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 50",
+    "x": 203.234,
+    "y": 231.804,
+    "z": 357.253,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 51",
+    "x": 236.678,
+    "y": 231.902,
+    "z": 342.254,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 52",
+    "x": 211.392,
+    "y": 145.313,
+    "z": 699.914,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 53",
+    "x": 234.166,
+    "y": 158.071,
+    "z": 700.883,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res StarshroomUndergroundMines 54",
+    "x": 271.207,
+    "y": 161.045,
+    "z": 740.136,
+    "delay_ms": 0
+  }
+]

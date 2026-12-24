@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Mob RuinGuardUndergroundMines 1",
+    "x": 167.47,
+    "y": 320.611,
+    "z": 311.398,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardUndergroundMines 2",
+    "x": 191.382,
+    "y": 320.209,
+    "z": 301.205,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardUndergroundMines 3",
+    "x": 268.858,
+    "y": 305.447,
+    "z": 401.143,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardUndergroundMines 4",
+    "x": 612.608,
+    "y": 402.352,
+    "z": 659.217,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardUndergroundMines 5",
+    "x": 621.188,
+    "y": 397.732,
+    "z": 671.784,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardUndergroundMines 6",
+    "x": 834.084,
+    "y": 936.55,
+    "z": 948.256,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardUndergroundMines 7",
+    "x": 810.051,
+    "y": 954.028,
+    "z": 1022.061,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardUndergroundMines 8",
+    "x": 681.905,
+    "y": 936.841,
+    "z": 1080.92,
+    "delay_ms": 0
+  }
+]

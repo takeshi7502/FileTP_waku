@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Wild FishEnkanomiya 1",
+    "x": -479.58,
+    "y": 199.668,
+    "z": 1494.242,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild FishEnkanomiya 2",
+    "x": -439.017,
+    "y": 180.492,
+    "z": 1476.611,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild FishEnkanomiya 3",
+    "x": -208.889,
+    "y": 175.0,
+    "z": 430.665,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild FishEnkanomiya 4",
+    "x": -139.296,
+    "y": 188.95,
+    "z": 401.426,
+    "delay_ms": 0
+  }
+]

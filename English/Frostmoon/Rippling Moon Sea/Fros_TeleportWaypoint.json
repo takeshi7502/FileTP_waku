@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Fros TeleportWaypoint 1",
+    "x": 1064.766,
+    "y": 110.077,
+    "z": -371.888,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 2",
+    "x": 1170.988,
+    "y": 148.445,
+    "z": -210.326,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 3",
+    "x": 1067.739,
+    "y": 104.593,
+    "z": 131.29,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 4",
+    "x": 744.498,
+    "y": 72.627,
+    "z": 269.028,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 5",
+    "x": 1576.455,
+    "y": 60.526,
+    "z": 867.106,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 6",
+    "x": 1597.512,
+    "y": 93.869,
+    "z": 505.788,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 7",
+    "x": 2211.016,
+    "y": 39.03,
+    "z": 115.819,
+    "delay_ms": 0
+  }
+]

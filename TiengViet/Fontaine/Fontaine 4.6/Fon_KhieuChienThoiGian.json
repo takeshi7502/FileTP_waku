@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Fon KhieuChienThoiGian 1",
+    "x": 1075.44,
+    "y": 281.332,
+    "z": 4304.15,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon KhieuChienThoiGian 2",
+    "x": 1345.28,
+    "y": 281.414,
+    "z": 4344.11,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon KhieuChienThoiGian 3",
+    "x": 1262.97,
+    "y": 109.842,
+    "z": 3884.86,
+    "delay_ms": 0
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Nat WorldQuestUnexpectedEvents 1",
+    "x": -1848.595,
+    "y": 152.769,
+    "z": 9645.792,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat WorldQuestUnexpectedEvents 2",
+    "x": -1821.98,
+    "y": 155.875,
+    "z": 9723.951,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat WorldQuestUnexpectedEvents 3",
+    "x": -1785.659,
+    "y": 135.086,
+    "z": 9753.635,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat WorldQuestUnexpectedEvents 4",
+    "x": -1415.378,
+    "y": 208.315,
+    "z": 9889.474,
+    "delay_ms": 0
+  }
+]

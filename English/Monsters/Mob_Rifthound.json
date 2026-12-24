@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Mob Rifthound 1",
+    "x": -6298.901,
+    "y": 250.277,
+    "z": -2786.877,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 2",
+    "x": -6319.72,
+    "y": 208.1,
+    "z": -2692.617,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 3",
+    "x": -6468.068,
+    "y": 202.824,
+    "z": -2782.0,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 4",
+    "x": -6741.632,
+    "y": 201.925,
+    "z": -2751.328,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 5",
+    "x": -6745.19,
+    "y": 205.775,
+    "z": -2687.623,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 6",
+    "x": -6739.039,
+    "y": 201.748,
+    "z": -2556.398,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 7",
+    "x": -6609.813,
+    "y": 201.45,
+    "z": -2581.519,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 8",
+    "x": -6492.897,
+    "y": 201.283,
+    "z": -2519.629,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 9",
+    "x": -6312.297,
+    "y": 201.66,
+    "z": -2414.388,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 10",
+    "x": -6243.451,
+    "y": 201.216,
+    "z": -2390.839,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 11",
+    "x": -6225.135,
+    "y": 229.535,
+    "z": -2510.394,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 12",
+    "x": -6181.837,
+    "y": 225.808,
+    "z": -2449.409,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 13",
+    "x": -6170.213,
+    "y": 201.363,
+    "z": -2426.133,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 14",
+    "x": -6004.685,
+    "y": 204.761,
+    "z": -2479.015,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 15",
+    "x": -5912.244,
+    "y": 173.657,
+    "z": -2600.383,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 16",
+    "x": -5791.39,
+    "y": 201.216,
+    "z": -2483.867,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 17",
+    "x": -5777.128,
+    "y": 201.875,
+    "z": -2515.633,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 18",
+    "x": -5777.07,
+    "y": 201.482,
+    "z": -2552.137,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 19",
+    "x": -5808.812,
+    "y": 205.565,
+    "z": -2680.267,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 20",
+    "x": -6020.029,
+    "y": 184.494,
+    "z": -2867.157,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 21",
+    "x": -6014.917,
+    "y": 201.624,
+    "z": -3245.823,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 22",
+    "x": -4948.698,
+    "y": 201.944,
+    "z": -2521.726,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 23",
+    "x": -440.686,
+    "y": 223.101,
+    "z": 3742.985,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 24",
+    "x": -417.5,
+    "y": 217.605,
+    "z": 3743.733,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 25",
+    "x": -425.726,
+    "y": 214.801,
+    "z": 3766.019,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 26",
+    "x": -387.293,
+    "y": 122.78,
+    "z": 3921.202,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 27",
+    "x": -382.491,
+    "y": 127.309,
+    "z": 3948.882,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 28",
+    "x": -686.656,
+    "y": 135.608,
+    "z": 3908.266,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 29",
+    "x": -2475.281,
+    "y": -13.398,
+    "z": 5511.158,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob Rifthound 30",
+    "x": -2569.121,
+    "y": -13.408,
+    "z": 5618.238,
+    "delay_ms": 0
+  }
+]

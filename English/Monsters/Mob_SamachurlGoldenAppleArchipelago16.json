@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Mob SamachurlGoldenAppleArchipelago16 1",
+    "x": 533.42,
+    "y": 121.497,
+    "z": -140.674,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlGoldenAppleArchipelago16 2",
+    "x": 434.003,
+    "y": 167.463,
+    "z": -741.489,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlGoldenAppleArchipelago16 3",
+    "x": 223.594,
+    "y": 203.263,
+    "z": -496.669,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlGoldenAppleArchipelago16 4",
+    "x": -135.728,
+    "y": 126.063,
+    "z": -932.904,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlGoldenAppleArchipelago16 5",
+    "x": -290.797,
+    "y": 121.671,
+    "z": -787.259,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlGoldenAppleArchipelago16 6",
+    "x": -401.462,
+    "y": 124.898,
+    "z": -354.227,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlGoldenAppleArchipelago16 7",
+    "x": -624.617,
+    "y": 203.243,
+    "z": -350.879,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlGoldenAppleArchipelago16 8",
+    "x": -895.588,
+    "y": 127.172,
+    "z": -226.722,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlGoldenAppleArchipelago16 9",
+    "x": -639.984,
+    "y": 122.036,
+    "z": -114.913,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlGoldenAppleArchipelago16 10",
+    "x": -215.667,
+    "y": 121.892,
+    "z": -55.642,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlGoldenAppleArchipelago16 11",
+    "x": -236.064,
+    "y": 124.788,
+    "z": 102.161,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlGoldenAppleArchipelago16 12",
+    "x": -213.934,
+    "y": 124.707,
+    "z": 103.42,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlGoldenAppleArchipelago16 13",
+    "x": 221.568,
+    "y": 203.201,
+    "z": 600.828,
+    "delay_ms": 0
+  }
+]

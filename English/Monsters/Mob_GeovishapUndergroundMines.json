@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Mob GeovishapUndergroundMines 1",
+    "x": 293.501,
+    "y": 174.189,
+    "z": 820.792,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapUndergroundMines 2",
+    "x": 642.166,
+    "y": 708.157,
+    "z": 315.153,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapUndergroundMines 3",
+    "x": 692.498,
+    "y": 709.348,
+    "z": 385.596,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapUndergroundMines 4",
+    "x": 1127.128,
+    "y": 737.747,
+    "z": 292.177,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapUndergroundMines 5",
+    "x": 1061.404,
+    "y": 1010.495,
+    "z": 847.14,
+    "delay_ms": 0
+  }
+]

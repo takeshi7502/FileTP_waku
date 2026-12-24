@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Nod VoidSeaOutpostPuzzle 1",
+    "x": 5264.537,
+    "y": 242.503,
+    "z": 9611.984,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod VoidSeaOutpostPuzzle 2",
+    "x": 5476.303,
+    "y": 224.284,
+    "z": 9573.689,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod VoidSeaOutpostPuzzle 3",
+    "x": 5463.518,
+    "y": 253.285,
+    "z": 9764.521,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod VoidSeaOutpostPuzzle 4",
+    "x": 5523.964,
+    "y": 226.452,
+    "z": 9611.345,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod VoidSeaOutpostPuzzle 5",
+    "x": 5520.949,
+    "y": 227.198,
+    "z": 9566.995,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod VoidSeaOutpostPuzzle 6",
+    "x": 5401.992,
+    "y": 235.373,
+    "z": 9632.268,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod VoidSeaOutpostPuzzle 7",
+    "x": 5448.02,
+    "y": 228.96,
+    "z": 9549.499,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod VoidSeaOutpostPuzzle 8",
+    "x": 5263.563,
+    "y": 200.509,
+    "z": 9709.354,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod VoidSeaOutpostPuzzle 9",
+    "x": 5390.609,
+    "y": 202.773,
+    "z": 9692.29,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod VoidSeaOutpostPuzzle 10",
+    "x": 5589.533,
+    "y": 219.835,
+    "z": 9548.13,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod VoidSeaOutpostPuzzle 11",
+    "x": 5596.774,
+    "y": 219.91,
+    "z": 9552.592,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod VoidSeaOutpostPuzzle 12",
+    "x": 5546.362,
+    "y": 222.889,
+    "z": 9531.768,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod VoidSeaOutpostPuzzle 13",
+    "x": 5567.343,
+    "y": 204.443,
+    "z": 9498.991,
+    "delay_ms": 0
+  }
+]

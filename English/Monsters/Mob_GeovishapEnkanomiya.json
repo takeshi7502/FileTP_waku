@@ -1,0 +1,135 @@
+[
+  {
+    "name": "Mob GeovishapEnkanomiya 1",
+    "x": -262.699,
+    "y": 197.47,
+    "z": 1568.096,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapEnkanomiya 2",
+    "x": -401.32,
+    "y": 181.1,
+    "z": 1499.091,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapEnkanomiya 3",
+    "x": -376.929,
+    "y": 181.1,
+    "z": 1475.646,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapEnkanomiya 4",
+    "x": -440.136,
+    "y": 181.1,
+    "z": 1431.7,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapEnkanomiya 5",
+    "x": -311.879,
+    "y": 218.205,
+    "z": 359.371,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapEnkanomiya 6",
+    "x": 495.782,
+    "y": 173.4,
+    "z": 666.342,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapEnkanomiya 7",
+    "x": 636.055,
+    "y": 246.236,
+    "z": 775.577,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapEnkanomiya 8",
+    "x": 648.528,
+    "y": 244.145,
+    "z": 733.743,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapEnkanomiya 9",
+    "x": 651.704,
+    "y": 241.529,
+    "z": 711.908,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapEnkanomiya 10",
+    "x": 693.055,
+    "y": 241.975,
+    "z": 560.514,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapEnkanomiya 11",
+    "x": 702.971,
+    "y": 242.023,
+    "z": 537.419,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapEnkanomiya 12",
+    "x": 865.931,
+    "y": 217.023,
+    "z": 155.912,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapEnkanomiya 13",
+    "x": 878.661,
+    "y": 217.322,
+    "z": 136.293,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapEnkanomiya 14",
+    "x": 892.882,
+    "y": 217.365,
+    "z": 146.398,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapEnkanomiya 15",
+    "x": 443.292,
+    "y": 141.606,
+    "z": -173.698,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapEnkanomiya 16",
+    "x": 431.361,
+    "y": 142.009,
+    "z": -192.217,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapEnkanomiya 17",
+    "x": 452.563,
+    "y": 142.044,
+    "z": -192.362,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapEnkanomiya 18",
+    "x": 499.818,
+    "y": 131.735,
+    "z": -287.815,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob GeovishapEnkanomiya 19",
+    "x": 518.394,
+    "y": 133.484,
+    "z": -303.183,
+    "delay_ms": 0
+  }
+]

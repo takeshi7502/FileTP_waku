@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Nod DunannaAbyssChest 1",
+    "x": 5610.55,
+    "y": 194.457,
+    "z": 8488.698,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DunannaAbyssChest 2",
+    "x": 5824.446,
+    "y": 71.502,
+    "z": 8685.75,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DunannaAbyssChest 3",
+    "x": 5699.103,
+    "y": 49.304,
+    "z": 8735.184,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DunannaAbyssChest 4",
+    "x": 5790.305,
+    "y": 63.307,
+    "z": 8844.14,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DunannaAbyssChest 5",
+    "x": 5786.792,
+    "y": -105.882,
+    "z": 8472.432,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DunannaAbyssChest 6",
+    "x": 5766.57,
+    "y": -87.539,
+    "z": 8380.807,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DunannaAbyssChest 7",
+    "x": 5729.803,
+    "y": -81.752,
+    "z": 8380.747,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DunannaAbyssChest 8",
+    "x": 5672.901,
+    "y": -79.174,
+    "z": 8411.544,
+    "delay_ms": 0
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Quai TuanTraDiTichTamGioiLoHuongTe 1",
+    "x": -851.389,
+    "y": 156.738,
+    "z": -189.727,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai TuanTraDiTichTamGioiLoHuongTe 2",
+    "x": 142.062,
+    "y": 186.937,
+    "z": -426.254,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai TuanTraDiTichTamGioiLoHuongTe 3",
+    "x": 135.72,
+    "y": 187.083,
+    "z": -405.855,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai TuanTraDiTichTamGioiLoHuongTe 4",
+    "x": 557.704,
+    "y": 212.005,
+    "z": 758.741,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai TuanTraDiTichTamGioiLoHuongTe 5",
+    "x": 468.313,
+    "y": 196.056,
+    "z": 814.842,
+    "delay_ms": 0
+  }
+]

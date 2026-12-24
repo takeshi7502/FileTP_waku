@@ -1,0 +1,352 @@
+[
+  {
+    "name": "Li44 SpiritCarp 1",
+    "x": 1978.21,
+    "y": 295.113,
+    "z": 1593.95,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 2",
+    "x": 1662.3,
+    "y": 261.916,
+    "z": 1660.03,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 3",
+    "x": 1123.55,
+    "y": 354.276,
+    "z": 1941.99,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 4",
+    "x": 1831.1,
+    "y": 295.353,
+    "z": 1375.9,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 5",
+    "x": 1561.43,
+    "y": 177.919,
+    "z": 1750.11,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 6",
+    "x": 1521.66,
+    "y": 210.41,
+    "z": 1898.63,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 7",
+    "x": 1591.22,
+    "y": 212.78,
+    "z": 1919.54,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 8",
+    "x": 1539.23,
+    "y": 416.596,
+    "z": 1871.17,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 9",
+    "x": 1545.22,
+    "y": 435.53,
+    "z": 1968.86,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 10",
+    "x": 1388.57,
+    "y": 267.204,
+    "z": 1943.21,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 11",
+    "x": 1328.98,
+    "y": 242.105,
+    "z": 1745.49,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 12",
+    "x": 1203.29,
+    "y": 293.082,
+    "z": 1918.7,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 13",
+    "x": 1123.58,
+    "y": 356.251,
+    "z": 1941.72,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 14",
+    "x": 1164.02,
+    "y": 443.007,
+    "z": 2050.4,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 15",
+    "x": 1220.19,
+    "y": 329.986,
+    "z": 2144.65,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 16",
+    "x": 1072.65,
+    "y": 349.462,
+    "z": 2354.28,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 17",
+    "x": 1369.39,
+    "y": 378.637,
+    "z": 2105.75,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 18",
+    "x": 1439.98,
+    "y": 409.576,
+    "z": 2206.45,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 19",
+    "x": 1481.59,
+    "y": 278.555,
+    "z": 2194.16,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 20",
+    "x": 1558.1,
+    "y": 408.298,
+    "z": 2185.39,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 21",
+    "x": 1657.83,
+    "y": 377.564,
+    "z": 2344.94,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 22",
+    "x": 1526.65,
+    "y": 381.795,
+    "z": 2295.71,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 23",
+    "x": 1463.93,
+    "y": 423.962,
+    "z": 2342.86,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 24",
+    "x": 1639.41,
+    "y": 418.416,
+    "z": 2185.69,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 25",
+    "x": 1777.09,
+    "y": 336.54,
+    "z": 2184.26,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 26",
+    "x": 1750.81,
+    "y": 418.862,
+    "z": 2233.07,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 27",
+    "x": 2301.4,
+    "y": 302.813,
+    "z": 1516.61,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 28",
+    "x": 2386.84,
+    "y": 338.885,
+    "z": 1537.79,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 29",
+    "x": 2560.3,
+    "y": 367.821,
+    "z": 1796.67,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 30",
+    "x": 2469.94,
+    "y": 329.747,
+    "z": 1813.15,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 31",
+    "x": 2401.77,
+    "y": 378.179,
+    "z": 1966.5,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 32",
+    "x": 2144.09,
+    "y": 322.359,
+    "z": 1678.32,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 33",
+    "x": 2250.55,
+    "y": 428.593,
+    "z": 1844.53,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 34",
+    "x": 2177.13,
+    "y": 407.545,
+    "z": 1899.17,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 35",
+    "x": 2251.13,
+    "y": 444.524,
+    "z": 2005.38,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 36",
+    "x": 2008.24,
+    "y": 586.779,
+    "z": 2212.6,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 37",
+    "x": 1903.06,
+    "y": 391.778,
+    "z": 2075.27,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 38",
+    "x": 2369.07,
+    "y": 339.258,
+    "z": 2161.88,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 39",
+    "x": 2512.72,
+    "y": 458.585,
+    "z": 2150.1,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 40",
+    "x": 2624.97,
+    "y": 342.322,
+    "z": 2254.62,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 41",
+    "x": 2555.52,
+    "y": 383.355,
+    "z": 2374.21,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 42",
+    "x": 2651.29,
+    "y": 413.912,
+    "z": 2463.7,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 43",
+    "x": 2524.07,
+    "y": 603.689,
+    "z": 2625.92,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 44",
+    "x": 2332.32,
+    "y": 518.763,
+    "z": 2511.19,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 45",
+    "x": 2173.78,
+    "y": 436.519,
+    "z": 2612.96,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 46",
+    "x": 2054.01,
+    "y": 364.381,
+    "z": 2715.44,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 47",
+    "x": 1937.31,
+    "y": 481.273,
+    "z": 2607.22,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 48",
+    "x": 1519.9,
+    "y": 402.688,
+    "z": 2878.23,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 49",
+    "x": 1435.92,
+    "y": 434.201,
+    "z": 2749.17,
+    "delay_ms": 0
+  },
+  {
+    "name": "Li44 SpiritCarp 50",
+    "x": 2225.25,
+    "y": 362.883,
+    "z": 2069.25,
+    "delay_ms": 0
+  }
+]

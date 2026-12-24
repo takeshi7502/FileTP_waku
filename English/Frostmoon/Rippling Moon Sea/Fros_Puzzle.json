@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Fros Puzzle 1",
+    "x": 627.971,
+    "y": 80.709,
+    "z": 331.19,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros Puzzle 2",
+    "x": 766.692,
+    "y": 76.761,
+    "z": 365.479,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros Puzzle 3",
+    "x": 600.026,
+    "y": 51.568,
+    "z": 488.014,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros Puzzle 4",
+    "x": 576.291,
+    "y": 53.926,
+    "z": 482.229,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros Puzzle 5",
+    "x": 666.391,
+    "y": 58.778,
+    "z": 373.968,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros Puzzle 6",
+    "x": 675.136,
+    "y": 58.896,
+    "z": 377.867,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros Puzzle 7",
+    "x": 670.148,
+    "y": 58.429,
+    "z": 383.772,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros Puzzle 8",
+    "x": 642.84,
+    "y": 65.74,
+    "z": 400.591,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros Puzzle 9",
+    "x": 1828.087,
+    "y": 86.703,
+    "z": 461.218,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros Puzzle 10",
+    "x": 1839.658,
+    "y": 65.658,
+    "z": 351.031,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros Puzzle 11",
+    "x": 2110.01,
+    "y": 52.747,
+    "z": 284.485,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros Puzzle 12",
+    "x": 2206.192,
+    "y": 45.533,
+    "z": 96.958,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros Puzzle 13",
+    "x": 2383.999,
+    "y": 41.307,
+    "z": 97.304,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros Puzzle 14",
+    "x": 2385.468,
+    "y": 65.316,
+    "z": 83.229,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros Puzzle 15",
+    "x": 2284.047,
+    "y": 47.804,
+    "z": -48.037,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros Puzzle 16",
+    "x": 2287.409,
+    "y": 170.449,
+    "z": 41.79,
+    "delay_ms": 0
+  }
+]

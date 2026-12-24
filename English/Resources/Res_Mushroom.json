@@ -1,0 +1,4489 @@
+[
+  {
+    "name": "Res Mushroom 1",
+    "x": -1862.926,
+    "y": 192.989,
+    "z": -4237.003,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 2",
+    "x": -4325.421,
+    "y": 229.189,
+    "z": -4218.495,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 3",
+    "x": -4343.733,
+    "y": 208.618,
+    "z": -4211.161,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 4",
+    "x": -4349.352,
+    "y": 209.082,
+    "z": -4192.634,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 5",
+    "x": -4359.88,
+    "y": 243.161,
+    "z": -4206.745,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 6",
+    "x": -4354.0,
+    "y": 212.534,
+    "z": -3833.526,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 7",
+    "x": -4362.652,
+    "y": 198.766,
+    "z": -3806.33,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 8",
+    "x": -3715.552,
+    "y": 262.258,
+    "z": -2973.447,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 9",
+    "x": -3835.004,
+    "y": 201.683,
+    "z": -2946.906,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 10",
+    "x": -3589.897,
+    "y": 166.045,
+    "z": -844.189,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 11",
+    "x": -258.164,
+    "y": 223.684,
+    "z": -955.25,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 12",
+    "x": 224.943,
+    "y": 228.458,
+    "z": 170.745,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 13",
+    "x": 200.284,
+    "y": 236.322,
+    "z": 218.602,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 14",
+    "x": 178.76,
+    "y": 236.634,
+    "z": 223.19,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 15",
+    "x": 85.459,
+    "y": 258.959,
+    "z": 204.016,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 16",
+    "x": 63.776,
+    "y": 252.487,
+    "z": 266.492,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 17",
+    "x": 39.371,
+    "y": 258.133,
+    "z": 254.431,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 18",
+    "x": 48.057,
+    "y": 254.941,
+    "z": 287.412,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 19",
+    "x": 33.274,
+    "y": 260.495,
+    "z": 297.316,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 20",
+    "x": -29.008,
+    "y": 279.272,
+    "z": 143.874,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 21",
+    "x": -55.121,
+    "y": 277.338,
+    "z": 135.925,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 22",
+    "x": -113.155,
+    "y": 277.111,
+    "z": 58.68,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 23",
+    "x": -131.518,
+    "y": 287.192,
+    "z": 81.227,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 24",
+    "x": -207.166,
+    "y": 279.811,
+    "z": 71.382,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 25",
+    "x": -253.813,
+    "y": 239.926,
+    "z": 92.973,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 26",
+    "x": -245.467,
+    "y": 237.907,
+    "z": 115.628,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 27",
+    "x": -219.286,
+    "y": 241.0,
+    "z": 144.223,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 28",
+    "x": -189.002,
+    "y": 293.687,
+    "z": 216.789,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 29",
+    "x": -102.168,
+    "y": 287.349,
+    "z": 305.691,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 30",
+    "x": -64.412,
+    "y": 273.615,
+    "z": 314.481,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 31",
+    "x": -14.992,
+    "y": 278.161,
+    "z": 361.075,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 32",
+    "x": 10.028,
+    "y": 270.491,
+    "z": 365.697,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 33",
+    "x": 49.692,
+    "y": 259.253,
+    "z": 306.059,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 34",
+    "x": 60.527,
+    "y": 258.583,
+    "z": 318.712,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 35",
+    "x": 73.258,
+    "y": 253.565,
+    "z": 303.241,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 36",
+    "x": 177.564,
+    "y": 224.277,
+    "z": 321.24,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 37",
+    "x": 211.321,
+    "y": 206.66,
+    "z": 399.235,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 38",
+    "x": 290.502,
+    "y": 222.498,
+    "z": 264.788,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 39",
+    "x": 305.269,
+    "y": 220.15,
+    "z": 274.706,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 40",
+    "x": 295.694,
+    "y": 220.585,
+    "z": 389.514,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 41",
+    "x": 321.195,
+    "y": 228.128,
+    "z": 360.945,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 42",
+    "x": 365.238,
+    "y": 218.114,
+    "z": 350.923,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 43",
+    "x": 366.982,
+    "y": 220.497,
+    "z": 369.988,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 44",
+    "x": 362.877,
+    "y": 209.019,
+    "z": 133.273,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 45",
+    "x": 454.707,
+    "y": 197.304,
+    "z": 187.394,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 46",
+    "x": 471.391,
+    "y": 196.485,
+    "z": 203.114,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 47",
+    "x": 493.099,
+    "y": 196.14,
+    "z": 202.372,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 48",
+    "x": 508.296,
+    "y": 196.606,
+    "z": 193.015,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 49",
+    "x": 508.712,
+    "y": 196.606,
+    "z": 211.968,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 50",
+    "x": 492.997,
+    "y": 196.18,
+    "z": 237.611,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 51",
+    "x": 473.485,
+    "y": 199.754,
+    "z": 274.829,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 52",
+    "x": 462.659,
+    "y": 214.921,
+    "z": 403.536,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 53",
+    "x": 450.045,
+    "y": 216.37,
+    "z": 422.394,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 54",
+    "x": 466.451,
+    "y": 215.532,
+    "z": 437.813,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 55",
+    "x": 341.429,
+    "y": 205.513,
+    "z": 453.517,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 56",
+    "x": 319.829,
+    "y": 205.055,
+    "z": 477.266,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 57",
+    "x": 310.08,
+    "y": 202.579,
+    "z": 499.415,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 58",
+    "x": 376.48,
+    "y": 204.732,
+    "z": 579.306,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 59",
+    "x": 367.197,
+    "y": 205.762,
+    "z": 592.981,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 60",
+    "x": 424.282,
+    "y": 205.86,
+    "z": 626.211,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 61",
+    "x": 373.786,
+    "y": 220.669,
+    "z": 664.696,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 62",
+    "x": 240.051,
+    "y": 201.522,
+    "z": 717.042,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 63",
+    "x": -4.248,
+    "y": 242.681,
+    "z": 719.784,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 64",
+    "x": -26.801,
+    "y": 252.52,
+    "z": 711.985,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 65",
+    "x": 63.31,
+    "y": 210.571,
+    "z": 653.766,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 66",
+    "x": 50.317,
+    "y": 213.276,
+    "z": 660.704,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 67",
+    "x": 58.35,
+    "y": 210.775,
+    "z": 636.289,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 68",
+    "x": -179.273,
+    "y": 329.721,
+    "z": 649.157,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 69",
+    "x": -310.338,
+    "y": 367.937,
+    "z": 483.795,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 70",
+    "x": -122.796,
+    "y": 281.188,
+    "z": 517.937,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 71",
+    "x": -137.047,
+    "y": 289.257,
+    "z": 478.037,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 72",
+    "x": -124.179,
+    "y": 286.424,
+    "z": 468.919,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 73",
+    "x": -100.64,
+    "y": 274.912,
+    "z": 467.302,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 74",
+    "x": -79.056,
+    "y": 270.378,
+    "z": 485.999,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 75",
+    "x": -0.051,
+    "y": 237.149,
+    "z": 514.833,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 76",
+    "x": 361.686,
+    "y": 222.119,
+    "z": 695.327,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 77",
+    "x": 421.449,
+    "y": 204.293,
+    "z": 705.173,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 78",
+    "x": 413.0,
+    "y": 220.451,
+    "z": 730.152,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 79",
+    "x": 427.088,
+    "y": 197.291,
+    "z": 742.358,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 80",
+    "x": 485.225,
+    "y": 204.117,
+    "z": 698.401,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 81",
+    "x": 490.654,
+    "y": 203.711,
+    "z": 719.732,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 82",
+    "x": 506.198,
+    "y": 203.029,
+    "z": 706.002,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 83",
+    "x": 563.701,
+    "y": 204.065,
+    "z": 677.544,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 84",
+    "x": 553.003,
+    "y": 203.073,
+    "z": 690.813,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 85",
+    "x": 546.784,
+    "y": 202.551,
+    "z": 705.219,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 86",
+    "x": 510.561,
+    "y": 203.154,
+    "z": 725.83,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 87",
+    "x": 472.595,
+    "y": 223.231,
+    "z": 786.088,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 88",
+    "x": 484.484,
+    "y": 220.188,
+    "z": 814.272,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 89",
+    "x": 337.069,
+    "y": 224.735,
+    "z": 795.965,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 90",
+    "x": 284.919,
+    "y": 219.853,
+    "z": 887.342,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 91",
+    "x": 298.031,
+    "y": 218.141,
+    "z": 910.101,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 92",
+    "x": 226.468,
+    "y": 209.779,
+    "z": 881.178,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 93",
+    "x": 174.392,
+    "y": 210.354,
+    "z": 862.596,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 94",
+    "x": 67.647,
+    "y": 239.178,
+    "z": 888.235,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 95",
+    "x": 72.935,
+    "y": 245.831,
+    "z": 906.597,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 96",
+    "x": 43.986,
+    "y": 286.249,
+    "z": 915.395,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 97",
+    "x": 14.885,
+    "y": 295.503,
+    "z": 919.95,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 98",
+    "x": -11.847,
+    "y": 291.865,
+    "z": 915.927,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 99",
+    "x": -360.142,
+    "y": 221.803,
+    "z": 1106.04,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 100",
+    "x": -872.31,
+    "y": 190.145,
+    "z": 1615.542,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 101",
+    "x": -744.148,
+    "y": 193.831,
+    "z": 1565.66,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 102",
+    "x": -522.966,
+    "y": 187.304,
+    "z": 1588.343,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 103",
+    "x": -545.506,
+    "y": 173.456,
+    "z": 1618.258,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 104",
+    "x": -540.936,
+    "y": 169.42,
+    "z": 1671.521,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 105",
+    "x": -530.899,
+    "y": 184.641,
+    "z": 1742.495,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 106",
+    "x": -506.519,
+    "y": 186.808,
+    "z": 1623.132,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 107",
+    "x": -465.345,
+    "y": 278.651,
+    "z": 2231.945,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 108",
+    "x": -583.132,
+    "y": 288.008,
+    "z": 2218.245,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 109",
+    "x": -911.548,
+    "y": 195.504,
+    "z": 2163.316,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 110",
+    "x": -903.096,
+    "y": 191.531,
+    "z": 2175.768,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 111",
+    "x": -877.084,
+    "y": 187.825,
+    "z": 2180.21,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 112",
+    "x": -852.313,
+    "y": 160.54,
+    "z": 2221.47,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 113",
+    "x": -865.132,
+    "y": 160.41,
+    "z": 2235.425,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 114",
+    "x": -813.813,
+    "y": 133.562,
+    "z": 2441.57,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 115",
+    "x": -799.515,
+    "y": 133.805,
+    "z": 2448.334,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 116",
+    "x": -849.248,
+    "y": 191.56,
+    "z": 2562.991,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 117",
+    "x": -854.912,
+    "y": 198.944,
+    "z": 2580.882,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 118",
+    "x": -800.988,
+    "y": 192.098,
+    "z": 2604.509,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 119",
+    "x": -792.686,
+    "y": 193.127,
+    "z": 2618.248,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 120",
+    "x": -871.67,
+    "y": 210.021,
+    "z": 2603.499,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 121",
+    "x": -954.733,
+    "y": 204.658,
+    "z": 2672.649,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 122",
+    "x": -1128.989,
+    "y": 210.633,
+    "z": 2655.641,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 123",
+    "x": -1135.456,
+    "y": 215.302,
+    "z": 2668.869,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 124",
+    "x": -1238.133,
+    "y": 204.176,
+    "z": 2695.333,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 125",
+    "x": -1033.967,
+    "y": 224.405,
+    "z": 2824.536,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 126",
+    "x": -960.744,
+    "y": 215.381,
+    "z": 2821.256,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 127",
+    "x": -957.183,
+    "y": 211.658,
+    "z": 2841.464,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 128",
+    "x": -971.612,
+    "y": 211.658,
+    "z": 2848.896,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 129",
+    "x": -907.091,
+    "y": 233.158,
+    "z": 2933.584,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 130",
+    "x": -889.528,
+    "y": 207.204,
+    "z": 2996.1,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 131",
+    "x": -874.803,
+    "y": 202.276,
+    "z": 3006.427,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 132",
+    "x": -924.849,
+    "y": 208.915,
+    "z": 2980.772,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 133",
+    "x": -962.869,
+    "y": 250.281,
+    "z": 2977.595,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 134",
+    "x": -995.235,
+    "y": 257.613,
+    "z": 3052.388,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 135",
+    "x": -1074.455,
+    "y": 201.684,
+    "z": 2938.21,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 136",
+    "x": -1090.356,
+    "y": 208.507,
+    "z": 2927.354,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 137",
+    "x": -1115.041,
+    "y": 215.473,
+    "z": 2940.237,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 138",
+    "x": -1135.731,
+    "y": 227.604,
+    "z": 2968.908,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 139",
+    "x": -1147.748,
+    "y": 241.044,
+    "z": 2956.315,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 140",
+    "x": -1215.67,
+    "y": 178.579,
+    "z": 2947.375,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 141",
+    "x": -1220.634,
+    "y": 177.825,
+    "z": 2976.018,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 142",
+    "x": -1385.962,
+    "y": 234.292,
+    "z": 2983.874,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 143",
+    "x": -1515.921,
+    "y": 231.736,
+    "z": 2918.126,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 144",
+    "x": -1620.167,
+    "y": 230.778,
+    "z": 2852.78,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 145",
+    "x": -1835.974,
+    "y": 252.99,
+    "z": 2880.086,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 146",
+    "x": -1948.75,
+    "y": 242.224,
+    "z": 2739.609,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 147",
+    "x": -1813.695,
+    "y": 212.628,
+    "z": 2479.412,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 148",
+    "x": -1800.442,
+    "y": 214.169,
+    "z": 2465.349,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 149",
+    "x": -1823.17,
+    "y": 215.775,
+    "z": 2458.513,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 150",
+    "x": -1835.644,
+    "y": 216.326,
+    "z": 2428.574,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 151",
+    "x": -1857.156,
+    "y": 220.499,
+    "z": 2409.6,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 152",
+    "x": -1744.987,
+    "y": 193.858,
+    "z": 2231.887,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 153",
+    "x": -1737.781,
+    "y": 194.795,
+    "z": 2144.979,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 154",
+    "x": -1647.755,
+    "y": 137.916,
+    "z": 2115.34,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 155",
+    "x": -1685.539,
+    "y": 203.223,
+    "z": 2280.837,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 156",
+    "x": -1568.07,
+    "y": 143.875,
+    "z": 2213.536,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 157",
+    "x": -1542.657,
+    "y": 152.189,
+    "z": 2234.617,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 158",
+    "x": -1500.349,
+    "y": 159.015,
+    "z": 2645.021,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 159",
+    "x": -1519.141,
+    "y": 149.316,
+    "z": 2650.631,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 160",
+    "x": -1535.527,
+    "y": 144.167,
+    "z": 2683.167,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 161",
+    "x": -1521.664,
+    "y": 147.427,
+    "z": 2672.088,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 162",
+    "x": -1486.508,
+    "y": 160.21,
+    "z": 2648.981,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 163",
+    "x": -1388.583,
+    "y": 205.435,
+    "z": 2665.38,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 164",
+    "x": -1408.001,
+    "y": 227.009,
+    "z": 2997.379,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 165",
+    "x": -1321.203,
+    "y": 179.1,
+    "z": 3156.569,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 166",
+    "x": -1330.4,
+    "y": 182.452,
+    "z": 3173.214,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 167",
+    "x": -1121.541,
+    "y": 191.33,
+    "z": 3613.52,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 168",
+    "x": -1105.622,
+    "y": 190.956,
+    "z": 3607.19,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 169",
+    "x": -987.445,
+    "y": 197.255,
+    "z": 3587.882,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 170",
+    "x": -874.476,
+    "y": 193.197,
+    "z": 3313.365,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 171",
+    "x": -845.212,
+    "y": 191.409,
+    "z": 3335.724,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 172",
+    "x": -817.022,
+    "y": 188.327,
+    "z": 3326.878,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 173",
+    "x": -845.725,
+    "y": 128.385,
+    "z": 3347.255,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 174",
+    "x": -882.55,
+    "y": 73.794,
+    "z": 3243.819,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 175",
+    "x": -836.285,
+    "y": 66.154,
+    "z": 3178.45,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 176",
+    "x": -833.964,
+    "y": 60.362,
+    "z": 3160.883,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 177",
+    "x": -883.845,
+    "y": 39.777,
+    "z": 3159.917,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 178",
+    "x": -886.106,
+    "y": 48.917,
+    "z": 3114.234,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 179",
+    "x": -902.203,
+    "y": 47.192,
+    "z": 3140.026,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 180",
+    "x": -909.39,
+    "y": 45.96,
+    "z": 3161.537,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 181",
+    "x": -919.729,
+    "y": 44.122,
+    "z": 3175.995,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 182",
+    "x": -925.011,
+    "y": 13.786,
+    "z": 3224.884,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 183",
+    "x": -911.09,
+    "y": 9.808,
+    "z": 3201.541,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 184",
+    "x": -869.197,
+    "y": 16.912,
+    "z": 3193.397,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 185",
+    "x": -875.232,
+    "y": 19.129,
+    "z": 3217.647,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 186",
+    "x": -870.217,
+    "y": 19.141,
+    "z": 3239.133,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 187",
+    "x": -854.177,
+    "y": 13.705,
+    "z": 3243.234,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 188",
+    "x": -889.033,
+    "y": 23.039,
+    "z": 3250.259,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 189",
+    "x": -837.415,
+    "y": 94.597,
+    "z": 3325.173,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 190",
+    "x": -829.223,
+    "y": 100.703,
+    "z": 3341.324,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 191",
+    "x": -832.043,
+    "y": 121.999,
+    "z": 3432.606,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 192",
+    "x": -811.572,
+    "y": 137.975,
+    "z": 3391.894,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 193",
+    "x": -776.172,
+    "y": 145.458,
+    "z": 3373.8,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 194",
+    "x": -754.55,
+    "y": 136.543,
+    "z": 3372.153,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 195",
+    "x": -759.26,
+    "y": 123.243,
+    "z": 3388.065,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 196",
+    "x": -736.076,
+    "y": 142.224,
+    "z": 3396.958,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 197",
+    "x": -741.866,
+    "y": 135.406,
+    "z": 3412.4,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 198",
+    "x": -716.112,
+    "y": 124.792,
+    "z": 3464.875,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 199",
+    "x": -694.168,
+    "y": 126.058,
+    "z": 3455.763,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 200",
+    "x": -687.517,
+    "y": 125.906,
+    "z": 3433.448,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 201",
+    "x": -672.858,
+    "y": 125.903,
+    "z": 3444.646,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 202",
+    "x": -646.012,
+    "y": 126.947,
+    "z": 3441.78,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 203",
+    "x": -640.428,
+    "y": 123.741,
+    "z": 3556.552,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 204",
+    "x": -653.969,
+    "y": 126.591,
+    "z": 3585.575,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 205",
+    "x": -602.295,
+    "y": 122.047,
+    "z": 3566.671,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 206",
+    "x": -604.0,
+    "y": 129.262,
+    "z": 3624.978,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 207",
+    "x": -752.034,
+    "y": 211.096,
+    "z": 3663.401,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 208",
+    "x": -726.158,
+    "y": 216.562,
+    "z": 3679.606,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 209",
+    "x": -1721.743,
+    "y": 2.289,
+    "z": 5847.21,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 210",
+    "x": -596.921,
+    "y": 139.11,
+    "z": 6004.994,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 211",
+    "x": -570.522,
+    "y": 140.661,
+    "z": 5972.095,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 212",
+    "x": -368.971,
+    "y": 268.046,
+    "z": 3968.505,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 213",
+    "x": -321.656,
+    "y": 245.086,
+    "z": 3903.67,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 214",
+    "x": -596.923,
+    "y": 117.007,
+    "z": 3421.982,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 215",
+    "x": -627.7,
+    "y": 204.012,
+    "z": 3352.233,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 216",
+    "x": -493.265,
+    "y": 186.304,
+    "z": 3292.53,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 217",
+    "x": -485.328,
+    "y": 182.643,
+    "z": 3325.159,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 218",
+    "x": -184.178,
+    "y": 250.162,
+    "z": 3395.549,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 219",
+    "x": -327.03,
+    "y": 211.913,
+    "z": 3251.831,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 220",
+    "x": -356.095,
+    "y": 225.759,
+    "z": 3167.632,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 221",
+    "x": -345.315,
+    "y": 219.065,
+    "z": 3150.755,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 222",
+    "x": -353.325,
+    "y": 201.795,
+    "z": 3067.698,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 223",
+    "x": -323.183,
+    "y": 201.822,
+    "z": 3027.579,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 224",
+    "x": -614.27,
+    "y": 203.029,
+    "z": 2850.683,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 225",
+    "x": -166.086,
+    "y": 205.478,
+    "z": 2862.244,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 226",
+    "x": -153.578,
+    "y": 206.798,
+    "z": 2846.562,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 227",
+    "x": -75.378,
+    "y": 225.715,
+    "z": 2931.579,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 228",
+    "x": -58.498,
+    "y": 233.077,
+    "z": 2942.534,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 229",
+    "x": -39.107,
+    "y": 240.186,
+    "z": 2942.962,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 230",
+    "x": 9.137,
+    "y": 248.233,
+    "z": 2947.941,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 231",
+    "x": 54.214,
+    "y": 109.534,
+    "z": 2902.801,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 232",
+    "x": 106.004,
+    "y": 100.176,
+    "z": 2935.441,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 233",
+    "x": 137.357,
+    "y": 99.674,
+    "z": 2944.885,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 234",
+    "x": 165.75,
+    "y": 99.762,
+    "z": 2977.945,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 235",
+    "x": 224.944,
+    "y": 90.853,
+    "z": 3021.392,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 236",
+    "x": 255.64,
+    "y": 95.048,
+    "z": 2979.26,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 237",
+    "x": 227.216,
+    "y": 90.558,
+    "z": 2927.933,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 238",
+    "x": 196.047,
+    "y": 255.483,
+    "z": 2954.453,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 239",
+    "x": 178.12,
+    "y": 278.951,
+    "z": 2858.71,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 240",
+    "x": -22.669,
+    "y": 195.976,
+    "z": 2848.047,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 241",
+    "x": -24.932,
+    "y": 193.286,
+    "z": 2826.692,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 242",
+    "x": -44.646,
+    "y": 191.328,
+    "z": 2824.701,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 243",
+    "x": -111.431,
+    "y": 201.845,
+    "z": 2635.025,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 244",
+    "x": -70.919,
+    "y": 202.772,
+    "z": 2590.685,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 245",
+    "x": -150.646,
+    "y": 209.563,
+    "z": 2414.181,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 246",
+    "x": -302.301,
+    "y": 223.781,
+    "z": 2286.652,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 247",
+    "x": -73.467,
+    "y": 300.873,
+    "z": 2277.125,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 248",
+    "x": 202.584,
+    "y": 197.987,
+    "z": 1408.953,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 249",
+    "x": 220.94,
+    "y": 198.458,
+    "z": 1404.308,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 250",
+    "x": 23.59,
+    "y": 201.466,
+    "z": 1318.47,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 251",
+    "x": 73.758,
+    "y": 189.456,
+    "z": 1293.713,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 252",
+    "x": 206.31,
+    "y": 220.893,
+    "z": 1154.878,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 253",
+    "x": 210.979,
+    "y": 226.519,
+    "z": 1176.268,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 254",
+    "x": 226.76,
+    "y": 231.229,
+    "z": 1158.31,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 255",
+    "x": 268.129,
+    "y": 231.164,
+    "z": 1088.428,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 256",
+    "x": 699.415,
+    "y": 412.001,
+    "z": 1877.466,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 257",
+    "x": 1173.922,
+    "y": 268.328,
+    "z": 1337.172,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 258",
+    "x": 1210.863,
+    "y": 263.517,
+    "z": 1310.378,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 259",
+    "x": 1219.374,
+    "y": 262.788,
+    "z": 1295.58,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 260",
+    "x": 1349.074,
+    "y": 235.696,
+    "z": 1183.765,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 261",
+    "x": 1322.795,
+    "y": 231.303,
+    "z": 1148.84,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 262",
+    "x": 1484.913,
+    "y": 212.813,
+    "z": 1114.397,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 263",
+    "x": 1507.876,
+    "y": 206.577,
+    "z": 1099.809,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 264",
+    "x": 999.872,
+    "y": 258.966,
+    "z": 968.883,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 265",
+    "x": 918.344,
+    "y": 230.19,
+    "z": 958.858,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 266",
+    "x": 791.977,
+    "y": 255.783,
+    "z": 927.646,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 267",
+    "x": 600.888,
+    "y": 208.442,
+    "z": 933.918,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 268",
+    "x": 702.608,
+    "y": 207.263,
+    "z": 871.539,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 269",
+    "x": 747.744,
+    "y": 226.424,
+    "z": 676.754,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 270",
+    "x": 838.506,
+    "y": 222.752,
+    "z": 681.697,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 271",
+    "x": 932.352,
+    "y": 207.008,
+    "z": 618.785,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 272",
+    "x": 914.279,
+    "y": 236.604,
+    "z": 724.038,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 273",
+    "x": 895.13,
+    "y": 241.823,
+    "z": 742.092,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 274",
+    "x": 881.729,
+    "y": 231.584,
+    "z": 907.923,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 275",
+    "x": 988.931,
+    "y": 226.505,
+    "z": 862.211,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 276",
+    "x": 1096.375,
+    "y": 214.258,
+    "z": 906.543,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 277",
+    "x": 1365.426,
+    "y": 205.992,
+    "z": 639.775,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 278",
+    "x": 1374.984,
+    "y": 207.806,
+    "z": 591.105,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 279",
+    "x": 1375.154,
+    "y": 208.238,
+    "z": 558.883,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 280",
+    "x": 1442.066,
+    "y": 217.945,
+    "z": 528.704,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 281",
+    "x": 1535.885,
+    "y": 234.488,
+    "z": 514.455,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 282",
+    "x": 1573.026,
+    "y": 233.527,
+    "z": 541.94,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 283",
+    "x": 1555.969,
+    "y": 239.457,
+    "z": 508.417,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 284",
+    "x": 1564.652,
+    "y": 241.005,
+    "z": 489.847,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 285",
+    "x": 1552.966,
+    "y": 242.488,
+    "z": 467.312,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 286",
+    "x": 1489.678,
+    "y": 242.937,
+    "z": 439.324,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 287",
+    "x": 1679.058,
+    "y": 286.261,
+    "z": 403.287,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 288",
+    "x": 1666.204,
+    "y": 288.193,
+    "z": 362.78,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 289",
+    "x": 1950.938,
+    "y": 203.27,
+    "z": 841.469,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 290",
+    "x": 1968.997,
+    "y": 197.767,
+    "z": 842.829,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 291",
+    "x": 2095.608,
+    "y": 192.459,
+    "z": 783.734,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 292",
+    "x": 1945.685,
+    "y": 243.55,
+    "z": 623.166,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 293",
+    "x": 1756.236,
+    "y": 292.87,
+    "z": 420.456,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 294",
+    "x": 1713.345,
+    "y": 287.768,
+    "z": 371.38,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 295",
+    "x": 1701.435,
+    "y": 287.35,
+    "z": 346.661,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 296",
+    "x": 1678.907,
+    "y": 280.448,
+    "z": 306.787,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 297",
+    "x": 1645.601,
+    "y": 270.575,
+    "z": 307.687,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 298",
+    "x": 1650.081,
+    "y": 277.84,
+    "z": 325.117,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 299",
+    "x": 1645.181,
+    "y": 295.256,
+    "z": 372.133,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 300",
+    "x": 1618.033,
+    "y": 297.854,
+    "z": 386.551,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 301",
+    "x": 1590.848,
+    "y": 287.625,
+    "z": 360.187,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 302",
+    "x": 1521.707,
+    "y": 207.293,
+    "z": 297.189,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 303",
+    "x": 1487.388,
+    "y": 203.13,
+    "z": 339.435,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 304",
+    "x": 1468.432,
+    "y": 205.368,
+    "z": 357.87,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 305",
+    "x": 1236.977,
+    "y": 202.496,
+    "z": 365.559,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 306",
+    "x": 1087.642,
+    "y": 212.981,
+    "z": 411.716,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 307",
+    "x": 1033.479,
+    "y": 206.024,
+    "z": 396.694,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 308",
+    "x": 1047.852,
+    "y": 207.206,
+    "z": 365.983,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 309",
+    "x": 1077.355,
+    "y": 206.567,
+    "z": 372.282,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 310",
+    "x": 1091.303,
+    "y": 204.432,
+    "z": 333.223,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 311",
+    "x": 988.117,
+    "y": 202.442,
+    "z": 97.369,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 312",
+    "x": 967.873,
+    "y": 210.543,
+    "z": 37.646,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 313",
+    "x": 965.343,
+    "y": 214.436,
+    "z": -7.728,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 314",
+    "x": 954.929,
+    "y": 224.848,
+    "z": -30.634,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 315",
+    "x": 904.628,
+    "y": 217.381,
+    "z": -43.316,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 316",
+    "x": 1021.734,
+    "y": 222.385,
+    "z": -72.804,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 317",
+    "x": 960.181,
+    "y": 248.007,
+    "z": -114.71,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 318",
+    "x": 954.347,
+    "y": 249.438,
+    "z": -135.096,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 319",
+    "x": 986.65,
+    "y": 250.643,
+    "z": -129.185,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 320",
+    "x": 1003.599,
+    "y": 261.56,
+    "z": -206.451,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 321",
+    "x": 975.076,
+    "y": 257.083,
+    "z": -174.105,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 322",
+    "x": 944.222,
+    "y": 252.303,
+    "z": -163.081,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 323",
+    "x": 890.806,
+    "y": 271.518,
+    "z": -155.614,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 324",
+    "x": 862.52,
+    "y": 273.183,
+    "z": -169.993,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 325",
+    "x": 930.195,
+    "y": 256.171,
+    "z": -216.497,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 326",
+    "x": 976.837,
+    "y": 271.361,
+    "z": -318.622,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 327",
+    "x": 909.556,
+    "y": 275.02,
+    "z": -302.661,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 328",
+    "x": 917.667,
+    "y": 260.998,
+    "z": -264.355,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 329",
+    "x": 824.185,
+    "y": 251.92,
+    "z": -279.712,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 330",
+    "x": 773.524,
+    "y": 255.163,
+    "z": -343.073,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 331",
+    "x": 764.547,
+    "y": 258.05,
+    "z": -355.399,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 332",
+    "x": 747.368,
+    "y": 251.145,
+    "z": -334.408,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 333",
+    "x": 729.263,
+    "y": 251.346,
+    "z": -324.102,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 334",
+    "x": 716.769,
+    "y": 248.551,
+    "z": -307.721,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 335",
+    "x": 657.829,
+    "y": 289.874,
+    "z": -336.59,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 336",
+    "x": 614.791,
+    "y": 320.214,
+    "z": -249.879,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 337",
+    "x": 592.33,
+    "y": 273.459,
+    "z": -198.827,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 338",
+    "x": 636.588,
+    "y": 276.352,
+    "z": -202.477,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 339",
+    "x": 657.759,
+    "y": 264.854,
+    "z": -179.492,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 340",
+    "x": 768.5,
+    "y": 272.743,
+    "z": -121.595,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 341",
+    "x": 785.948,
+    "y": 210.063,
+    "z": -53.619,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 342",
+    "x": 742.599,
+    "y": 202.074,
+    "z": 185.165,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 343",
+    "x": 731.499,
+    "y": 204.752,
+    "z": 220.849,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 344",
+    "x": 719.734,
+    "y": 204.601,
+    "z": 233.502,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 345",
+    "x": 756.521,
+    "y": 206.389,
+    "z": 234.011,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 346",
+    "x": 692.101,
+    "y": 205.407,
+    "z": 257.653,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 347",
+    "x": 675.111,
+    "y": 204.585,
+    "z": 277.083,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 348",
+    "x": 642.26,
+    "y": 207.588,
+    "z": 376.653,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 349",
+    "x": 653.403,
+    "y": 208.491,
+    "z": 390.114,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 350",
+    "x": 704.014,
+    "y": 207.9,
+    "z": 354.33,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 351",
+    "x": 718.484,
+    "y": 202.801,
+    "z": 374.412,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 352",
+    "x": 1148.547,
+    "y": 201.555,
+    "z": 352.602,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 353",
+    "x": 1203.36,
+    "y": 204.666,
+    "z": 360.55,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 354",
+    "x": 1210.065,
+    "y": 202.263,
+    "z": 330.454,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 355",
+    "x": 1194.025,
+    "y": 201.429,
+    "z": 318.796,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 356",
+    "x": 1237.944,
+    "y": 202.041,
+    "z": 267.286,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 357",
+    "x": 1249.365,
+    "y": 201.706,
+    "z": 255.913,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 358",
+    "x": 1375.127,
+    "y": 201.682,
+    "z": 158.373,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 359",
+    "x": 1601.566,
+    "y": 251.925,
+    "z": 178.156,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 360",
+    "x": 1713.395,
+    "y": 209.077,
+    "z": 151.279,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 361",
+    "x": 1618.094,
+    "y": 211.301,
+    "z": 127.061,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 362",
+    "x": 1634.38,
+    "y": 206.615,
+    "z": 97.375,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 363",
+    "x": 1477.573,
+    "y": 236.356,
+    "z": 97.933,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 364",
+    "x": 1438.642,
+    "y": 206.436,
+    "z": -16.345,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 365",
+    "x": 1460.429,
+    "y": 206.78,
+    "z": -33.23,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 366",
+    "x": 1479.139,
+    "y": 210.972,
+    "z": -19.565,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 367",
+    "x": 1542.448,
+    "y": 235.171,
+    "z": -139.963,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 368",
+    "x": 1564.663,
+    "y": 247.188,
+    "z": -96.927,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 369",
+    "x": 1557.944,
+    "y": 259.348,
+    "z": -69.158,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 370",
+    "x": 1578.209,
+    "y": 262.229,
+    "z": -49.719,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 371",
+    "x": 1678.856,
+    "y": 265.4,
+    "z": -68.13,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 372",
+    "x": 1670.607,
+    "y": 255.052,
+    "z": -92.964,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 373",
+    "x": 1754.117,
+    "y": 274.491,
+    "z": -64.973,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 374",
+    "x": 1651.853,
+    "y": 245.139,
+    "z": -151.554,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 375",
+    "x": 1579.559,
+    "y": 226.25,
+    "z": -221.617,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 376",
+    "x": 1736.946,
+    "y": 211.131,
+    "z": -285.759,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 377",
+    "x": 1632.603,
+    "y": 204.572,
+    "z": -449.703,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 378",
+    "x": 1650.823,
+    "y": 206.258,
+    "z": -460.625,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 379",
+    "x": 1707.687,
+    "y": 207.473,
+    "z": -492.016,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 380",
+    "x": 1798.108,
+    "y": 216.524,
+    "z": -490.26,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 381",
+    "x": 1850.987,
+    "y": 226.827,
+    "z": -420.203,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 382",
+    "x": 1874.071,
+    "y": 245.631,
+    "z": -459.379,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 383",
+    "x": 1897.508,
+    "y": 246.475,
+    "z": -429.19,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 384",
+    "x": 1892.699,
+    "y": 224.506,
+    "z": -395.523,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 385",
+    "x": 1856.513,
+    "y": 205.065,
+    "z": -248.575,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 386",
+    "x": 1950.802,
+    "y": 216.265,
+    "z": -178.806,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 387",
+    "x": 1981.814,
+    "y": 222.828,
+    "z": -166.707,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 388",
+    "x": 2003.307,
+    "y": 211.175,
+    "z": -65.832,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 389",
+    "x": 2069.661,
+    "y": 206.71,
+    "z": -4.268,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 390",
+    "x": 2067.904,
+    "y": 209.145,
+    "z": -46.279,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 391",
+    "x": 2092.908,
+    "y": 226.001,
+    "z": 32.447,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 392",
+    "x": 2140.96,
+    "y": 228.722,
+    "z": 3.199,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 393",
+    "x": 2158.692,
+    "y": 216.97,
+    "z": -14.637,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 394",
+    "x": 2165.86,
+    "y": 216.484,
+    "z": -37.355,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 395",
+    "x": 2136.104,
+    "y": 232.255,
+    "z": -81.408,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 396",
+    "x": 2189.576,
+    "y": 247.053,
+    "z": -117.666,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 397",
+    "x": 2144.842,
+    "y": 268.728,
+    "z": -116.582,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 398",
+    "x": 1984.793,
+    "y": 262.825,
+    "z": -177.005,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 399",
+    "x": 2045.785,
+    "y": 260.419,
+    "z": -339.485,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 400",
+    "x": 2235.896,
+    "y": 272.425,
+    "z": -226.808,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 401",
+    "x": 2263.138,
+    "y": 272.914,
+    "z": -228.287,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 402",
+    "x": 2246.531,
+    "y": 228.701,
+    "z": -23.155,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 403",
+    "x": 2304.479,
+    "y": 244.353,
+    "z": -18.447,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 404",
+    "x": 2416.769,
+    "y": 209.604,
+    "z": 41.312,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 405",
+    "x": 2412.139,
+    "y": 209.396,
+    "z": 130.137,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 406",
+    "x": 2424.66,
+    "y": 217.618,
+    "z": 147.876,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 407",
+    "x": 2477.698,
+    "y": 206.683,
+    "z": 125.561,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 408",
+    "x": 2551.813,
+    "y": 207.856,
+    "z": 79.589,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 409",
+    "x": 2482.776,
+    "y": 209.508,
+    "z": 267.221,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 410",
+    "x": 2463.986,
+    "y": 210.828,
+    "z": 296.159,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 411",
+    "x": 2468.065,
+    "y": 211.7,
+    "z": 316.09,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 412",
+    "x": 2531.296,
+    "y": 208.044,
+    "z": 450.529,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 413",
+    "x": 2538.596,
+    "y": 183.866,
+    "z": 395.836,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 414",
+    "x": 2523.095,
+    "y": 191.565,
+    "z": 330.966,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 415",
+    "x": 2569.634,
+    "y": 207.996,
+    "z": 246.198,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 416",
+    "x": 2595.464,
+    "y": 230.574,
+    "z": 155.768,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 417",
+    "x": 2598.304,
+    "y": 230.526,
+    "z": 110.956,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 418",
+    "x": 2609.434,
+    "y": 229.702,
+    "z": 93.874,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 419",
+    "x": 2642.548,
+    "y": 230.56,
+    "z": 84.03,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 420",
+    "x": 2617.213,
+    "y": 230.92,
+    "z": 175.509,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 421",
+    "x": 2638.506,
+    "y": 230.917,
+    "z": 181.782,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 422",
+    "x": 2667.196,
+    "y": 230.705,
+    "z": 183.177,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 423",
+    "x": 2693.632,
+    "y": 211.133,
+    "z": 277.52,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 424",
+    "x": 2670.979,
+    "y": 208.752,
+    "z": 483.731,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 425",
+    "x": 2785.536,
+    "y": 208.603,
+    "z": 406.222,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 426",
+    "x": 2854.977,
+    "y": 233.702,
+    "z": 426.831,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 427",
+    "x": 2856.442,
+    "y": 221.146,
+    "z": 401.227,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 428",
+    "x": 2892.793,
+    "y": 220.589,
+    "z": 381.233,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 429",
+    "x": 2948.72,
+    "y": 223.607,
+    "z": 318.847,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 430",
+    "x": 2876.329,
+    "y": 211.927,
+    "z": 296.047,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 431",
+    "x": 2711.615,
+    "y": 208.014,
+    "z": 276.619,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 432",
+    "x": 2732.919,
+    "y": 219.204,
+    "z": 229.459,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 433",
+    "x": 2697.213,
+    "y": 230.601,
+    "z": 162.22,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 434",
+    "x": 2680.48,
+    "y": 230.545,
+    "z": 85.838,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 435",
+    "x": 2720.916,
+    "y": 207.825,
+    "z": 23.387,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 436",
+    "x": 2548.167,
+    "y": 209.044,
+    "z": -44.275,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 437",
+    "x": 2772.069,
+    "y": 220.257,
+    "z": -107.076,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 438",
+    "x": 2850.534,
+    "y": 213.045,
+    "z": 53.99,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 439",
+    "x": 2801.955,
+    "y": 208.141,
+    "z": 70.459,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 440",
+    "x": 2857.064,
+    "y": 211.857,
+    "z": 141.126,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 441",
+    "x": 2913.246,
+    "y": 212.923,
+    "z": 128.206,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 442",
+    "x": 3007.399,
+    "y": 216.639,
+    "z": 190.279,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 443",
+    "x": 2927.061,
+    "y": 210.492,
+    "z": 75.128,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 444",
+    "x": 2893.298,
+    "y": 209.85,
+    "z": 38.282,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 445",
+    "x": 2928.665,
+    "y": 218.888,
+    "z": -41.772,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 446",
+    "x": 2908.987,
+    "y": 219.732,
+    "z": -111.008,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 447",
+    "x": 2856.253,
+    "y": 227.683,
+    "z": -116.642,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 448",
+    "x": 2697.88,
+    "y": 214.286,
+    "z": -138.71,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 449",
+    "x": 2680.358,
+    "y": 209.578,
+    "z": -117.314,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 450",
+    "x": 2643.625,
+    "y": 213.736,
+    "z": -158.441,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 451",
+    "x": 2566.934,
+    "y": 219.352,
+    "z": -147.341,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 452",
+    "x": 2595.78,
+    "y": 213.412,
+    "z": -173.459,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 453",
+    "x": 2656.378,
+    "y": 214.237,
+    "z": -178.827,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 454",
+    "x": 2663.35,
+    "y": 243.854,
+    "z": -246.534,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 455",
+    "x": 2609.928,
+    "y": 271.274,
+    "z": -273.746,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 456",
+    "x": 2725.783,
+    "y": 250.122,
+    "z": -447.561,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 457",
+    "x": 2739.002,
+    "y": 250.264,
+    "z": -461.937,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 458",
+    "x": 2722.411,
+    "y": 246.515,
+    "z": -508.466,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 459",
+    "x": 2756.151,
+    "y": 251.791,
+    "z": -522.019,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 460",
+    "x": 2728.941,
+    "y": 247.732,
+    "z": -534.556,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 461",
+    "x": 2895.004,
+    "y": 234.224,
+    "z": -608.04,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 462",
+    "x": 2780.59,
+    "y": 212.468,
+    "z": -771.63,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 463",
+    "x": 2780.92,
+    "y": 217.902,
+    "z": -712.54,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 464",
+    "x": 2760.323,
+    "y": 222.319,
+    "z": -687.435,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 465",
+    "x": 2627.899,
+    "y": 206.234,
+    "z": -531.0,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 466",
+    "x": 2605.696,
+    "y": 209.026,
+    "z": -498.749,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 467",
+    "x": 2655.028,
+    "y": 229.119,
+    "z": -462.04,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 468",
+    "x": 2674.315,
+    "y": 237.078,
+    "z": -447.002,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 469",
+    "x": 2563.711,
+    "y": 255.341,
+    "z": -380.62,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 470",
+    "x": 2536.509,
+    "y": 252.864,
+    "z": -364.451,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 471",
+    "x": 2515.342,
+    "y": 249.453,
+    "z": -374.287,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 472",
+    "x": 2511.914,
+    "y": 255.334,
+    "z": -323.894,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 473",
+    "x": 2537.5,
+    "y": 258.7,
+    "z": -333.572,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 474",
+    "x": 2555.48,
+    "y": 259.098,
+    "z": -309.687,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 475",
+    "x": 2584.838,
+    "y": 264.231,
+    "z": -302.131,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 476",
+    "x": 2575.775,
+    "y": 264.681,
+    "z": -284.044,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 477",
+    "x": 2537.418,
+    "y": 258.567,
+    "z": -290.236,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 478",
+    "x": 2526.138,
+    "y": 265.889,
+    "z": -274.382,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 479",
+    "x": 2545.677,
+    "y": 262.873,
+    "z": -265.421,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 480",
+    "x": 2584.0,
+    "y": 266.799,
+    "z": -262.651,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 481",
+    "x": 2565.245,
+    "y": 269.727,
+    "z": -247.845,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 482",
+    "x": 2524.933,
+    "y": 265.363,
+    "z": -250.104,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 483",
+    "x": 2505.056,
+    "y": 264.006,
+    "z": -266.362,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 484",
+    "x": 2437.921,
+    "y": 299.299,
+    "z": -209.608,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 485",
+    "x": 2380.177,
+    "y": 299.07,
+    "z": -256.632,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 486",
+    "x": 2361.311,
+    "y": 283.114,
+    "z": -316.846,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 487",
+    "x": 2315.974,
+    "y": 248.1,
+    "z": -472.555,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 488",
+    "x": 2292.612,
+    "y": 244.252,
+    "z": -455.601,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 489",
+    "x": 2245.428,
+    "y": 237.548,
+    "z": -477.839,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 490",
+    "x": 2201.59,
+    "y": 223.161,
+    "z": -569.1,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 491",
+    "x": 2158.642,
+    "y": 210.816,
+    "z": -535.502,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 492",
+    "x": 2143.572,
+    "y": 212.719,
+    "z": -547.146,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 493",
+    "x": 2155.13,
+    "y": 219.541,
+    "z": -493.038,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 494",
+    "x": 1939.895,
+    "y": 251.541,
+    "z": -425.68,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 495",
+    "x": 1936.54,
+    "y": 253.989,
+    "z": -458.055,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 496",
+    "x": 1873.973,
+    "y": 255.085,
+    "z": -563.761,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 497",
+    "x": 1851.924,
+    "y": 251.09,
+    "z": -600.914,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 498",
+    "x": 1849.232,
+    "y": 249.116,
+    "z": -673.795,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 499",
+    "x": 1863.121,
+    "y": 223.893,
+    "z": -735.421,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 500",
+    "x": 1840.277,
+    "y": 248.632,
+    "z": -723.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 501",
+    "x": 1755.416,
+    "y": 244.391,
+    "z": -702.724,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 502",
+    "x": 1741.141,
+    "y": 264.147,
+    "z": -863.646,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 503",
+    "x": 1815.954,
+    "y": 238.13,
+    "z": -955.524,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 504",
+    "x": 1848.263,
+    "y": 240.699,
+    "z": -866.556,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 505",
+    "x": 1892.048,
+    "y": 227.923,
+    "z": -898.312,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 506",
+    "x": 1901.95,
+    "y": 231.44,
+    "z": -918.301,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 507",
+    "x": 1899.812,
+    "y": 245.373,
+    "z": -944.95,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 508",
+    "x": 1912.155,
+    "y": 243.505,
+    "z": -974.952,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 509",
+    "x": 1909.948,
+    "y": 225.075,
+    "z": -945.903,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 510",
+    "x": 1916.813,
+    "y": 225.01,
+    "z": -918.609,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 511",
+    "x": 1954.103,
+    "y": 208.481,
+    "z": -762.785,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 512",
+    "x": 1980.661,
+    "y": 209.142,
+    "z": -776.521,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 513",
+    "x": 1974.845,
+    "y": 221.465,
+    "z": -952.877,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 514",
+    "x": 1992.621,
+    "y": 213.814,
+    "z": -935.546,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 515",
+    "x": 2006.094,
+    "y": 212.345,
+    "z": -968.292,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 516",
+    "x": 2011.75,
+    "y": 214.159,
+    "z": -984.6,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 517",
+    "x": 2027.494,
+    "y": 211.269,
+    "z": -989.674,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 518",
+    "x": 2056.199,
+    "y": 208.122,
+    "z": -981.395,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 519",
+    "x": 2157.464,
+    "y": 211.075,
+    "z": -880.713,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 520",
+    "x": 2181.105,
+    "y": 210.436,
+    "z": -940.042,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 521",
+    "x": 2202.787,
+    "y": 211.161,
+    "z": -939.426,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 522",
+    "x": 2162.42,
+    "y": 210.148,
+    "z": -1030.159,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 523",
+    "x": 2193.433,
+    "y": 210.482,
+    "z": -1045.304,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 524",
+    "x": 2262.347,
+    "y": 210.301,
+    "z": -966.144,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 525",
+    "x": 2338.619,
+    "y": 209.315,
+    "z": -949.105,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 526",
+    "x": 2299.915,
+    "y": 206.672,
+    "z": -1077.589,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 527",
+    "x": 2341.594,
+    "y": 208.637,
+    "z": -1126.022,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 528",
+    "x": 2317.512,
+    "y": 209.362,
+    "z": -1134.499,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 529",
+    "x": 2433.856,
+    "y": 213.399,
+    "z": -1096.854,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 530",
+    "x": 2424.162,
+    "y": 211.116,
+    "z": -1127.069,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 531",
+    "x": 2406.042,
+    "y": 204.402,
+    "z": -1159.5,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 532",
+    "x": 2453.248,
+    "y": 211.141,
+    "z": -1291.758,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 533",
+    "x": 2451.994,
+    "y": 223.171,
+    "z": -1371.973,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 534",
+    "x": 2414.393,
+    "y": 252.065,
+    "z": -1383.375,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 535",
+    "x": 2418.374,
+    "y": 211.063,
+    "z": -1242.012,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 536",
+    "x": 2310.452,
+    "y": 211.211,
+    "z": -1178.736,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 537",
+    "x": 2205.736,
+    "y": 208.706,
+    "z": -1104.741,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 538",
+    "x": 2169.033,
+    "y": 211.597,
+    "z": -1111.002,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 539",
+    "x": 2124.653,
+    "y": 207.357,
+    "z": -1173.795,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 540",
+    "x": 2110.66,
+    "y": 208.631,
+    "z": -1055.435,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 541",
+    "x": 2021.793,
+    "y": 215.791,
+    "z": -1007.113,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 542",
+    "x": 1914.883,
+    "y": 245.453,
+    "z": -1028.203,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 543",
+    "x": 1798.886,
+    "y": 241.986,
+    "z": -1065.146,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 544",
+    "x": 1823.161,
+    "y": 236.764,
+    "z": -1069.137,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 545",
+    "x": 1812.98,
+    "y": 232.57,
+    "z": -1119.398,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 546",
+    "x": 1906.368,
+    "y": 203.198,
+    "z": -1132.902,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 547",
+    "x": 1912.589,
+    "y": 198.547,
+    "z": -1168.016,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 548",
+    "x": 1871.309,
+    "y": 199.932,
+    "z": -1158.394,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 549",
+    "x": 1847.246,
+    "y": 206.637,
+    "z": -1140.988,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 550",
+    "x": 1801.448,
+    "y": 212.842,
+    "z": -1213.83,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 551",
+    "x": 1790.712,
+    "y": 213.691,
+    "z": -1225.048,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 552",
+    "x": 1796.948,
+    "y": 203.227,
+    "z": -1291.247,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 553",
+    "x": 2091.692,
+    "y": 213.626,
+    "z": -1314.183,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 554",
+    "x": 2109.979,
+    "y": 217.156,
+    "z": -1315.186,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 555",
+    "x": 2215.607,
+    "y": 221.187,
+    "z": -1452.374,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 556",
+    "x": 2171.458,
+    "y": 216.787,
+    "z": -1487.246,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 557",
+    "x": 2186.89,
+    "y": 218.017,
+    "z": -1512.359,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 558",
+    "x": 2258.321,
+    "y": 250.727,
+    "z": -1620.101,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 559",
+    "x": 2615.841,
+    "y": 227.005,
+    "z": -1619.546,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 560",
+    "x": 2876.56,
+    "y": 240.154,
+    "z": -1711.554,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 561",
+    "x": 2918.661,
+    "y": 225.808,
+    "z": -1720.993,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 562",
+    "x": 2930.192,
+    "y": 224.021,
+    "z": -1747.044,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 563",
+    "x": 2949.867,
+    "y": 221.762,
+    "z": -1731.211,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 564",
+    "x": 2942.374,
+    "y": 226.983,
+    "z": -1701.861,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 565",
+    "x": 2903.498,
+    "y": 235.441,
+    "z": -1695.304,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 566",
+    "x": 2838.136,
+    "y": 270.731,
+    "z": -1597.365,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 567",
+    "x": 2795.404,
+    "y": 271.069,
+    "z": -1199.712,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 568",
+    "x": 2636.415,
+    "y": 230.084,
+    "z": -1339.901,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 569",
+    "x": 2569.458,
+    "y": 214.439,
+    "z": -1203.957,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 570",
+    "x": 2587.223,
+    "y": 219.128,
+    "z": -1261.953,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 571",
+    "x": 2625.11,
+    "y": 216.822,
+    "z": -1407.263,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 572",
+    "x": 2615.3,
+    "y": 215.695,
+    "z": -1432.802,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 573",
+    "x": 2575.141,
+    "y": 215.389,
+    "z": -1411.845,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 574",
+    "x": 2571.347,
+    "y": 214.303,
+    "z": -1430.168,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 575",
+    "x": 2595.249,
+    "y": 212.334,
+    "z": -1446.77,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 576",
+    "x": 2581.916,
+    "y": 217.118,
+    "z": -1462.428,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 577",
+    "x": 2555.183,
+    "y": 219.381,
+    "z": -1461.92,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 578",
+    "x": 2579.141,
+    "y": 233.61,
+    "z": -1512.818,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 579",
+    "x": 2621.32,
+    "y": 233.004,
+    "z": -1539.515,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 580",
+    "x": 2561.43,
+    "y": 232.17,
+    "z": -1585.13,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 581",
+    "x": 2421.963,
+    "y": 253.543,
+    "z": -1426.129,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 582",
+    "x": 2265.424,
+    "y": 246.935,
+    "z": -1561.8,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 583",
+    "x": 2063.34,
+    "y": 219.773,
+    "z": -1383.922,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 584",
+    "x": 2011.424,
+    "y": 207.649,
+    "z": -1389.372,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 585",
+    "x": 1942.479,
+    "y": 203.76,
+    "z": -1480.403,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 586",
+    "x": 1765.241,
+    "y": 203.726,
+    "z": -1308.19,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 587",
+    "x": 1674.562,
+    "y": 243.746,
+    "z": -1336.182,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 588",
+    "x": 1610.716,
+    "y": 253.516,
+    "z": -1291.359,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 589",
+    "x": 1674.686,
+    "y": 258.057,
+    "z": -1446.873,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 590",
+    "x": 1630.973,
+    "y": 259.162,
+    "z": -1417.176,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 591",
+    "x": 1605.026,
+    "y": 254.36,
+    "z": -1421.35,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 592",
+    "x": 1595.58,
+    "y": 247.234,
+    "z": -1552.798,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 593",
+    "x": 1604.763,
+    "y": 247.109,
+    "z": -1557.837,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 594",
+    "x": 1645.061,
+    "y": 245.564,
+    "z": -1593.279,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 595",
+    "x": 1636.889,
+    "y": 246.209,
+    "z": -1607.007,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 596",
+    "x": 1579.194,
+    "y": 250.042,
+    "z": -1665.169,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 597",
+    "x": 1493.968,
+    "y": 246.841,
+    "z": -1634.848,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 598",
+    "x": 1496.565,
+    "y": 261.737,
+    "z": -1699.025,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 599",
+    "x": 1512.302,
+    "y": 262.471,
+    "z": -1703.743,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 600",
+    "x": 1494.876,
+    "y": 264.55,
+    "z": -1713.419,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 601",
+    "x": 1397.563,
+    "y": 268.145,
+    "z": -1700.332,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 602",
+    "x": 1409.733,
+    "y": 269.749,
+    "z": -1659.06,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 603",
+    "x": 1406.366,
+    "y": 241.978,
+    "z": -1616.596,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 604",
+    "x": 1392.225,
+    "y": 238.42,
+    "z": -1596.856,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 605",
+    "x": 1427.912,
+    "y": 240.109,
+    "z": -1562.917,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 606",
+    "x": 1433.012,
+    "y": 239.958,
+    "z": -1541.127,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 607",
+    "x": 1428.609,
+    "y": 238.055,
+    "z": -1491.921,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 608",
+    "x": 1387.694,
+    "y": 240.374,
+    "z": -1460.401,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 609",
+    "x": 1360.84,
+    "y": 239.972,
+    "z": -1469.702,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 610",
+    "x": 1375.765,
+    "y": 237.413,
+    "z": -1487.092,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 611",
+    "x": 1350.548,
+    "y": 242.119,
+    "z": -1488.035,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 612",
+    "x": 1328.975,
+    "y": 248.247,
+    "z": -1503.634,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 613",
+    "x": 1329.148,
+    "y": 251.917,
+    "z": -1583.652,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 614",
+    "x": 1338.562,
+    "y": 237.965,
+    "z": -1563.569,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 615",
+    "x": 1300.706,
+    "y": 250.576,
+    "z": -1558.612,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 616",
+    "x": 1260.438,
+    "y": 257.379,
+    "z": -1541.139,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 617",
+    "x": 1226.043,
+    "y": 256.245,
+    "z": -1429.279,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 618",
+    "x": 1211.07,
+    "y": 259.645,
+    "z": -1427.095,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 619",
+    "x": 1233.335,
+    "y": 259.827,
+    "z": -1547.029,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 620",
+    "x": 1218.202,
+    "y": 260.364,
+    "z": -1556.702,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 621",
+    "x": 1197.905,
+    "y": 260.036,
+    "z": -1553.605,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 622",
+    "x": 1241.667,
+    "y": 262.289,
+    "z": -1651.139,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 623",
+    "x": 1207.988,
+    "y": 267.374,
+    "z": -1672.828,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 624",
+    "x": 1243.722,
+    "y": 261.885,
+    "z": -1661.563,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 625",
+    "x": 1360.334,
+    "y": 256.992,
+    "z": -1678.557,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 626",
+    "x": 1323.455,
+    "y": 261.615,
+    "z": -1709.273,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 627",
+    "x": 1298.198,
+    "y": 262.0,
+    "z": -1714.279,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 628",
+    "x": 1326.774,
+    "y": 275.496,
+    "z": -1731.181,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 629",
+    "x": 1334.354,
+    "y": 283.788,
+    "z": -1803.224,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 630",
+    "x": 1362.009,
+    "y": 286.588,
+    "z": -1818.246,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 631",
+    "x": 1363.833,
+    "y": 268.434,
+    "z": -1751.926,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 632",
+    "x": 1431.883,
+    "y": 271.958,
+    "z": -1772.932,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 633",
+    "x": 1424.86,
+    "y": 274.903,
+    "z": -1788.832,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 634",
+    "x": 1447.23,
+    "y": 274.091,
+    "z": -1788.662,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 635",
+    "x": 1454.842,
+    "y": 282.689,
+    "z": -1853.966,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 636",
+    "x": 1402.973,
+    "y": 302.32,
+    "z": -1851.67,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 637",
+    "x": 1357.78,
+    "y": 304.601,
+    "z": -1896.372,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 638",
+    "x": 1385.987,
+    "y": 323.111,
+    "z": -1975.25,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 639",
+    "x": 1464.137,
+    "y": 313.285,
+    "z": -1954.193,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 640",
+    "x": 1495.221,
+    "y": 311.913,
+    "z": -1962.835,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res Mushroom 641",
+    "x": 1514.661,
+    "y": 312.026,
+    "z": -1955.538,
+    "delay_ms": 0
+  }
+]

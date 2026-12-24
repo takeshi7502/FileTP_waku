@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Quai HuyenVanThu 1",
+    "x": 844.671,
+    "y": 256.584,
+    "z": 2148.626,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HuyenVanThu 2",
+    "x": 844.001,
+    "y": 260.89,
+    "z": 2122.923,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HuyenVanThu 3",
+    "x": 1142.508,
+    "y": 275.323,
+    "z": 2221.91,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HuyenVanThu 4",
+    "x": 1215.521,
+    "y": 295.758,
+    "z": 2157.08,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HuyenVanThu 5",
+    "x": 1295.032,
+    "y": 348.915,
+    "z": 2099.559,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HuyenVanThu 6",
+    "x": 1184.485,
+    "y": 216.136,
+    "z": 1856.975,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HuyenVanThu 7",
+    "x": 1512.373,
+    "y": 298.32,
+    "z": 1732.822,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HuyenVanThu 8",
+    "x": 1613.614,
+    "y": 283.509,
+    "z": 1557.953,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HuyenVanThu 9",
+    "x": 1556.987,
+    "y": 449.251,
+    "z": 2036.913,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HuyenVanThu 10",
+    "x": 1540.215,
+    "y": 441.347,
+    "z": 2028.005,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HuyenVanThu 11",
+    "x": 1399.543,
+    "y": 338.478,
+    "z": 2290.309,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HuyenVanThu 12",
+    "x": 1408.395,
+    "y": 350.603,
+    "z": 2393.887,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HuyenVanThu 13",
+    "x": 1508.035,
+    "y": 280.0,
+    "z": 2379.673,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HuyenVanThu 14",
+    "x": 1667.767,
+    "y": 397.585,
+    "z": 2245.979,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HuyenVanThu 15",
+    "x": 1710.636,
+    "y": 437.008,
+    "z": 2222.322,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HuyenVanThu 16",
+    "x": 1768.186,
+    "y": 348.868,
+    "z": 2054.935,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HuyenVanThu 17",
+    "x": 2150.38,
+    "y": 385.794,
+    "z": 1969.756,
+    "delay_ms": 0
+  }
+]

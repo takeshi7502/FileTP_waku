@@ -1,0 +1,184 @@
+[
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 1",
+    "x": 274.632,
+    "y": 146.113,
+    "z": 921.82,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 2",
+    "x": 369.409,
+    "y": 146.85,
+    "z": 925.211,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 3",
+    "x": 363.233,
+    "y": 147.19,
+    "z": 909.65,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 4",
+    "x": 440.822,
+    "y": 135.975,
+    "z": 913.668,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 5",
+    "x": 581.153,
+    "y": 243.521,
+    "z": 932.354,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 6",
+    "x": 513.871,
+    "y": 193.505,
+    "z": 778.437,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 7",
+    "x": 583.025,
+    "y": 227.055,
+    "z": 728.919,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 8",
+    "x": 670.179,
+    "y": 260.387,
+    "z": 527.335,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 9",
+    "x": 607.968,
+    "y": 255.838,
+    "z": 550.174,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 10",
+    "x": 523.875,
+    "y": 197.419,
+    "z": 534.716,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 11",
+    "x": 539.226,
+    "y": 202.266,
+    "z": 474.337,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 12",
+    "x": 607.776,
+    "y": 195.156,
+    "z": 272.099,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 13",
+    "x": 363.969,
+    "y": 191.584,
+    "z": 53.617,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 14",
+    "x": 296.479,
+    "y": 198.416,
+    "z": -205.403,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 15",
+    "x": 233.103,
+    "y": 200.024,
+    "z": -459.516,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 16",
+    "x": 251.705,
+    "y": 196.441,
+    "z": -442.557,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 17",
+    "x": 383.288,
+    "y": 139.237,
+    "z": -250.435,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 18",
+    "x": 290.764,
+    "y": 199.784,
+    "z": -187.004,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 19",
+    "x": 360.29,
+    "y": 331.377,
+    "z": 262.817,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 20",
+    "x": 353.891,
+    "y": 332.879,
+    "z": 182.572,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 21",
+    "x": 251.992,
+    "y": 342.152,
+    "z": 164.369,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 22",
+    "x": 237.447,
+    "y": 342.965,
+    "z": 146.224,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 23",
+    "x": 124.062,
+    "y": 260.167,
+    "z": 228.96,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 24",
+    "x": 141.717,
+    "y": 310.624,
+    "z": 296.172,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 25",
+    "x": 146.249,
+    "y": 305.456,
+    "z": 310.212,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterEnkanomiya 26",
+    "x": 145.204,
+    "y": 262.258,
+    "z": 366.164,
+    "delay_ms": 0
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Mob WhopperflowerEnkanomiya 1",
+    "x": 728.365,
+    "y": 247.534,
+    "z": 591.34,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob WhopperflowerEnkanomiya 2",
+    "x": 729.648,
+    "y": 247.673,
+    "z": 533.372,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob WhopperflowerEnkanomiya 3",
+    "x": 510.403,
+    "y": 182.387,
+    "z": 487.717,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob WhopperflowerEnkanomiya 4",
+    "x": -117.35,
+    "y": 183.054,
+    "z": 488.316,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob WhopperflowerEnkanomiya 5",
+    "x": -132.615,
+    "y": 182.631,
+    "z": 473.404,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob WhopperflowerEnkanomiya 6",
+    "x": -192.49,
+    "y": 197.6,
+    "z": 1548.376,
+    "delay_ms": 0
+  }
+]

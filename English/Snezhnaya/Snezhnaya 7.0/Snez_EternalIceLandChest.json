@@ -1,0 +1,443 @@
+[
+  {
+    "name": "Snez EternalIceLandChest 1",
+    "x": 8451.025,
+    "y": 188.784,
+    "z": 8163.593,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 2",
+    "x": 8678.194,
+    "y": 159.244,
+    "z": 8271.2,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 3",
+    "x": 8694.948,
+    "y": 183.49,
+    "z": 8174.884,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 4",
+    "x": 8771.243,
+    "y": 199.15,
+    "z": 8237.995,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 5",
+    "x": 8751.904,
+    "y": 200.351,
+    "z": 7935.313,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 6",
+    "x": 8897.571,
+    "y": 204.763,
+    "z": 7916.168,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 7",
+    "x": 8822.172,
+    "y": 175.001,
+    "z": 7781.502,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 8",
+    "x": 8753.458,
+    "y": 164.992,
+    "z": 7651.187,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 9",
+    "x": 8539.788,
+    "y": 72.401,
+    "z": 7634.083,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 10",
+    "x": 8547.405,
+    "y": 96.044,
+    "z": 7539.895,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 11",
+    "x": 8542.965,
+    "y": 95.864,
+    "z": 7538.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 12",
+    "x": 8530.436,
+    "y": 186.931,
+    "z": 7328.806,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 13",
+    "x": 8810.647,
+    "y": 221.525,
+    "z": 7014.886,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 14",
+    "x": 8948.299,
+    "y": 82.996,
+    "z": 7183.694,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 15",
+    "x": 8891.706,
+    "y": 74.676,
+    "z": 7304.799,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 16",
+    "x": 8775.921,
+    "y": 167.607,
+    "z": 7379.45,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 17",
+    "x": 8744.446,
+    "y": 184.142,
+    "z": 7294.782,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 18",
+    "x": 8719.553,
+    "y": 76.334,
+    "z": 7416.806,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 19",
+    "x": 8720.837,
+    "y": 76.297,
+    "z": 7422.372,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 20",
+    "x": 8691.553,
+    "y": 73.063,
+    "z": 7421.74,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 21",
+    "x": 8869.99,
+    "y": 169.306,
+    "z": 7542.157,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 22",
+    "x": 8921.736,
+    "y": 177.257,
+    "z": 7633.04,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 23",
+    "x": 8917.755,
+    "y": 175.156,
+    "z": 7699.619,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 24",
+    "x": 8995.423,
+    "y": 175.699,
+    "z": 7783.791,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 25",
+    "x": 9738.351,
+    "y": 201.286,
+    "z": 7638.379,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 26",
+    "x": 9697.083,
+    "y": 215.41,
+    "z": 7532.935,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 27",
+    "x": 9652.699,
+    "y": 231.715,
+    "z": 7605.263,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 28",
+    "x": 9662.55,
+    "y": 225.982,
+    "z": 7639.619,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 29",
+    "x": 9326.224,
+    "y": 232.234,
+    "z": 7429.57,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 30",
+    "x": 9347.983,
+    "y": 213.439,
+    "z": 7497.5,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 31",
+    "x": 9322.919,
+    "y": 227.56,
+    "z": 7541.527,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 32",
+    "x": 9265.433,
+    "y": 205.743,
+    "z": 7545.374,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 33",
+    "x": 9222.485,
+    "y": 211.122,
+    "z": 7584.462,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 34",
+    "x": 9203.771,
+    "y": 212.822,
+    "z": 7588.139,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 35",
+    "x": 9152.299,
+    "y": 196.857,
+    "z": 7576.136,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 36",
+    "x": 9137.886,
+    "y": 216.977,
+    "z": 7496.564,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 37",
+    "x": 9091.156,
+    "y": 229.055,
+    "z": 7441.485,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 38",
+    "x": 8986.494,
+    "y": 209.469,
+    "z": 7484.875,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 39",
+    "x": 9192.015,
+    "y": 178.223,
+    "z": 7367.208,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 40",
+    "x": 9234.503,
+    "y": 73.659,
+    "z": 7189.216,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 41",
+    "x": 9138.941,
+    "y": 79.842,
+    "z": 7252.818,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 42",
+    "x": 9058.113,
+    "y": 79.363,
+    "z": 7208.757,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 43",
+    "x": 9085.618,
+    "y": 72.421,
+    "z": 6959.506,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 44",
+    "x": 9041.579,
+    "y": 215.423,
+    "z": 6774.319,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 45",
+    "x": 9063.266,
+    "y": 204.222,
+    "z": 6671.429,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 46",
+    "x": 8721.345,
+    "y": 300.993,
+    "z": 6519.454,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 47",
+    "x": 8603.181,
+    "y": 263.624,
+    "z": 6529.033,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 48",
+    "x": 8769.493,
+    "y": 236.085,
+    "z": 6314.428,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 49",
+    "x": 9064.35,
+    "y": 266.715,
+    "z": 6372.357,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 50",
+    "x": 9873.663,
+    "y": 372.746,
+    "z": 6741.224,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 51",
+    "x": 9998.795,
+    "y": 228.157,
+    "z": 6803.512,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 52",
+    "x": 10034.682,
+    "y": 243.5,
+    "z": 6774.419,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 53",
+    "x": 10032.256,
+    "y": 232.586,
+    "z": 6770.24,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 54",
+    "x": 10025.406,
+    "y": 212.463,
+    "z": 6780.209,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 55",
+    "x": 10031.196,
+    "y": 210.219,
+    "z": 6792.218,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 56",
+    "x": 10035.835,
+    "y": 213.081,
+    "z": 6810.421,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 57",
+    "x": 10080.813,
+    "y": 221.553,
+    "z": 6793.141,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 58",
+    "x": 10089.639,
+    "y": 205.969,
+    "z": 6892.181,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 59",
+    "x": 9866.155,
+    "y": 200.115,
+    "z": 7673.767,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 60",
+    "x": 8844.11,
+    "y": 212.347,
+    "z": 6776.52,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 61",
+    "x": 8835.565,
+    "y": 223.911,
+    "z": 6746.517,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 62",
+    "x": 8827.925,
+    "y": 220.473,
+    "z": 6583.693,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez EternalIceLandChest 63",
+    "x": 9052.201,
+    "y": 203.885,
+    "z": 6672.33,
+    "delay_ms": 0
+  }
+]

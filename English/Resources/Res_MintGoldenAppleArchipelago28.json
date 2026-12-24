@@ -1,0 +1,548 @@
+[
+  {
+    "name": "Res MintGoldenAppleArchipelago28 1",
+    "x": 169.3,
+    "y": 122.195,
+    "z": -159.138,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 2",
+    "x": 157.364,
+    "y": 122.008,
+    "z": -144.598,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 3",
+    "x": 97.592,
+    "y": 122.998,
+    "z": -141.236,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 4",
+    "x": 115.549,
+    "y": 121.594,
+    "z": -215.901,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 5",
+    "x": 433.594,
+    "y": 124.759,
+    "z": -392.227,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 6",
+    "x": 407.394,
+    "y": 122.81,
+    "z": -399.482,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 7",
+    "x": 389.703,
+    "y": 124.44,
+    "z": -450.659,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 8",
+    "x": 384.669,
+    "y": 124.418,
+    "z": -506.037,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 9",
+    "x": 408.813,
+    "y": 123.494,
+    "z": -524.976,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 10",
+    "x": 402.173,
+    "y": 195.952,
+    "z": -638.955,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 11",
+    "x": 60.96,
+    "y": 133.566,
+    "z": -777.778,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 12",
+    "x": 100.925,
+    "y": 129.164,
+    "z": -792.97,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 13",
+    "x": 329.074,
+    "y": 122.166,
+    "z": -728.859,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 14",
+    "x": 330.276,
+    "y": 124.068,
+    "z": -713.653,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 15",
+    "x": 375.5,
+    "y": 122.134,
+    "z": -623.151,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 16",
+    "x": 464.001,
+    "y": 121.397,
+    "z": -563.135,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 17",
+    "x": 427.969,
+    "y": 124.61,
+    "z": -519.944,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 18",
+    "x": 477.984,
+    "y": 122.815,
+    "z": -513.343,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 19",
+    "x": 492.092,
+    "y": 126.02,
+    "z": -482.325,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 20",
+    "x": 471.828,
+    "y": 137.173,
+    "z": -406.132,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 21",
+    "x": 470.764,
+    "y": 203.145,
+    "z": -453.017,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 22",
+    "x": 555.003,
+    "y": 124.117,
+    "z": -536.613,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 23",
+    "x": 594.852,
+    "y": 139.008,
+    "z": -543.311,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 24",
+    "x": 610.558,
+    "y": 125.373,
+    "z": -548.944,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 25",
+    "x": 611.972,
+    "y": 128.51,
+    "z": -495.67,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 26",
+    "x": 625.859,
+    "y": 226.466,
+    "z": -481.616,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 27",
+    "x": 623.175,
+    "y": 216.939,
+    "z": -450.928,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 28",
+    "x": 645.016,
+    "y": 126.394,
+    "z": -423.962,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 29",
+    "x": 623.421,
+    "y": 122.648,
+    "z": -395.601,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 30",
+    "x": 515.759,
+    "y": 189.849,
+    "z": -94.679,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 31",
+    "x": 505.907,
+    "y": 123.646,
+    "z": -105.188,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 32",
+    "x": 540.477,
+    "y": 124.949,
+    "z": -74.992,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 33",
+    "x": 554.398,
+    "y": 121.46,
+    "z": -65.088,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 34",
+    "x": 804.372,
+    "y": 133.795,
+    "z": 320.934,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 35",
+    "x": 775.843,
+    "y": 122.545,
+    "z": 266.735,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 36",
+    "x": 754.635,
+    "y": 122.853,
+    "z": 306.628,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 37",
+    "x": 699.136,
+    "y": 125.0,
+    "z": 337.18,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 38",
+    "x": 710.747,
+    "y": 122.9,
+    "z": 301.29,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 39",
+    "x": 700.856,
+    "y": 121.604,
+    "z": 254.776,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 40",
+    "x": 716.959,
+    "y": 121.35,
+    "z": 221.388,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 41",
+    "x": 681.68,
+    "y": 166.653,
+    "z": 305.806,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 42",
+    "x": 378.911,
+    "y": 120.778,
+    "z": 392.519,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 43",
+    "x": 196.285,
+    "y": 121.777,
+    "z": 173.629,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 44",
+    "x": 206.538,
+    "y": 122.112,
+    "z": 251.008,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 45",
+    "x": 259.135,
+    "y": 123.373,
+    "z": 326.493,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 46",
+    "x": 218.171,
+    "y": 124.557,
+    "z": 382.538,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 47",
+    "x": 167.054,
+    "y": 122.265,
+    "z": 371.557,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 48",
+    "x": 147.352,
+    "y": 121.0,
+    "z": 479.351,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 49",
+    "x": -207.526,
+    "y": 136.133,
+    "z": 442.926,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 50",
+    "x": -260.793,
+    "y": 125.834,
+    "z": 449.279,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 51",
+    "x": -671.498,
+    "y": 203.265,
+    "z": 5.178,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 52",
+    "x": -704.748,
+    "y": 192.097,
+    "z": -42.804,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 53",
+    "x": -726.844,
+    "y": 198.775,
+    "z": -43.483,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 54",
+    "x": -753.019,
+    "y": 190.904,
+    "z": -16.349,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 55",
+    "x": -753.773,
+    "y": 179.683,
+    "z": 23.379,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 56",
+    "x": -740.193,
+    "y": 166.243,
+    "z": 37.672,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 57",
+    "x": -778.699,
+    "y": 135.612,
+    "z": 105.092,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 58",
+    "x": -773.49,
+    "y": 128.332,
+    "z": 130.222,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 59",
+    "x": -692.548,
+    "y": 125.329,
+    "z": -55.628,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 60",
+    "x": -667.484,
+    "y": 122.845,
+    "z": -109.699,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 61",
+    "x": -655.84,
+    "y": 128.18,
+    "z": -145.58,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 62",
+    "x": -688.758,
+    "y": 134.877,
+    "z": -134.055,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 63",
+    "x": -698.197,
+    "y": 146.746,
+    "z": -144.539,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 64",
+    "x": -716.751,
+    "y": 162.403,
+    "z": -173.813,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 65",
+    "x": -670.206,
+    "y": 123.879,
+    "z": -203.761,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 66",
+    "x": -395.981,
+    "y": 123.906,
+    "z": -551.827,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 67",
+    "x": -375.272,
+    "y": 126.13,
+    "z": -573.744,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 68",
+    "x": -352.533,
+    "y": 125.858,
+    "z": -580.316,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 69",
+    "x": -405.89,
+    "y": 135.572,
+    "z": -605.55,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 70",
+    "x": -375.643,
+    "y": 176.654,
+    "z": -603.241,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 71",
+    "x": -363.872,
+    "y": 207.706,
+    "z": -611.182,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 72",
+    "x": -357.528,
+    "y": 230.628,
+    "z": -650.851,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 73",
+    "x": -354.359,
+    "y": 184.538,
+    "z": -678.474,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 74",
+    "x": -375.556,
+    "y": 125.277,
+    "z": -681.087,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 75",
+    "x": -350.108,
+    "y": 145.627,
+    "z": -689.432,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 76",
+    "x": -306.33,
+    "y": 171.934,
+    "z": -647.019,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 77",
+    "x": -312.513,
+    "y": 142.106,
+    "z": -641.227,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res MintGoldenAppleArchipelago28 78",
+    "x": -294.737,
+    "y": 121.811,
+    "z": -624.369,
+    "delay_ms": 0
+  }
+]

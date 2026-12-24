@@ -1,0 +1,3152 @@
+[
+  {
+    "name": "Wild Crystalfly 1",
+    "x": -3208.07,
+    "y": 323.958,
+    "z": 4833.735,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 2",
+    "x": -3049.439,
+    "y": 293.677,
+    "z": 4983.837,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 3",
+    "x": -3068.946,
+    "y": 318.536,
+    "z": 4855.622,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 4",
+    "x": -2891.078,
+    "y": 285.909,
+    "z": 4668.519,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 5",
+    "x": -2868.961,
+    "y": 282.255,
+    "z": 4658.896,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 6",
+    "x": -3177.614,
+    "y": 14.669,
+    "z": 4308.828,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 7",
+    "x": -3173.866,
+    "y": 14.449,
+    "z": 4293.306,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 8",
+    "x": -3158.726,
+    "y": 14.449,
+    "z": 4307.009,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 9",
+    "x": -2897.363,
+    "y": 158.316,
+    "z": 4391.839,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 10",
+    "x": -2699.543,
+    "y": 70.014,
+    "z": 4498.743,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 11",
+    "x": -2540.05,
+    "y": 124.743,
+    "z": 4680.804,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 12",
+    "x": -2403.398,
+    "y": 110.936,
+    "z": 4764.814,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 13",
+    "x": -2620.454,
+    "y": 215.283,
+    "z": 4731.482,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 14",
+    "x": -2719.658,
+    "y": 244.348,
+    "z": 4850.837,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 15",
+    "x": -2708.348,
+    "y": 165.085,
+    "z": 4975.745,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 16",
+    "x": -2582.545,
+    "y": 151.045,
+    "z": 5173.579,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 17",
+    "x": -2569.907,
+    "y": 152.15,
+    "z": 5219.178,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 18",
+    "x": -2551.479,
+    "y": 153.307,
+    "z": 5268.742,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 19",
+    "x": -2632.435,
+    "y": 163.049,
+    "z": 5297.166,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 20",
+    "x": -2576.735,
+    "y": 167.439,
+    "z": 5350.421,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 21",
+    "x": -2598.592,
+    "y": -53.447,
+    "z": 5364.306,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 22",
+    "x": -2682.661,
+    "y": 176.818,
+    "z": 5410.365,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 23",
+    "x": -2701.002,
+    "y": 196.902,
+    "z": 5568.88,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 24",
+    "x": -2724.696,
+    "y": 198.315,
+    "z": 5596.564,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 25",
+    "x": -2683.774,
+    "y": -11.603,
+    "z": 5802.361,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 26",
+    "x": -2390.869,
+    "y": -61.881,
+    "z": 5702.364,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 27",
+    "x": -2213.841,
+    "y": 170.912,
+    "z": 5841.586,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 28",
+    "x": -2115.601,
+    "y": 158.794,
+    "z": 5907.653,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 29",
+    "x": -2150.39,
+    "y": 169.922,
+    "z": 6003.37,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 30",
+    "x": -2164.66,
+    "y": 169.305,
+    "z": 6027.422,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 31",
+    "x": -2101.051,
+    "y": 160.019,
+    "z": 5996.896,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 32",
+    "x": -1989.745,
+    "y": 157.299,
+    "z": 5870.812,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 33",
+    "x": -2010.304,
+    "y": 155.746,
+    "z": 5828.621,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 34",
+    "x": -2029.543,
+    "y": 152.111,
+    "z": 5740.806,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 35",
+    "x": -2062.87,
+    "y": 158.109,
+    "z": 5721.937,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 36",
+    "x": -1982.361,
+    "y": 147.83,
+    "z": 5654.425,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 37",
+    "x": -1871.001,
+    "y": 169.023,
+    "z": 5712.915,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 38",
+    "x": -1794.263,
+    "y": 147.402,
+    "z": 5589.84,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 39",
+    "x": -1809.228,
+    "y": 160.42,
+    "z": 5547.498,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 40",
+    "x": -1894.474,
+    "y": 146.006,
+    "z": 5590.122,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 41",
+    "x": -1924.094,
+    "y": 150.288,
+    "z": 5517.346,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 42",
+    "x": -1908.85,
+    "y": 126.112,
+    "z": 5378.456,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 43",
+    "x": -1924.36,
+    "y": 125.496,
+    "z": 5330.552,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 44",
+    "x": -1896.833,
+    "y": 6.605,
+    "z": 5516.278,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 45",
+    "x": -1798.727,
+    "y": -31.5,
+    "z": 5531.416,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 46",
+    "x": -1504.503,
+    "y": 27.856,
+    "z": 5688.575,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 47",
+    "x": -995.956,
+    "y": -217.206,
+    "z": 5840.151,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 48",
+    "x": -829.828,
+    "y": -235.966,
+    "z": 5758.089,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 49",
+    "x": -868.644,
+    "y": -244.698,
+    "z": 5981.042,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 50",
+    "x": -689.992,
+    "y": -276.35,
+    "z": 6008.352,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 51",
+    "x": -360.36,
+    "y": -33.177,
+    "z": 5570.84,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 52",
+    "x": -342.871,
+    "y": -186.14,
+    "z": 5447.349,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 53",
+    "x": -325.737,
+    "y": -163.848,
+    "z": 5428.33,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 54",
+    "x": -460.664,
+    "y": -76.325,
+    "z": 5501.814,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 55",
+    "x": -478.158,
+    "y": -81.824,
+    "z": 5430.64,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 56",
+    "x": -498.008,
+    "y": -40.311,
+    "z": 5528.415,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 57",
+    "x": -155.905,
+    "y": 22.318,
+    "z": 5085.263,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 58",
+    "x": -125.929,
+    "y": 54.973,
+    "z": 4903.559,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 59",
+    "x": -730.664,
+    "y": -120.163,
+    "z": 4466.804,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 60",
+    "x": -667.987,
+    "y": -65.309,
+    "z": 4441.67,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 61",
+    "x": -671.052,
+    "y": -49.557,
+    "z": 4401.041,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 62",
+    "x": -797.726,
+    "y": 66.707,
+    "z": 4422.782,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 63",
+    "x": -961.76,
+    "y": -16.742,
+    "z": 4422.855,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 64",
+    "x": -984.57,
+    "y": -26.836,
+    "z": 4450.473,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 65",
+    "x": -876.364,
+    "y": -83.937,
+    "z": 4450.467,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 66",
+    "x": -829.356,
+    "y": -57.205,
+    "z": 4891.382,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 67",
+    "x": -904.729,
+    "y": -33.783,
+    "z": 5018.738,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 68",
+    "x": -1158.559,
+    "y": 60.99,
+    "z": 5459.295,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 69",
+    "x": -1498.152,
+    "y": 6.502,
+    "z": 5498.71,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 70",
+    "x": -1416.246,
+    "y": 43.455,
+    "z": 5212.694,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 71",
+    "x": -1541.936,
+    "y": 29.611,
+    "z": 5214.622,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 72",
+    "x": -1814.968,
+    "y": 129.514,
+    "z": 5169.493,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 73",
+    "x": -1776.551,
+    "y": 129.128,
+    "z": 5181.288,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 74",
+    "x": -1770.543,
+    "y": 125.169,
+    "z": 5137.847,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 75",
+    "x": -1863.484,
+    "y": 135.98,
+    "z": 5166.711,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 76",
+    "x": -1902.274,
+    "y": 138.704,
+    "z": 5172.638,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 77",
+    "x": -1907.914,
+    "y": 141.497,
+    "z": 5139.479,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 78",
+    "x": -1906.486,
+    "y": 127.222,
+    "z": 5071.514,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 79",
+    "x": -1989.125,
+    "y": 141.209,
+    "z": 5060.902,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 80",
+    "x": -1949.322,
+    "y": 133.933,
+    "z": 5026.1,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 81",
+    "x": -1889.382,
+    "y": 128.552,
+    "z": 5042.635,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 82",
+    "x": -1872.454,
+    "y": 123.249,
+    "z": 5001.066,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 83",
+    "x": -1793.819,
+    "y": 121.418,
+    "z": 5010.645,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 84",
+    "x": -1712.105,
+    "y": 172.758,
+    "z": 4739.756,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 85",
+    "x": -1507.002,
+    "y": 84.306,
+    "z": 4855.086,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 86",
+    "x": -1415.802,
+    "y": 6.854,
+    "z": 4724.303,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 87",
+    "x": -1378.089,
+    "y": 78.713,
+    "z": 4704.586,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 88",
+    "x": -1351.968,
+    "y": 91.324,
+    "z": 4657.805,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 89",
+    "x": -1250.985,
+    "y": 125.275,
+    "z": 4616.171,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 90",
+    "x": -1470.915,
+    "y": 114.383,
+    "z": 4371.011,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 91",
+    "x": -1749.393,
+    "y": 258.913,
+    "z": 4474.178,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 92",
+    "x": -1754.724,
+    "y": 215.595,
+    "z": 4618.616,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 93",
+    "x": -1881.024,
+    "y": 208.197,
+    "z": 4724.56,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 94",
+    "x": -1929.238,
+    "y": 169.763,
+    "z": 4806.246,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 95",
+    "x": -2038.133,
+    "y": 130.051,
+    "z": 4862.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 96",
+    "x": -2096.953,
+    "y": 180.116,
+    "z": 5054.752,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 97",
+    "x": -2206.323,
+    "y": 140.047,
+    "z": 4984.735,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 98",
+    "x": -2190.417,
+    "y": 132.252,
+    "z": 4832.057,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 99",
+    "x": -2268.492,
+    "y": 138.522,
+    "z": 4759.474,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 100",
+    "x": -2227.52,
+    "y": 169.99,
+    "z": 4693.962,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 101",
+    "x": -2133.093,
+    "y": 163.206,
+    "z": 4674.501,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 102",
+    "x": -2043.173,
+    "y": 79.27,
+    "z": 4548.214,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 103",
+    "x": -2126.911,
+    "y": 55.212,
+    "z": 4528.575,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 104",
+    "x": -2059.252,
+    "y": 51.457,
+    "z": 4416.248,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 105",
+    "x": -2139.688,
+    "y": 45.12,
+    "z": 4376.375,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 106",
+    "x": -2160.369,
+    "y": 59.894,
+    "z": 4313.182,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 107",
+    "x": -2138.318,
+    "y": 241.679,
+    "z": 4400.466,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 108",
+    "x": -2205.422,
+    "y": 277.472,
+    "z": 4367.394,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 109",
+    "x": -2315.193,
+    "y": 231.217,
+    "z": 4476.015,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 110",
+    "x": -2461.711,
+    "y": 249.204,
+    "z": 4461.505,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 111",
+    "x": -2436.46,
+    "y": 55.804,
+    "z": 4419.588,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 112",
+    "x": -2443.823,
+    "y": 27.05,
+    "z": 4350.746,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 113",
+    "x": -2378.37,
+    "y": 49.252,
+    "z": 4270.171,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 114",
+    "x": -2270.654,
+    "y": 300.06,
+    "z": 4228.918,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 115",
+    "x": -2529.552,
+    "y": 259.564,
+    "z": 4249.58,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 116",
+    "x": -2622.325,
+    "y": 242.868,
+    "z": 4291.888,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 117",
+    "x": -2617.718,
+    "y": 268.888,
+    "z": 4131.654,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 118",
+    "x": -2459.83,
+    "y": 339.025,
+    "z": 4002.183,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 119",
+    "x": -2474.483,
+    "y": 325.562,
+    "z": 3871.593,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 120",
+    "x": -2376.206,
+    "y": 354.191,
+    "z": 3991.64,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 121",
+    "x": -2288.056,
+    "y": 338.656,
+    "z": 4137.973,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 122",
+    "x": -2130.134,
+    "y": 315.074,
+    "z": 4247.748,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 123",
+    "x": -2134.316,
+    "y": 317.329,
+    "z": 4177.588,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 124",
+    "x": -2113.484,
+    "y": 297.969,
+    "z": 4106.815,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 125",
+    "x": -1994.261,
+    "y": 288.726,
+    "z": 3988.378,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 126",
+    "x": -1974.7,
+    "y": 287.585,
+    "z": 3976.913,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 127",
+    "x": -1882.906,
+    "y": 320.124,
+    "z": 4044.339,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 128",
+    "x": -2016.045,
+    "y": 218.187,
+    "z": 4120.307,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 129",
+    "x": -1970.068,
+    "y": 296.501,
+    "z": 4338.463,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 130",
+    "x": -1893.753,
+    "y": 361.328,
+    "z": 4315.318,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 131",
+    "x": -1798.238,
+    "y": 363.471,
+    "z": 4420.053,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 132",
+    "x": -1826.551,
+    "y": 414.866,
+    "z": 4309.612,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 133",
+    "x": -1881.618,
+    "y": 380.821,
+    "z": 4183.016,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 134",
+    "x": -1790.472,
+    "y": 369.495,
+    "z": 4216.508,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 135",
+    "x": -1677.448,
+    "y": 293.368,
+    "z": 4201.407,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 136",
+    "x": -1563.938,
+    "y": 227.973,
+    "z": 4148.847,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 137",
+    "x": -1665.773,
+    "y": 272.032,
+    "z": 4067.523,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 138",
+    "x": -1664.438,
+    "y": 287.687,
+    "z": 3956.331,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 139",
+    "x": -1741.101,
+    "y": 205.812,
+    "z": 3544.068,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 140",
+    "x": -1776.902,
+    "y": 135.252,
+    "z": 3503.259,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 141",
+    "x": -1833.535,
+    "y": 134.152,
+    "z": 3515.185,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 142",
+    "x": -1813.664,
+    "y": 122.818,
+    "z": 3489.109,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 143",
+    "x": -1766.256,
+    "y": 116.918,
+    "z": 3454.218,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 144",
+    "x": -1764.143,
+    "y": 113.674,
+    "z": 3374.915,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 145",
+    "x": -1655.161,
+    "y": 107.797,
+    "z": 3187.833,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 146",
+    "x": -1658.157,
+    "y": 95.884,
+    "z": 3303.47,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 147",
+    "x": -1624.558,
+    "y": 130.738,
+    "z": 3378.852,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 148",
+    "x": -1599.745,
+    "y": 168.959,
+    "z": 3384.907,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 149",
+    "x": -1562.982,
+    "y": 142.367,
+    "z": 3323.238,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 150",
+    "x": -1564.641,
+    "y": 166.154,
+    "z": 3313.866,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 151",
+    "x": -1493.563,
+    "y": 179.307,
+    "z": 3313.994,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 152",
+    "x": -1509.198,
+    "y": 184.787,
+    "z": 3434.816,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 153",
+    "x": -1457.687,
+    "y": 130.503,
+    "z": 3351.845,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 154",
+    "x": -1401.232,
+    "y": 196.244,
+    "z": 3312.836,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 155",
+    "x": -1338.762,
+    "y": 201.869,
+    "z": 3262.684,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 156",
+    "x": -1338.297,
+    "y": 195.263,
+    "z": 3331.315,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 157",
+    "x": -1348.696,
+    "y": 156.242,
+    "z": 3385.915,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 158",
+    "x": -1374.343,
+    "y": 129.685,
+    "z": 3402.522,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 159",
+    "x": -1330.927,
+    "y": 128.991,
+    "z": 3390.343,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 160",
+    "x": -1268.978,
+    "y": 155.168,
+    "z": 3415.821,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 161",
+    "x": -1319.19,
+    "y": 180.762,
+    "z": 3444.604,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 162",
+    "x": -1254.861,
+    "y": 183.17,
+    "z": 3450.427,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 163",
+    "x": -1305.535,
+    "y": 198.233,
+    "z": 3569.303,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 164",
+    "x": -1211.235,
+    "y": 256.769,
+    "z": 3968.524,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 165",
+    "x": -1205.092,
+    "y": 261.784,
+    "z": 3989.561,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 166",
+    "x": -1155.757,
+    "y": 84.02,
+    "z": 3855.414,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 167",
+    "x": -1110.548,
+    "y": 83.959,
+    "z": 3858.116,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 168",
+    "x": -1093.426,
+    "y": 86.24,
+    "z": 3850.026,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 169",
+    "x": -1129.956,
+    "y": 179.66,
+    "z": 3666.333,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 170",
+    "x": -804.107,
+    "y": 12.129,
+    "z": 3191.888,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 171",
+    "x": -723.447,
+    "y": 250.765,
+    "z": 3198.319,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 172",
+    "x": -627.572,
+    "y": 223.437,
+    "z": 3288.988,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 173",
+    "x": -524.512,
+    "y": 162.75,
+    "z": 3559.623,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 174",
+    "x": -628.827,
+    "y": -38.994,
+    "z": 3742.656,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 175",
+    "x": -494.466,
+    "y": 273.242,
+    "z": 3709.085,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 176",
+    "x": -370.221,
+    "y": 212.245,
+    "z": 3734.287,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 177",
+    "x": -364.414,
+    "y": 230.15,
+    "z": 3893.847,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 178",
+    "x": -426.434,
+    "y": 124.099,
+    "z": 3923.284,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 179",
+    "x": -335.337,
+    "y": 184.59,
+    "z": 3974.495,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 180",
+    "x": -324.95,
+    "y": 173.954,
+    "z": 3982.645,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 181",
+    "x": -317.84,
+    "y": 200.192,
+    "z": 3982.275,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 182",
+    "x": -312.943,
+    "y": 182.691,
+    "z": 3967.966,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 183",
+    "x": -318.921,
+    "y": 220.194,
+    "z": 3959.389,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 184",
+    "x": -316.547,
+    "y": 240.274,
+    "z": 3726.193,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 185",
+    "x": -289.293,
+    "y": 253.05,
+    "z": 3734.262,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 186",
+    "x": -286.174,
+    "y": 248.568,
+    "z": 3750.674,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 187",
+    "x": -263.482,
+    "y": 258.052,
+    "z": 3748.773,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 188",
+    "x": -206.112,
+    "y": 226.99,
+    "z": 3516.002,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 189",
+    "x": -150.379,
+    "y": 254.471,
+    "z": 3526.139,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 190",
+    "x": -61.256,
+    "y": 225.413,
+    "z": 3278.603,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 191",
+    "x": 83.911,
+    "y": 271.993,
+    "z": 2991.002,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 192",
+    "x": -238.287,
+    "y": 259.824,
+    "z": 3349.571,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 193",
+    "x": -348.499,
+    "y": 218.781,
+    "z": 3366.387,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 194",
+    "x": -362.715,
+    "y": 216.507,
+    "z": 3340.328,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 195",
+    "x": -291.27,
+    "y": 303.831,
+    "z": 3274.814,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 196",
+    "x": -289.324,
+    "y": 303.243,
+    "z": 3247.297,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 197",
+    "x": -285.869,
+    "y": 194.25,
+    "z": 3225.555,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 198",
+    "x": -341.543,
+    "y": 202.324,
+    "z": 3031.22,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 199",
+    "x": -402.427,
+    "y": 242.334,
+    "z": 2879.925,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 200",
+    "x": -230.638,
+    "y": 228.529,
+    "z": 2577.532,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 201",
+    "x": 121.819,
+    "y": 204.857,
+    "z": 2531.53,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 202",
+    "x": 116.629,
+    "y": 238.993,
+    "z": 2390.65,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 203",
+    "x": 153.377,
+    "y": 251.784,
+    "z": 2391.573,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 204",
+    "x": 277.695,
+    "y": 201.813,
+    "z": 2513.84,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 205",
+    "x": 348.238,
+    "y": 183.685,
+    "z": 2259.777,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 206",
+    "x": -7.023,
+    "y": 265.116,
+    "z": 2343.036,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 207",
+    "x": -766.474,
+    "y": 228.007,
+    "z": 2698.707,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 208",
+    "x": -789.546,
+    "y": 209.997,
+    "z": 2700.023,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 209",
+    "x": -758.947,
+    "y": 207.422,
+    "z": 2878.368,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 210",
+    "x": -722.899,
+    "y": 158.251,
+    "z": 2957.096,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 211",
+    "x": -1019.121,
+    "y": 240.648,
+    "z": 2898.488,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 212",
+    "x": -1040.338,
+    "y": 278.685,
+    "z": 2995.345,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 213",
+    "x": -1442.019,
+    "y": 272.204,
+    "z": 2901.093,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 214",
+    "x": -1605.381,
+    "y": 279.047,
+    "z": 3036.875,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 215",
+    "x": -1612.711,
+    "y": 276.063,
+    "z": 3022.49,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 216",
+    "x": -1724.003,
+    "y": 326.687,
+    "z": 2340.887,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 217",
+    "x": -1657.321,
+    "y": 173.194,
+    "z": 2107.827,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 218",
+    "x": -1567.032,
+    "y": 179.58,
+    "z": 2124.461,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 219",
+    "x": -1556.678,
+    "y": 147.72,
+    "z": 2166.401,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 220",
+    "x": -1407.361,
+    "y": 192.071,
+    "z": 2257.311,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 221",
+    "x": -1194.301,
+    "y": 139.27,
+    "z": 2288.986,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 222",
+    "x": -866.039,
+    "y": 161.585,
+    "z": 2202.55,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 223",
+    "x": -648.349,
+    "y": 264.565,
+    "z": 1465.703,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 224",
+    "x": -786.414,
+    "y": 272.39,
+    "z": 1536.085,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 225",
+    "x": -790.566,
+    "y": 169.422,
+    "z": 1558.017,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 226",
+    "x": -844.907,
+    "y": 155.872,
+    "z": 1661.69,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 227",
+    "x": -702.416,
+    "y": 108.459,
+    "z": 1734.413,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 228",
+    "x": -882.814,
+    "y": 142.917,
+    "z": 1910.394,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 229",
+    "x": -646.759,
+    "y": 239.039,
+    "z": 1999.421,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 230",
+    "x": -520.344,
+    "y": 274.752,
+    "z": 1895.414,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 231",
+    "x": -543.601,
+    "y": 186.149,
+    "z": 1751.249,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 232",
+    "x": -493.081,
+    "y": 214.165,
+    "z": 1608.678,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 233",
+    "x": -659.335,
+    "y": 171.816,
+    "z": 878.544,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 234",
+    "x": -661.734,
+    "y": 176.224,
+    "z": 864.219,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 235",
+    "x": -518.817,
+    "y": 355.053,
+    "z": 608.415,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 236",
+    "x": 436.466,
+    "y": 197.563,
+    "z": 749.538,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 237",
+    "x": 647.24,
+    "y": 226.341,
+    "z": 986.638,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 238",
+    "x": 663.091,
+    "y": 230.342,
+    "z": 1016.439,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 239",
+    "x": 523.391,
+    "y": 176.221,
+    "z": 1100.553,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 240",
+    "x": 711.168,
+    "y": 158.819,
+    "z": 1175.264,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 241",
+    "x": 762.706,
+    "y": 180.072,
+    "z": 1248.698,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 242",
+    "x": 725.798,
+    "y": 172.021,
+    "z": 1262.026,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 243",
+    "x": 960.561,
+    "y": 310.354,
+    "z": 1247.942,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 244",
+    "x": 984.02,
+    "y": 309.457,
+    "z": 1251.307,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 245",
+    "x": 755.227,
+    "y": 326.203,
+    "z": 1473.513,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 246",
+    "x": 840.934,
+    "y": 341.23,
+    "z": 1495.941,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 247",
+    "x": 890.394,
+    "y": 326.378,
+    "z": 1503.821,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 248",
+    "x": 649.986,
+    "y": 420.27,
+    "z": 1858.578,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 249",
+    "x": 661.578,
+    "y": 416.684,
+    "z": 1880.062,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 250",
+    "x": 743.463,
+    "y": 390.782,
+    "z": 1883.097,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 251",
+    "x": 1325.537,
+    "y": 274.354,
+    "z": 1559.236,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 252",
+    "x": 1262.015,
+    "y": 281.7,
+    "z": 1533.653,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 253",
+    "x": 1245.201,
+    "y": 279.832,
+    "z": 1518.097,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 254",
+    "x": 1211.91,
+    "y": 274.514,
+    "z": 1441.667,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 255",
+    "x": 1217.956,
+    "y": 266.796,
+    "z": 1375.744,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 256",
+    "x": 1149.883,
+    "y": 268.745,
+    "z": 1335.507,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 257",
+    "x": 1431.954,
+    "y": 231.529,
+    "z": 1234.489,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 258",
+    "x": 1533.259,
+    "y": 226.83,
+    "z": 1230.753,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 259",
+    "x": 1031.009,
+    "y": 217.189,
+    "z": 833.797,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 260",
+    "x": 1370.546,
+    "y": 202.205,
+    "z": 278.497,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 261",
+    "x": 991.923,
+    "y": 272.0,
+    "z": -387.269,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 262",
+    "x": 979.175,
+    "y": 273.441,
+    "z": -401.714,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 263",
+    "x": 941.632,
+    "y": 289.931,
+    "z": -395.014,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 264",
+    "x": 676.191,
+    "y": 250.298,
+    "z": -416.894,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 265",
+    "x": 876.276,
+    "y": 313.476,
+    "z": -469.308,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 266",
+    "x": 914.884,
+    "y": 310.794,
+    "z": -474.28,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 267",
+    "x": 910.374,
+    "y": 292.561,
+    "z": -529.433,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 268",
+    "x": 923.669,
+    "y": 294.646,
+    "z": -506.448,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 269",
+    "x": 965.07,
+    "y": 306.169,
+    "z": -478.898,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 270",
+    "x": 994.901,
+    "y": 305.027,
+    "z": -463.706,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 271",
+    "x": 995.805,
+    "y": 345.23,
+    "z": -555.055,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 272",
+    "x": 910.974,
+    "y": 337.858,
+    "z": -608.828,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 273",
+    "x": 919.412,
+    "y": 340.646,
+    "z": -624.244,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 274",
+    "x": 914.61,
+    "y": 358.455,
+    "z": -660.99,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 275",
+    "x": 935.108,
+    "y": 368.902,
+    "z": -733.921,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 276",
+    "x": 917.378,
+    "y": 383.847,
+    "z": -750.343,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 277",
+    "x": 935.7,
+    "y": 417.941,
+    "z": -829.466,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 278",
+    "x": 1068.694,
+    "y": 403.26,
+    "z": -665.917,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 279",
+    "x": 1075.846,
+    "y": 404.999,
+    "z": -682.688,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 280",
+    "x": 1085.527,
+    "y": 411.169,
+    "z": -708.64,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 281",
+    "x": 1159.116,
+    "y": 400.91,
+    "z": -714.354,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 282",
+    "x": 1196.063,
+    "y": 418.513,
+    "z": -682.899,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 283",
+    "x": 1169.021,
+    "y": 267.174,
+    "z": -558.115,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 284",
+    "x": 1144.047,
+    "y": 272.533,
+    "z": -529.56,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 285",
+    "x": 1167.443,
+    "y": 271.063,
+    "z": -527.653,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 286",
+    "x": 1187.396,
+    "y": 269.432,
+    "z": -542.091,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 287",
+    "x": 1201.043,
+    "y": 273.695,
+    "z": -430.091,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 288",
+    "x": 1220.594,
+    "y": 259.57,
+    "z": -389.595,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 289",
+    "x": 1250.075,
+    "y": 270.281,
+    "z": -418.371,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 290",
+    "x": 1346.227,
+    "y": 269.853,
+    "z": -590.918,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 291",
+    "x": 1356.177,
+    "y": 267.797,
+    "z": -611.562,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 292",
+    "x": 1441.259,
+    "y": 273.513,
+    "z": -657.683,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 293",
+    "x": 1496.61,
+    "y": 268.113,
+    "z": -744.457,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 294",
+    "x": 1482.746,
+    "y": 272.505,
+    "z": -791.061,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 295",
+    "x": 1453.27,
+    "y": 287.059,
+    "z": -795.772,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 296",
+    "x": 1338.159,
+    "y": 354.382,
+    "z": -881.799,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 297",
+    "x": 1186.671,
+    "y": 421.836,
+    "z": -881.423,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 298",
+    "x": 1082.21,
+    "y": 352.622,
+    "z": -1068.507,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 299",
+    "x": 1003.579,
+    "y": 367.562,
+    "z": -939.28,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 300",
+    "x": 874.185,
+    "y": 292.691,
+    "z": -981.44,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 301",
+    "x": 840.407,
+    "y": 294.661,
+    "z": -975.31,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 302",
+    "x": 677.362,
+    "y": 204.484,
+    "z": -999.633,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 303",
+    "x": -298.702,
+    "y": 212.603,
+    "z": -906.038,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 304",
+    "x": -278.86,
+    "y": 245.9,
+    "z": -957.139,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 305",
+    "x": -287.15,
+    "y": 230.539,
+    "z": -951.946,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 306",
+    "x": -278.305,
+    "y": 216.06,
+    "z": -960.7,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 307",
+    "x": -242.117,
+    "y": 205.437,
+    "z": -977.73,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 308",
+    "x": 736.81,
+    "y": 206.575,
+    "z": -1085.656,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 309",
+    "x": 780.814,
+    "y": 204.578,
+    "z": -1121.212,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 310",
+    "x": 779.538,
+    "y": 201.744,
+    "z": -1303.207,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 311",
+    "x": 894.883,
+    "y": 203.342,
+    "z": -1203.799,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 312",
+    "x": 900.7,
+    "y": 200.329,
+    "z": -1182.425,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 313",
+    "x": 909.835,
+    "y": 201.674,
+    "z": -1146.576,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 314",
+    "x": 1010.095,
+    "y": 219.754,
+    "z": -1288.144,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 315",
+    "x": 1116.866,
+    "y": 201.66,
+    "z": -1182.007,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 316",
+    "x": 1203.005,
+    "y": 292.821,
+    "z": -1143.336,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 317",
+    "x": 1221.409,
+    "y": 288.85,
+    "z": -1141.639,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 318",
+    "x": 1206.896,
+    "y": 312.166,
+    "z": -1077.397,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 319",
+    "x": 1295.947,
+    "y": 271.891,
+    "z": -1155.546,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 320",
+    "x": 1334.851,
+    "y": 270.552,
+    "z": -1171.92,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 321",
+    "x": 1380.089,
+    "y": 270.165,
+    "z": -1176.186,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 322",
+    "x": 1417.943,
+    "y": 269.837,
+    "z": -1124.671,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 323",
+    "x": 1363.619,
+    "y": 294.966,
+    "z": -1037.12,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 324",
+    "x": 1361.51,
+    "y": 291.671,
+    "z": -1013.711,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 325",
+    "x": 1420.813,
+    "y": 275.507,
+    "z": -1082.582,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 326",
+    "x": 1579.462,
+    "y": 268.309,
+    "z": -944.86,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 327",
+    "x": 1741.563,
+    "y": 274.75,
+    "z": -936.356,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 328",
+    "x": 1889.113,
+    "y": 247.346,
+    "z": -878.76,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 329",
+    "x": 1746.254,
+    "y": 232.121,
+    "z": -606.848,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 330",
+    "x": 1716.915,
+    "y": 233.968,
+    "z": -590.323,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 331",
+    "x": 1721.055,
+    "y": 216.849,
+    "z": -497.69,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 332",
+    "x": 1776.688,
+    "y": 218.454,
+    "z": -447.337,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 333",
+    "x": 1729.277,
+    "y": 219.335,
+    "z": -423.611,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 334",
+    "x": 1691.165,
+    "y": 211.947,
+    "z": -463.439,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 335",
+    "x": 1543.746,
+    "y": 208.546,
+    "z": -238.81,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 336",
+    "x": 1599.469,
+    "y": 242.222,
+    "z": -12.554,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 337",
+    "x": 1672.248,
+    "y": 269.0,
+    "z": -55.146,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 338",
+    "x": 1697.225,
+    "y": 220.877,
+    "z": -388.407,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 339",
+    "x": 1725.657,
+    "y": 217.98,
+    "z": -394.71,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 340",
+    "x": 1758.177,
+    "y": 234.851,
+    "z": -400.889,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 341",
+    "x": 1779.112,
+    "y": 217.231,
+    "z": -356.089,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 342",
+    "x": 1825.466,
+    "y": 219.505,
+    "z": -397.759,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 343",
+    "x": 1799.537,
+    "y": 217.908,
+    "z": -363.964,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 344",
+    "x": 1798.21,
+    "y": 213.695,
+    "z": -269.295,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 345",
+    "x": 1869.993,
+    "y": 224.511,
+    "z": -362.244,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 346",
+    "x": 2249.741,
+    "y": 230.335,
+    "z": -29.79,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 347",
+    "x": 2398.386,
+    "y": 229.543,
+    "z": 10.584,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 348",
+    "x": 2483.206,
+    "y": 207.384,
+    "z": 132.184,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 349",
+    "x": 2527.671,
+    "y": 204.03,
+    "z": 333.724,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 350",
+    "x": 2571.498,
+    "y": 183.229,
+    "z": 382.7,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 351",
+    "x": 2725.907,
+    "y": 219.307,
+    "z": 228.942,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 352",
+    "x": 2726.237,
+    "y": 203.016,
+    "z": 42.846,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 353",
+    "x": 3001.366,
+    "y": 217.836,
+    "z": 221.26,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 354",
+    "x": 2936.152,
+    "y": 222.585,
+    "z": -79.275,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 355",
+    "x": 2161.799,
+    "y": 238.991,
+    "z": -457.121,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 356",
+    "x": 2138.66,
+    "y": 222.27,
+    "z": -502.337,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 357",
+    "x": 1869.533,
+    "y": 248.084,
+    "z": -521.014,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 358",
+    "x": 1885.379,
+    "y": 255.21,
+    "z": -524.547,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 359",
+    "x": 1860.645,
+    "y": 259.476,
+    "z": -573.503,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 360",
+    "x": 1924.369,
+    "y": 213.098,
+    "z": -818.157,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 361",
+    "x": 1940.195,
+    "y": 212.67,
+    "z": -834.964,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 362",
+    "x": 1868.309,
+    "y": 200.215,
+    "z": -1156.38,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 363",
+    "x": 1953.758,
+    "y": 197.461,
+    "z": -1217.171,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 364",
+    "x": 1913.725,
+    "y": 202.878,
+    "z": -1254.266,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 365",
+    "x": 1887.236,
+    "y": 205.74,
+    "z": -1251.899,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 366",
+    "x": 1898.754,
+    "y": 204.845,
+    "z": -1276.828,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 367",
+    "x": 1877.827,
+    "y": 202.875,
+    "z": -1272.739,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 368",
+    "x": 1983.003,
+    "y": 204.272,
+    "z": -1357.102,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 369",
+    "x": 2058.759,
+    "y": 229.77,
+    "z": -1563.888,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 370",
+    "x": 2364.378,
+    "y": 300.826,
+    "z": -1637.851,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 371",
+    "x": 2221.999,
+    "y": 236.463,
+    "z": -1243.077,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 372",
+    "x": 2300.854,
+    "y": 207.83,
+    "z": -1085.016,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 373",
+    "x": 1796.59,
+    "y": 203.342,
+    "z": -1296.301,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 374",
+    "x": 1594.591,
+    "y": 270.603,
+    "z": -1484.011,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 375",
+    "x": 1467.268,
+    "y": 271.855,
+    "z": -1527.839,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 376",
+    "x": 1521.101,
+    "y": 272.465,
+    "z": -1505.739,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 377",
+    "x": 1454.422,
+    "y": 243.066,
+    "z": -1536.718,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 378",
+    "x": 1388.584,
+    "y": 270.47,
+    "z": -1648.16,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 379",
+    "x": 1386.072,
+    "y": 271.84,
+    "z": -1670.315,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 380",
+    "x": 1439.928,
+    "y": 272.312,
+    "z": -1773.763,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 381",
+    "x": 1470.003,
+    "y": 273.136,
+    "z": -1792.723,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 382",
+    "x": 1432.463,
+    "y": 274.567,
+    "z": -1789.132,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 383",
+    "x": 1441.313,
+    "y": 282.088,
+    "z": -1840.202,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 384",
+    "x": 1410.021,
+    "y": 286.995,
+    "z": -1813.971,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 385",
+    "x": 1334.55,
+    "y": 282.931,
+    "z": -1793.635,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 386",
+    "x": 1322.824,
+    "y": 283.54,
+    "z": -1780.417,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 387",
+    "x": 1472.582,
+    "y": 336.965,
+    "z": -2085.476,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 388",
+    "x": -2347.605,
+    "y": 216.836,
+    "z": -4195.479,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 389",
+    "x": -2424.262,
+    "y": 228.97,
+    "z": -4444.526,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 390",
+    "x": -2458.174,
+    "y": 318.304,
+    "z": -4444.881,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 391",
+    "x": -2473.064,
+    "y": 321.126,
+    "z": -4456.511,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 392",
+    "x": -2549.646,
+    "y": 149.863,
+    "z": -4397.842,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 393",
+    "x": -2734.945,
+    "y": 221.242,
+    "z": -4314.512,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 394",
+    "x": -2764.518,
+    "y": 220.008,
+    "z": -4319.725,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 395",
+    "x": -2803.327,
+    "y": 222.577,
+    "z": -4333.436,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 396",
+    "x": -2938.443,
+    "y": 207.038,
+    "z": -4218.71,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 397",
+    "x": -3172.332,
+    "y": 202.529,
+    "z": -3455.963,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 398",
+    "x": -3439.036,
+    "y": 201.068,
+    "z": -3041.277,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 399",
+    "x": -3621.601,
+    "y": 214.997,
+    "z": -3142.336,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 400",
+    "x": -3626.519,
+    "y": 275.811,
+    "z": -3116.64,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 401",
+    "x": -3656.708,
+    "y": 254.304,
+    "z": -3109.564,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 402",
+    "x": -3662.922,
+    "y": 255.609,
+    "z": -3138.153,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 403",
+    "x": -3680.725,
+    "y": 256.257,
+    "z": -3153.793,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 404",
+    "x": -3700.293,
+    "y": 231.813,
+    "z": -3136.936,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 405",
+    "x": -3683.457,
+    "y": 225.05,
+    "z": -3106.561,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 406",
+    "x": -3688.648,
+    "y": 251.653,
+    "z": -3089.766,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 407",
+    "x": -3668.658,
+    "y": 283.082,
+    "z": -3039.341,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 408",
+    "x": -3723.726,
+    "y": 238.81,
+    "z": -3068.045,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 409",
+    "x": -3739.683,
+    "y": 252.088,
+    "z": -3095.854,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 410",
+    "x": -3729.859,
+    "y": 281.41,
+    "z": -3142.354,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 411",
+    "x": -3685.096,
+    "y": 263.3,
+    "z": -3183.27,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 412",
+    "x": -3704.583,
+    "y": 256.25,
+    "z": -3172.142,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 413",
+    "x": -3752.849,
+    "y": 266.747,
+    "z": -3155.603,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 414",
+    "x": -3751.844,
+    "y": 258.922,
+    "z": -3118.64,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 415",
+    "x": -3772.197,
+    "y": 201.121,
+    "z": -3162.469,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 416",
+    "x": -4346.292,
+    "y": 214.607,
+    "z": -3745.796,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 417",
+    "x": -4414.167,
+    "y": 205.557,
+    "z": -3725.516,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 418",
+    "x": -4374.731,
+    "y": 189.233,
+    "z": -3823.356,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 419",
+    "x": -4440.053,
+    "y": 166.324,
+    "z": -3830.673,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 420",
+    "x": -4376.936,
+    "y": 199.846,
+    "z": -3852.965,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 421",
+    "x": -4352.202,
+    "y": 204.847,
+    "z": -4018.84,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 422",
+    "x": -4315.348,
+    "y": 229.599,
+    "z": -4142.897,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 423",
+    "x": -4266.494,
+    "y": 229.929,
+    "z": -4220.29,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 424",
+    "x": -4248.625,
+    "y": 210.614,
+    "z": -4289.59,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 425",
+    "x": -4277.81,
+    "y": 216.813,
+    "z": -4452.806,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 426",
+    "x": -4549.972,
+    "y": 211.328,
+    "z": -4305.035,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 427",
+    "x": -4570.473,
+    "y": 217.754,
+    "z": -4301.026,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 428",
+    "x": -4545.794,
+    "y": 205.981,
+    "z": -4245.991,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 429",
+    "x": -4694.314,
+    "y": 153.714,
+    "z": -4273.651,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 430",
+    "x": -4688.544,
+    "y": 126.675,
+    "z": -4258.642,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 431",
+    "x": -4661.455,
+    "y": 102.558,
+    "z": -4255.247,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 432",
+    "x": -4643.726,
+    "y": 142.485,
+    "z": -4225.634,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 433",
+    "x": -4689.085,
+    "y": 155.097,
+    "z": -4224.653,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 434",
+    "x": -4719.895,
+    "y": 225.561,
+    "z": -3763.755,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 435",
+    "x": -4763.427,
+    "y": 234.786,
+    "z": -3737.201,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 436",
+    "x": -4688.454,
+    "y": 204.744,
+    "z": -3746.758,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 437",
+    "x": -4672.971,
+    "y": 208.944,
+    "z": -3709.632,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 438",
+    "x": -4688.077,
+    "y": 211.961,
+    "z": -3659.973,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 439",
+    "x": -4712.543,
+    "y": 205.656,
+    "z": -4190.02,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 440",
+    "x": -4751.837,
+    "y": 205.846,
+    "z": -4223.489,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 441",
+    "x": -4758.769,
+    "y": 206.99,
+    "z": -4237.029,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 442",
+    "x": -4774.476,
+    "y": 209.394,
+    "z": -4256.199,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 443",
+    "x": -4756.966,
+    "y": 207.448,
+    "z": -4305.402,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 444",
+    "x": -4740.127,
+    "y": 210.62,
+    "z": -4328.952,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 445",
+    "x": -4846.068,
+    "y": 207.823,
+    "z": -4355.286,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 446",
+    "x": -4831.768,
+    "y": 210.729,
+    "z": -4374.969,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 447",
+    "x": -5035.299,
+    "y": 202.02,
+    "z": -4125.971,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 448",
+    "x": -6293.538,
+    "y": 236.796,
+    "z": -2694.849,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 449",
+    "x": -6341.422,
+    "y": 207.811,
+    "z": -2719.395,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild Crystalfly 450",
+    "x": -6369.36,
+    "y": 206.811,
+    "z": -2711.847,
+    "delay_ms": 0
+  }
+]

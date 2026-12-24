@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Nod VucDunannaDiemDichChuyen 1",
+    "x": 5503.701,
+    "y": 200.757,
+    "z": 8956.672,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod VucDunannaDiemDichChuyen 2",
+    "x": 5648.423,
+    "y": 183.165,
+    "z": 8477.345,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod VucDunannaDiemDichChuyen 3",
+    "x": 5818.927,
+    "y": 72.489,
+    "z": 8725.127,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod VucDunannaDiemDichChuyen 4",
+    "x": 5737.974,
+    "y": -81.625,
+    "z": 8380.967,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod VucDunannaDiemDichChuyen 5",
+    "x": 5657.796,
+    "y": -148.825,
+    "z": 8672.334,
+    "delay_ms": 0
+  }
+]

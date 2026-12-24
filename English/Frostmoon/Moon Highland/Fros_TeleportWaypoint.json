@@ -1,0 +1,156 @@
+[
+  {
+    "name": "Fros TeleportWaypoint 1",
+    "x": -2735.969,
+    "y": 223.758,
+    "z": -1598.517,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 2",
+    "x": -2151.511,
+    "y": 159.168,
+    "z": -1201.977,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 3",
+    "x": -1676.78,
+    "y": 182.965,
+    "z": -2762.256,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 4",
+    "x": -1483.405,
+    "y": 67.474,
+    "z": -2703.467,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 5",
+    "x": -1449.775,
+    "y": 363.115,
+    "z": -2546.172,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 6",
+    "x": -1587.671,
+    "y": 191.409,
+    "z": -2388.385,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 7",
+    "x": -1299.46,
+    "y": 264.123,
+    "z": -1794.929,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 8",
+    "x": -1056.826,
+    "y": 205.973,
+    "z": -1730.044,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 9",
+    "x": -906.056,
+    "y": 160.435,
+    "z": -1680.571,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 10",
+    "x": -590.958,
+    "y": 121.081,
+    "z": -1739.469,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 11",
+    "x": -504.991,
+    "y": 195.308,
+    "z": -1740.453,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 12",
+    "x": -323.46,
+    "y": 205.202,
+    "z": -1921.741,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 13",
+    "x": -356.385,
+    "y": -59.723,
+    "z": -3566.519,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 14",
+    "x": -487.576,
+    "y": -76.954,
+    "z": -3935.447,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 15",
+    "x": -857.535,
+    "y": 75.867,
+    "z": -4261.646,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 16",
+    "x": -820.51,
+    "y": 298.519,
+    "z": -1491.055,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 17",
+    "x": -634.868,
+    "y": 184.236,
+    "z": -1492.841,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 18",
+    "x": -495.413,
+    "y": 133.218,
+    "z": -1561.546,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 19",
+    "x": -414.754,
+    "y": 130.488,
+    "z": -1438.233,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 20",
+    "x": -546.25,
+    "y": 117.649,
+    "z": -1380.97,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 21",
+    "x": -913.437,
+    "y": 205.017,
+    "z": -544.978,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fros TeleportWaypoint 22",
+    "x": -2597.081,
+    "y": 742.891,
+    "z": 752.403,
+    "delay_ms": 0
+  }
+]

@@ -1,0 +1,373 @@
+[
+  {
+    "name": "Nod LempoIslandLunoculus 1",
+    "x": 1288.861,
+    "y": 202.32,
+    "z": 10074.668,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 2",
+    "x": 1653.21,
+    "y": 212.663,
+    "z": 10093.973,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 3",
+    "x": 1891.577,
+    "y": 208.885,
+    "z": 9985.458,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 4",
+    "x": 2010.688,
+    "y": 259.435,
+    "z": 9857.764,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 5",
+    "x": 2072.339,
+    "y": 215.775,
+    "z": 9775.6,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 6",
+    "x": 1881.468,
+    "y": 306.729,
+    "z": 9811.092,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 7",
+    "x": 1812.968,
+    "y": 244.846,
+    "z": 9664.062,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 8",
+    "x": 1814.543,
+    "y": 264.07,
+    "z": 9772.879,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 9",
+    "x": 1752.424,
+    "y": 229.337,
+    "z": 9779.96,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 10",
+    "x": 1740.621,
+    "y": 275.374,
+    "z": 9867.69,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 11",
+    "x": 1677.193,
+    "y": 268.204,
+    "z": 9799.849,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 12",
+    "x": 1652.922,
+    "y": 224.174,
+    "z": 9949.307,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 13",
+    "x": 1560.854,
+    "y": 204.655,
+    "z": 9896.031,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 14",
+    "x": 1571.921,
+    "y": 233.902,
+    "z": 9778.693,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 15",
+    "x": 1468.56,
+    "y": 215.855,
+    "z": 9696.602,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 16",
+    "x": 1638.657,
+    "y": 315.237,
+    "z": 9524.323,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 17",
+    "x": 1549.555,
+    "y": 225.875,
+    "z": 9379.742,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 18",
+    "x": 1614.816,
+    "y": 277.687,
+    "z": 9408.795,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 19",
+    "x": 1718.472,
+    "y": 294.108,
+    "z": 9425.424,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 20",
+    "x": 1861.394,
+    "y": 347.459,
+    "z": 9361.155,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 21",
+    "x": 1820.772,
+    "y": 240.207,
+    "z": 9235.231,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 22",
+    "x": 1905.373,
+    "y": 210.867,
+    "z": 9064.048,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 23",
+    "x": 2076.347,
+    "y": 208.473,
+    "z": 9064.271,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 24",
+    "x": 2050.912,
+    "y": 234.274,
+    "z": 9204.594,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 25",
+    "x": 2018.66,
+    "y": 266.576,
+    "z": 9311.037,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 26",
+    "x": 2159.734,
+    "y": 209.452,
+    "z": 9332.548,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 27",
+    "x": 2192.769,
+    "y": 222.195,
+    "z": 9476.694,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 28",
+    "x": 2244.196,
+    "y": 255.206,
+    "z": 9391.778,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 29",
+    "x": 2203.135,
+    "y": 311.106,
+    "z": 9284.542,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 30",
+    "x": 2176.313,
+    "y": 288.148,
+    "z": 9129.428,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 31",
+    "x": 2149.721,
+    "y": 284.059,
+    "z": 9090.138,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 32",
+    "x": 2319.738,
+    "y": 264.625,
+    "z": 9119.446,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 33",
+    "x": 2290.48,
+    "y": 294.253,
+    "z": 9111.45,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 34",
+    "x": 2208.139,
+    "y": -193.365,
+    "z": 8757.197,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 35",
+    "x": 2260.423,
+    "y": -162.27,
+    "z": 8750.891,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 36",
+    "x": 2204.574,
+    "y": 204.212,
+    "z": 8592.949,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 37",
+    "x": 2270.388,
+    "y": 217.129,
+    "z": 8660.459,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 38",
+    "x": 2345.761,
+    "y": 200.394,
+    "z": 8737.865,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 39",
+    "x": 2541.745,
+    "y": 268.755,
+    "z": 8848.921,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 40",
+    "x": 2475.722,
+    "y": 215.058,
+    "z": 9058.815,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 41",
+    "x": 2410.11,
+    "y": 271.26,
+    "z": 9121.504,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 42",
+    "x": 2372.629,
+    "y": 230.915,
+    "z": 9217.317,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 43",
+    "x": 2366.279,
+    "y": 209.042,
+    "z": 9338.175,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 44",
+    "x": 2439.718,
+    "y": 219.48,
+    "z": 9504.961,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 45",
+    "x": 2474.323,
+    "y": 350.309,
+    "z": 9204.809,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 46",
+    "x": 2555.213,
+    "y": 374.673,
+    "z": 9219.91,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 47",
+    "x": 2570.836,
+    "y": 420.965,
+    "z": 8981.671,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 48",
+    "x": 2604.822,
+    "y": 240.163,
+    "z": 9072.141,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 49",
+    "x": 2660.116,
+    "y": 420.881,
+    "z": 9046.281,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 50",
+    "x": 2703.016,
+    "y": 467.221,
+    "z": 9156.891,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 51",
+    "x": 2774.466,
+    "y": 223.322,
+    "z": 9125.768,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 52",
+    "x": 2846.664,
+    "y": 215.372,
+    "z": 9219.301,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandLunoculus 53",
+    "x": 2383.373,
+    "y": 300.708,
+    "z": 8991.768,
+    "delay_ms": 0
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Mob HilichurlUndergroundMines 1",
+    "x": 716.273,
+    "y": 405.325,
+    "z": 733.139,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlUndergroundMines 2",
+    "x": 698.307,
+    "y": 398.197,
+    "z": 741.663,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlUndergroundMines 3",
+    "x": 588.88,
+    "y": 379.683,
+    "z": 706.125,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlUndergroundMines 4",
+    "x": 509.913,
+    "y": 378.374,
+    "z": 695.976,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlUndergroundMines 5",
+    "x": 414.579,
+    "y": 384.255,
+    "z": 652.65,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlUndergroundMines 6",
+    "x": 390.943,
+    "y": 391.452,
+    "z": 647.602,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlUndergroundMines 7",
+    "x": 353.541,
+    "y": 379.139,
+    "z": 380.163,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlUndergroundMines 8",
+    "x": 311.254,
+    "y": 372.728,
+    "z": 349.954,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlUndergroundMines 9",
+    "x": 212.419,
+    "y": 302.473,
+    "z": 428.167,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlUndergroundMines 10",
+    "x": 97.785,
+    "y": 307.594,
+    "z": 346.241,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlUndergroundMines 11",
+    "x": 59.507,
+    "y": 313.539,
+    "z": 412.374,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlUndergroundMines 12",
+    "x": 72.623,
+    "y": 318.949,
+    "z": 425.729,
+    "delay_ms": 0
+  }
+]

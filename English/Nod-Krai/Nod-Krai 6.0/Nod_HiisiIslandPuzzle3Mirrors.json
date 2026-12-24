@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Nod HiisiIslandPuzzle3Mirrors 1",
+    "x": 1858.568,
+    "y": 200.15,
+    "z": 10840.838,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod HiisiIslandPuzzle3Mirrors 2",
+    "x": 1658.873,
+    "y": 199.851,
+    "z": 10828.34,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod HiisiIslandPuzzle3Mirrors 3",
+    "x": 1827.711,
+    "y": 200.129,
+    "z": 10984.226,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod HiisiIslandPuzzle3Mirrors 4",
+    "x": 1768.842,
+    "y": 199.487,
+    "z": 10879.309,
+    "delay_ms": 0
+  }
+]

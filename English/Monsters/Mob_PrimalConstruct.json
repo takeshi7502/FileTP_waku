@@ -1,0 +1,912 @@
+[
+  {
+    "name": "Mob PrimalConstruct 1",
+    "x": -2353.976,
+    "y": 74.142,
+    "z": 4243.239,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 2",
+    "x": -2315.786,
+    "y": 74.322,
+    "z": 4273.15,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 3",
+    "x": -2408.856,
+    "y": 53.226,
+    "z": 4410.395,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 4",
+    "x": -2286.083,
+    "y": 60.483,
+    "z": 4450.197,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 5",
+    "x": -2305.364,
+    "y": 120.708,
+    "z": 4818.81,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 6",
+    "x": -2298.176,
+    "y": 119.972,
+    "z": 5049.188,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 7",
+    "x": -2364.352,
+    "y": 119.982,
+    "z": 5039.549,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 8",
+    "x": -2337.816,
+    "y": 119.982,
+    "z": 5058.056,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 9",
+    "x": -2381.306,
+    "y": 95.972,
+    "z": 5079.053,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 10",
+    "x": -2408.94,
+    "y": 119.972,
+    "z": 5049.188,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 11",
+    "x": -2491.621,
+    "y": 132.48,
+    "z": 4964.888,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 12",
+    "x": -2608.13,
+    "y": 141.141,
+    "z": 5064.404,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 13",
+    "x": -2853.757,
+    "y": 295.472,
+    "z": 4717.478,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 14",
+    "x": -2875.918,
+    "y": 294.274,
+    "z": 4696.466,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 15",
+    "x": -2827.534,
+    "y": 182.092,
+    "z": 5053.302,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 16",
+    "x": -2786.361,
+    "y": 155.842,
+    "z": 5119.12,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 17",
+    "x": -2713.658,
+    "y": 168.391,
+    "z": 5179.274,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 18",
+    "x": -2527.71,
+    "y": 148.607,
+    "z": 5251.585,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 19",
+    "x": -2511.114,
+    "y": 142.07,
+    "z": 5174.98,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 20",
+    "x": -2394.771,
+    "y": 145.792,
+    "z": 5231.123,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 21",
+    "x": -2415.423,
+    "y": 174.802,
+    "z": 5320.149,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 22",
+    "x": -2284.162,
+    "y": 176.314,
+    "z": 5305.947,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 23",
+    "x": -2320.464,
+    "y": 160.785,
+    "z": 5237.34,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 24",
+    "x": -2303.855,
+    "y": 163.281,
+    "z": 5234.99,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 25",
+    "x": -2285.644,
+    "y": 101.975,
+    "z": 5256.504,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 26",
+    "x": -2107.257,
+    "y": 145.396,
+    "z": 5136.494,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 27",
+    "x": -2073.881,
+    "y": 145.339,
+    "z": 5171.931,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 28",
+    "x": -2133.854,
+    "y": 146.97,
+    "z": 5170.025,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 29",
+    "x": -1903.065,
+    "y": 124.827,
+    "z": 5323.165,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 30",
+    "x": -2214.198,
+    "y": -5.311,
+    "z": 5257.274,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 31",
+    "x": -2292.775,
+    "y": 27.651,
+    "z": 5377.558,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 32",
+    "x": -2374.374,
+    "y": 8.366,
+    "z": 5310.781,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 33",
+    "x": -2353.15,
+    "y": -35.674,
+    "z": 5380.073,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 34",
+    "x": -2452.398,
+    "y": -27.26,
+    "z": 5379.404,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 35",
+    "x": -2555.953,
+    "y": 36.511,
+    "z": 5396.585,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 36",
+    "x": -2665.642,
+    "y": 176.153,
+    "z": 5438.995,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 37",
+    "x": -2629.002,
+    "y": 178.831,
+    "z": 5463.061,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 38",
+    "x": -2619.076,
+    "y": 19.492,
+    "z": 5619.643,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 39",
+    "x": -2618.152,
+    "y": -84.838,
+    "z": 5667.238,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 40",
+    "x": -2618.15,
+    "y": -84.838,
+    "z": 5700.51,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 41",
+    "x": -2668.95,
+    "y": -75.718,
+    "z": 5684.01,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 42",
+    "x": -2637.32,
+    "y": -10.33,
+    "z": 5710.672,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 43",
+    "x": -2903.327,
+    "y": 205.904,
+    "z": 5714.293,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 44",
+    "x": -2664.558,
+    "y": -69.646,
+    "z": 5814.058,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 45",
+    "x": -2550.672,
+    "y": 200.316,
+    "z": 6041.055,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 46",
+    "x": -2424.005,
+    "y": -4.909,
+    "z": 5839.045,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 47",
+    "x": -2462.21,
+    "y": 33.988,
+    "z": 5670.494,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 48",
+    "x": -2453.215,
+    "y": -45.426,
+    "z": 5719.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 49",
+    "x": -2280.549,
+    "y": -103.314,
+    "z": 5994.279,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 50",
+    "x": -2114.682,
+    "y": -55.398,
+    "z": 5739.345,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 51",
+    "x": -2204.604,
+    "y": -57.0,
+    "z": 5766.62,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 52",
+    "x": -2327.031,
+    "y": 15.766,
+    "z": 5725.779,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 53",
+    "x": -2168.929,
+    "y": 177.112,
+    "z": 5779.297,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 54",
+    "x": -2163.578,
+    "y": 176.642,
+    "z": 5729.771,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 55",
+    "x": -2340.365,
+    "y": 143.891,
+    "z": 5552.395,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 56",
+    "x": -2349.286,
+    "y": 185.333,
+    "z": 5432.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 57",
+    "x": -2399.207,
+    "y": 192.622,
+    "z": 5513.384,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 58",
+    "x": -2356.546,
+    "y": 143.592,
+    "z": 5535.068,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 59",
+    "x": -2275.385,
+    "y": 0.372,
+    "z": 5568.603,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 60",
+    "x": -2268.624,
+    "y": 3.292,
+    "z": 5533.406,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 61",
+    "x": -2268.806,
+    "y": 3.292,
+    "z": 5603.878,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 62",
+    "x": -2229.421,
+    "y": -8.698,
+    "z": 5581.317,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 63",
+    "x": -2223.356,
+    "y": 3.292,
+    "z": 5568.536,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 64",
+    "x": -2175.957,
+    "y": 9.302,
+    "z": 5585.487,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 65",
+    "x": -2152.017,
+    "y": 12.784,
+    "z": 5603.806,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 66",
+    "x": -2084.007,
+    "y": -25.277,
+    "z": 5611.689,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 67",
+    "x": -2035.935,
+    "y": -27.162,
+    "z": 5526.779,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 68",
+    "x": -2006.657,
+    "y": 149.717,
+    "z": 5647.236,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 69",
+    "x": -1794.509,
+    "y": -15.659,
+    "z": 5548.222,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 70",
+    "x": -1772.152,
+    "y": 38.522,
+    "z": 5517.224,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 71",
+    "x": -1734.79,
+    "y": 10.85,
+    "z": 5560.834,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 72",
+    "x": -1695.988,
+    "y": 10.93,
+    "z": 5552.559,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 73",
+    "x": -1610.87,
+    "y": 15.262,
+    "z": 5725.488,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 74",
+    "x": -1733.575,
+    "y": -12.673,
+    "z": 5835.525,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 75",
+    "x": -1703.766,
+    "y": 11.25,
+    "z": 5712.882,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 76",
+    "x": -1658.098,
+    "y": 27.296,
+    "z": 5605.615,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 77",
+    "x": -1525.039,
+    "y": 26.972,
+    "z": 5557.938,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 78",
+    "x": -1485.07,
+    "y": 19.472,
+    "z": 5579.576,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 79",
+    "x": -1397.007,
+    "y": 63.499,
+    "z": 5540.834,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 80",
+    "x": -1502.436,
+    "y": 27.485,
+    "z": 5684.96,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 81",
+    "x": -1457.854,
+    "y": -27.495,
+    "z": 5655.475,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 82",
+    "x": -1395.208,
+    "y": -36.618,
+    "z": 5656.361,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 83",
+    "x": -1347.718,
+    "y": -27.746,
+    "z": 5610.987,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 84",
+    "x": -1270.254,
+    "y": -31.292,
+    "z": 5560.657,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 85",
+    "x": -1153.044,
+    "y": -32.187,
+    "z": 5452.45,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 86",
+    "x": -1122.793,
+    "y": -36.146,
+    "z": 5420.55,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 87",
+    "x": -1100.208,
+    "y": -9.036,
+    "z": 5415.869,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 88",
+    "x": -1118.383,
+    "y": -8.864,
+    "z": 5403.303,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 89",
+    "x": -1264.498,
+    "y": -3.353,
+    "z": 5406.806,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 90",
+    "x": -1310.132,
+    "y": 7.126,
+    "z": 5380.692,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 91",
+    "x": -1428.318,
+    "y": 75.169,
+    "z": 4845.163,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 92",
+    "x": -1430.472,
+    "y": 75.052,
+    "z": 4824.132,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 93",
+    "x": -1459.64,
+    "y": 2.422,
+    "z": 4753.357,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 94",
+    "x": -1440.113,
+    "y": 14.424,
+    "z": 4749.832,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 95",
+    "x": -1457.334,
+    "y": 2.538,
+    "z": 4714.8,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 96",
+    "x": -1478.375,
+    "y": 64.745,
+    "z": 4609.297,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 97",
+    "x": -1450.031,
+    "y": 69.659,
+    "z": 4547.71,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 98",
+    "x": -1360.931,
+    "y": 62.162,
+    "z": 4600.984,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 99",
+    "x": -1351.317,
+    "y": 67.662,
+    "z": 4580.663,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 100",
+    "x": -1382.842,
+    "y": 52.697,
+    "z": 4507.855,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 101",
+    "x": -1402.794,
+    "y": -33.704,
+    "z": 4440.711,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 102",
+    "x": -1519.916,
+    "y": -52.3,
+    "z": 4508.427,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 103",
+    "x": -1459.142,
+    "y": 42.327,
+    "z": 4415.349,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 104",
+    "x": -1537.33,
+    "y": 39.882,
+    "z": 4405.007,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 105",
+    "x": -1524.415,
+    "y": 41.882,
+    "z": 4373.438,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 106",
+    "x": -1338.683,
+    "y": 150.115,
+    "z": 4352.487,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 107",
+    "x": -807.051,
+    "y": -57.818,
+    "z": 4863.474,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 108",
+    "x": -817.026,
+    "y": -136.688,
+    "z": 4926.954,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 109",
+    "x": -889.31,
+    "y": -198.628,
+    "z": 5044.556,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 110",
+    "x": -807.054,
+    "y": -80.238,
+    "z": 4970.851,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 111",
+    "x": -762.149,
+    "y": -71.837,
+    "z": 4974.528,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 112",
+    "x": -283.856,
+    "y": -15.475,
+    "z": 4759.913,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 113",
+    "x": -285.97,
+    "y": -71.479,
+    "z": 4750.822,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 114",
+    "x": -270.325,
+    "y": -72.193,
+    "z": 4771.156,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 115",
+    "x": -489.85,
+    "y": -8.595,
+    "z": 5217.369,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 116",
+    "x": -468.291,
+    "y": -23.295,
+    "z": 5223.04,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 117",
+    "x": -328.897,
+    "y": -248.228,
+    "z": 5451.424,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 118",
+    "x": -336.705,
+    "y": -248.228,
+    "z": 5490.276,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 119",
+    "x": -397.493,
+    "y": -72.578,
+    "z": 5509.81,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 120",
+    "x": -397.85,
+    "y": -87.138,
+    "z": 5518.072,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 121",
+    "x": -403.206,
+    "y": -34.448,
+    "z": 5566.041,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 122",
+    "x": -876.839,
+    "y": -21.935,
+    "z": 5797.225,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 123",
+    "x": -998.218,
+    "y": -219.738,
+    "z": 5829.788,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 124",
+    "x": -982.265,
+    "y": -221.934,
+    "z": 5829.732,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 125",
+    "x": -827.324,
+    "y": -267.609,
+    "z": 5676.727,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 126",
+    "x": -788.305,
+    "y": -267.628,
+    "z": 5752.793,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 127",
+    "x": -815.955,
+    "y": -238.922,
+    "z": 5812.342,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 128",
+    "x": -722.81,
+    "y": -228.438,
+    "z": 5805.451,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 129",
+    "x": -717.871,
+    "y": -217.504,
+    "z": 5925.67,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob PrimalConstruct 130",
+    "x": -867.951,
+    "y": -241.778,
+    "z": 6054.923,
+    "delay_ms": 0
+  }
+]

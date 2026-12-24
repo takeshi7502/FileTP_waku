@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Fon TeleportWaypoint 1",
+    "x": 3807.421143,
+    "y": 514.130066,
+    "z": 3642.720215,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 2",
+    "x": 3543.807861,
+    "y": 539.342224,
+    "z": 3471.94458,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 3",
+    "x": 3899.702881,
+    "y": 514.576172,
+    "z": 3339.729248,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 4",
+    "x": 3726.973877,
+    "y": 519.468384,
+    "z": 3033.379883,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 5",
+    "x": 3670.837891,
+    "y": 473.993652,
+    "z": 3256.145996,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 6",
+    "x": 3438.540771,
+    "y": 485.331604,
+    "z": 3196.042725,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 7",
+    "x": 3291.663086,
+    "y": 444.34082,
+    "z": 3374.634766,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 8",
+    "x": 3255.992432,
+    "y": 466.460663,
+    "z": 3592.745605,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 9",
+    "x": 3023.30127,
+    "y": 459.405182,
+    "z": 3556.946777,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 10",
+    "x": 2909.782471,
+    "y": 335.04776,
+    "z": 3650.850586,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 11",
+    "x": 2700.068848,
+    "y": 558.573608,
+    "z": 3375.280029,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 12",
+    "x": 2704.854736,
+    "y": 441.260651,
+    "z": 3546.766357,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 13",
+    "x": 2445.592285,
+    "y": 341.700897,
+    "z": 3648.412598,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 14",
+    "x": 2290.465088,
+    "y": 493.789795,
+    "z": 3452.310059,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 15",
+    "x": 2752.961914,
+    "y": 440.892456,
+    "z": 3352.765869,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 16",
+    "x": 2641.953369,
+    "y": 419.115692,
+    "z": 3087.004395,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 17",
+    "x": 2959.369873,
+    "y": 448.459747,
+    "z": 3254.065918,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 18",
+    "x": 3197.343262,
+    "y": 441.715057,
+    "z": 2885.754395,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 19",
+    "x": 3511.815674,
+    "y": 440.972107,
+    "z": 2870.664063,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 20",
+    "x": 4056.6521,
+    "y": 551.752197,
+    "z": 3625.621582,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 21",
+    "x": 2570.759277,
+    "y": 467.81604,
+    "z": 3919.087158,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 22",
+    "x": 2336.091309,
+    "y": 468.005981,
+    "z": 3809.949951,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 23",
+    "x": 2426.359863,
+    "y": 430.319244,
+    "z": 3918.675537,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 24",
+    "x": 2877.592041,
+    "y": 501.669006,
+    "z": 3956.553223,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 25",
+    "x": 3373.279541,
+    "y": 438.190216,
+    "z": 3092.854004,
+    "delay_ms": 0
+  }
+]

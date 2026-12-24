@@ -1,0 +1,695 @@
+[
+  {
+    "name": "Mob RuinSentinel 1",
+    "x": -6497.138,
+    "y": 202.893,
+    "z": -2666.138,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 2",
+    "x": -6472.152,
+    "y": 203.687,
+    "z": -2680.288,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 3",
+    "x": -6330.953,
+    "y": 261.151,
+    "z": -2591.05,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 4",
+    "x": -6096.453,
+    "y": 204.234,
+    "z": -2752.325,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 5",
+    "x": -6015.619,
+    "y": 201.562,
+    "z": -2641.829,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 6",
+    "x": -2428.577,
+    "y": 249.435,
+    "z": -4287.738,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 7",
+    "x": -2343.098,
+    "y": 192.689,
+    "z": -4282.29,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 8",
+    "x": -2328.035,
+    "y": 192.583,
+    "z": -4282.398,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 9",
+    "x": -2320.955,
+    "y": 241.3,
+    "z": -4184.295,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 10",
+    "x": 894.2,
+    "y": 254.754,
+    "z": -254.343,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 11",
+    "x": 592.353,
+    "y": 200.9,
+    "z": -547.465,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 12",
+    "x": 797.694,
+    "y": 200.828,
+    "z": -1286.448,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 13",
+    "x": 1253.246,
+    "y": 255.328,
+    "z": -1482.98,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 14",
+    "x": 1566.422,
+    "y": 253.081,
+    "z": -1641.77,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 15",
+    "x": 2348.752,
+    "y": 284.871,
+    "z": -1730.709,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 16",
+    "x": 2852.874,
+    "y": 255.145,
+    "z": -1738.032,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 17",
+    "x": 2688.948,
+    "y": 194.512,
+    "z": -2307.53,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 18",
+    "x": 2573.085,
+    "y": 195.594,
+    "z": -2318.709,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 19",
+    "x": 2701.823,
+    "y": 250.593,
+    "z": -332.453,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 20",
+    "x": 2749.395,
+    "y": 213.433,
+    "z": -98.118,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 21",
+    "x": 2979.499,
+    "y": 210.2,
+    "z": 148.221,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 22",
+    "x": 2810.858,
+    "y": 210.483,
+    "z": 128.936,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 23",
+    "x": 2685.272,
+    "y": 230.725,
+    "z": 183.335,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 24",
+    "x": 2540.075,
+    "y": 209.173,
+    "z": 1.816,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 25",
+    "x": 2424.177,
+    "y": 297.639,
+    "z": -211.903,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 26",
+    "x": 2187.705,
+    "y": 277.859,
+    "z": -326.18,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 27",
+    "x": 1499.954,
+    "y": 220.559,
+    "z": 581.132,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 28",
+    "x": 1440.304,
+    "y": 218.681,
+    "z": 634.971,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 29",
+    "x": 895.238,
+    "y": 295.699,
+    "z": 1117.918,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 30",
+    "x": 1018.335,
+    "y": 296.152,
+    "z": 1117.041,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 31",
+    "x": 855.218,
+    "y": 348.536,
+    "z": 1357.457,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 32",
+    "x": 892.067,
+    "y": 285.03,
+    "z": 1527.018,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 33",
+    "x": 821.325,
+    "y": 232.143,
+    "z": 1781.284,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 34",
+    "x": 989.146,
+    "y": 268.477,
+    "z": 1611.625,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 35",
+    "x": 1211.206,
+    "y": 284.767,
+    "z": 1334.732,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 36",
+    "x": 1253.807,
+    "y": 265.998,
+    "z": 1393.99,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 37",
+    "x": 495.223,
+    "y": 238.604,
+    "z": 1152.194,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 38",
+    "x": 753.993,
+    "y": 262.517,
+    "z": 971.614,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 39",
+    "x": 778.625,
+    "y": 255.352,
+    "z": 957.587,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 40",
+    "x": 683.258,
+    "y": 204.399,
+    "z": 143.668,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 41",
+    "x": 367.748,
+    "y": 217.158,
+    "z": 259.91,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 42",
+    "x": 334.435,
+    "y": 224.224,
+    "z": 212.161,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 43",
+    "x": 287.053,
+    "y": 216.473,
+    "z": 209.4,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 44",
+    "x": 333.054,
+    "y": 200.9,
+    "z": -176.472,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 45",
+    "x": -282.5,
+    "y": 202.0,
+    "z": -838.0,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 46",
+    "x": -326.416,
+    "y": 201.335,
+    "z": -718.702,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 47",
+    "x": -348.343,
+    "y": 201.512,
+    "z": -706.952,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 48",
+    "x": -360.736,
+    "y": 202.189,
+    "z": -718.176,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 49",
+    "x": -358.87,
+    "y": 202.185,
+    "z": -694.562,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 50",
+    "x": -376.568,
+    "y": 203.063,
+    "z": -697.612,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 51",
+    "x": -317.442,
+    "y": 201.278,
+    "z": -629.641,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 52",
+    "x": -73.248,
+    "y": 269.379,
+    "z": 78.665,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 53",
+    "x": -58.993,
+    "y": 269.359,
+    "z": 103.953,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 54",
+    "x": 249.266,
+    "y": 235.427,
+    "z": 486.852,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 55",
+    "x": -171.031,
+    "y": 164.64,
+    "z": 903.459,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 56",
+    "x": -475.38,
+    "y": 419.454,
+    "z": 595.475,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 57",
+    "x": -629.075,
+    "y": 364.979,
+    "z": 544.02,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 58",
+    "x": -931.855,
+    "y": 198.54,
+    "z": 774.835,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 59",
+    "x": -633.372,
+    "y": 225.571,
+    "z": 961.649,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 60",
+    "x": -291.161,
+    "y": 207.376,
+    "z": 1088.197,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 61",
+    "x": -319.153,
+    "y": 212.611,
+    "z": 1113.743,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 62",
+    "x": -340.209,
+    "y": 224.067,
+    "z": 1157.302,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 63",
+    "x": -293.629,
+    "y": 231.795,
+    "z": 1186.722,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 64",
+    "x": -259.344,
+    "y": 225.026,
+    "z": 1193.454,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 65",
+    "x": 359.248,
+    "y": 155.561,
+    "z": 955.044,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 66",
+    "x": 351.674,
+    "y": 153.881,
+    "z": 969.235,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 67",
+    "x": 342.893,
+    "y": 260.035,
+    "z": 1093.375,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 68",
+    "x": 477.635,
+    "y": 300.29,
+    "z": 1573.131,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 69",
+    "x": 297.999,
+    "y": 232.446,
+    "z": 1613.261,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 70",
+    "x": 288.163,
+    "y": 231.7,
+    "z": 1629.348,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 71",
+    "x": 153.322,
+    "y": 274.222,
+    "z": 1673.435,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 72",
+    "x": 404.556,
+    "y": 297.904,
+    "z": 1817.377,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 73",
+    "x": 405.394,
+    "y": 298.134,
+    "z": 1832.671,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 74",
+    "x": 131.263,
+    "y": 400.939,
+    "z": 2110.685,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 75",
+    "x": -168.879,
+    "y": 279.279,
+    "z": 1423.775,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 76",
+    "x": -883.013,
+    "y": 137.234,
+    "z": 1854.832,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 77",
+    "x": -1148.164,
+    "y": 150.27,
+    "z": 2225.196,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 78",
+    "x": -1347.343,
+    "y": 256.965,
+    "z": 2950.138,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 79",
+    "x": -1504.72,
+    "y": 222.608,
+    "z": 3115.058,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 80",
+    "x": -1521.143,
+    "y": 218.445,
+    "z": 3138.221,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 81",
+    "x": -1120.141,
+    "y": 269.984,
+    "z": 3389.817,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 82",
+    "x": -927.061,
+    "y": 309.965,
+    "z": 3323.937,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 83",
+    "x": -864.297,
+    "y": 312.3,
+    "z": 3321.085,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 84",
+    "x": -619.659,
+    "y": 135.991,
+    "z": 3963.051,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 85",
+    "x": -198.125,
+    "y": 219.799,
+    "z": 4462.421,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 86",
+    "x": -716.77,
+    "y": -10.227,
+    "z": 4476.968,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 87",
+    "x": -1617.712,
+    "y": 288.099,
+    "z": 3587.952,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 88",
+    "x": -1713.167,
+    "y": 355.129,
+    "z": 3764.614,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 89",
+    "x": -1720.537,
+    "y": 346.49,
+    "z": 3643.063,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 90",
+    "x": -1775.963,
+    "y": 313.137,
+    "z": 3656.696,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 91",
+    "x": -1812.258,
+    "y": 321.505,
+    "z": 3706.173,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 92",
+    "x": -1735.925,
+    "y": 203.714,
+    "z": 3527.542,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 93",
+    "x": -1698.009,
+    "y": 224.128,
+    "z": 4554.119,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 94",
+    "x": -1495.353,
+    "y": 60.557,
+    "z": 5212.934,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 95",
+    "x": -1279.909,
+    "y": 73.588,
+    "z": 5193.359,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 96",
+    "x": -1220.383,
+    "y": 70.013,
+    "z": 5210.363,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 97",
+    "x": -565.977,
+    "y": 139.922,
+    "z": 5973.125,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 98",
+    "x": -3184.959,
+    "y": 182.953,
+    "z": 4661.033,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinSentinel 99",
+    "x": -3289.049,
+    "y": 213.458,
+    "z": 4624.285,
+    "delay_ms": 0
+  }
+]

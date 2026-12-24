@@ -1,0 +1,492 @@
+[
+  {
+    "name": "Res SweetFlowerEnkanomiya 1",
+    "x": 1341.706,
+    "y": 255.771,
+    "z": -676.333,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 2",
+    "x": 1343.787,
+    "y": 251.969,
+    "z": -693.98,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 3",
+    "x": 1325.769,
+    "y": 254.317,
+    "z": -688.309,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 4",
+    "x": 1183.607,
+    "y": 249.453,
+    "z": -723.668,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 5",
+    "x": 1169.533,
+    "y": 249.355,
+    "z": -700.377,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 6",
+    "x": 1191.248,
+    "y": 253.129,
+    "z": -693.788,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 7",
+    "x": 1155.086,
+    "y": 228.115,
+    "z": -637.056,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 8",
+    "x": 1170.723,
+    "y": 228.989,
+    "z": -637.396,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 9",
+    "x": 1158.931,
+    "y": 225.885,
+    "z": -623.93,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 10",
+    "x": 526.635,
+    "y": 134.333,
+    "z": -306.572,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 11",
+    "x": 500.042,
+    "y": 134.078,
+    "z": -328.922,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 12",
+    "x": 491.512,
+    "y": 133.736,
+    "z": -315.356,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 13",
+    "x": 489.028,
+    "y": 133.462,
+    "z": -296.099,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 14",
+    "x": 495.648,
+    "y": 132.861,
+    "z": -280.132,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 15",
+    "x": 527.797,
+    "y": 136.592,
+    "z": -274.469,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 16",
+    "x": 899.113,
+    "y": 213.948,
+    "z": 26.127,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 17",
+    "x": 895.013,
+    "y": 218.697,
+    "z": 88.511,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 18",
+    "x": 818.272,
+    "y": 247.724,
+    "z": 170.373,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 19",
+    "x": 863.622,
+    "y": 242.265,
+    "z": 174.598,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 20",
+    "x": 850.148,
+    "y": 234.86,
+    "z": 196.217,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 21",
+    "x": 915.704,
+    "y": 244.688,
+    "z": 164.627,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 22",
+    "x": 1351.097,
+    "y": 232.704,
+    "z": 729.494,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 23",
+    "x": 765.852,
+    "y": 212.473,
+    "z": 597.518,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 24",
+    "x": 767.399,
+    "y": 251.383,
+    "z": 561.239,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 25",
+    "x": 735.167,
+    "y": 247.715,
+    "z": 580.67,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 26",
+    "x": 683.127,
+    "y": 243.101,
+    "z": 577.293,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 27",
+    "x": 658.318,
+    "y": 239.932,
+    "z": 681.5,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 28",
+    "x": 608.051,
+    "y": 234.61,
+    "z": 687.326,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 29",
+    "x": 630.649,
+    "y": 239.315,
+    "z": 730.515,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 30",
+    "x": 606.182,
+    "y": 243.478,
+    "z": 774.925,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 31",
+    "x": 598.144,
+    "y": 226.118,
+    "z": 808.217,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 32",
+    "x": 527.654,
+    "y": 209.739,
+    "z": 810.262,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 33",
+    "x": 528.658,
+    "y": 214.125,
+    "z": 854.925,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 34",
+    "x": 533.753,
+    "y": 165.685,
+    "z": 895.888,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 35",
+    "x": 513.906,
+    "y": 162.128,
+    "z": 915.079,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 36",
+    "x": 498.519,
+    "y": 154.742,
+    "z": 935.52,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 37",
+    "x": 460.613,
+    "y": 175.611,
+    "z": 848.85,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 38",
+    "x": 453.442,
+    "y": 192.015,
+    "z": 802.339,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 39",
+    "x": 465.742,
+    "y": 188.985,
+    "z": 701.974,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 40",
+    "x": 521.89,
+    "y": 193.451,
+    "z": 675.767,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 41",
+    "x": 557.194,
+    "y": 216.363,
+    "z": 582.547,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 42",
+    "x": 513.158,
+    "y": 198.198,
+    "z": 532.039,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 43",
+    "x": 533.081,
+    "y": 194.224,
+    "z": 472.972,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 44",
+    "x": 541.431,
+    "y": 195.959,
+    "z": 451.88,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 45",
+    "x": 555.513,
+    "y": 226.782,
+    "z": 500.123,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 46",
+    "x": 610.23,
+    "y": 206.501,
+    "z": 486.564,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 47",
+    "x": -44.511,
+    "y": 176.249,
+    "z": 15.387,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 48",
+    "x": -155.655,
+    "y": 238.662,
+    "z": 205.981,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 49",
+    "x": -183.905,
+    "y": 246.851,
+    "z": 185.687,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 50",
+    "x": -206.35,
+    "y": 246.671,
+    "z": 172.317,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 51",
+    "x": -160.769,
+    "y": 227.216,
+    "z": 256.812,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 52",
+    "x": -209.153,
+    "y": 231.315,
+    "z": 328.477,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 53",
+    "x": -255.239,
+    "y": 240.604,
+    "z": 386.303,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 54",
+    "x": -106.848,
+    "y": 247.351,
+    "z": 443.377,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 55",
+    "x": -117.428,
+    "y": 212.587,
+    "z": 470.615,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 56",
+    "x": -102.367,
+    "y": 182.614,
+    "z": 489.954,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 57",
+    "x": -338.147,
+    "y": 266.737,
+    "z": 377.354,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 58",
+    "x": -482.147,
+    "y": 218.456,
+    "z": 469.689,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 59",
+    "x": -501.684,
+    "y": 216.577,
+    "z": 526.864,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 60",
+    "x": -546.491,
+    "y": 217.357,
+    "z": 543.148,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 61",
+    "x": -559.811,
+    "y": 218.699,
+    "z": 511.428,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 62",
+    "x": -812.0,
+    "y": 159.054,
+    "z": -104.441,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 63",
+    "x": -795.653,
+    "y": 159.375,
+    "z": -115.578,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 64",
+    "x": -809.794,
+    "y": 163.373,
+    "z": -128.722,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 65",
+    "x": -826.588,
+    "y": 167.029,
+    "z": -131.718,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 66",
+    "x": -782.575,
+    "y": 201.787,
+    "z": -170.004,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 67",
+    "x": -840.221,
+    "y": 156.357,
+    "z": -182.665,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 68",
+    "x": -852.69,
+    "y": 156.801,
+    "z": -200.19,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 69",
+    "x": -844.12,
+    "y": 157.48,
+    "z": -217.108,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SweetFlowerEnkanomiya 70",
+    "x": -804.862,
+    "y": 200.964,
+    "z": -222.661,
+    "delay_ms": 0
+  }
+]

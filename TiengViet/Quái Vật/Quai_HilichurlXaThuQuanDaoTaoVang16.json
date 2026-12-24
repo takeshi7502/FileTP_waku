@@ -1,0 +1,499 @@
+[
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 1",
+    "x": -509.775,
+    "y": 121.017,
+    "z": -772.02,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 2",
+    "x": -295.051,
+    "y": 124.813,
+    "z": -770.631,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 3",
+    "x": -292.346,
+    "y": 124.848,
+    "z": -806.843,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 4",
+    "x": -271.399,
+    "y": 124.836,
+    "z": -789.466,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 5",
+    "x": 74.554,
+    "y": 124.783,
+    "z": -867.783,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 6",
+    "x": 92.169,
+    "y": 124.815,
+    "z": -872.574,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 7",
+    "x": 72.524,
+    "y": 137.341,
+    "z": -768.444,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 8",
+    "x": -72.634,
+    "y": 204.822,
+    "z": -658.84,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 9",
+    "x": -43.048,
+    "y": 207.828,
+    "z": -645.583,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 10",
+    "x": 207.382,
+    "y": 204.867,
+    "z": -500.949,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 11",
+    "x": 240.051,
+    "y": 204.815,
+    "z": -495.196,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 12",
+    "x": 231.252,
+    "y": 201.0,
+    "z": -449.766,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 13",
+    "x": 422.513,
+    "y": 224.542,
+    "z": -489.2,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 14",
+    "x": 450.238,
+    "y": 210.1,
+    "z": -453.143,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 15",
+    "x": 525.097,
+    "y": 127.605,
+    "z": -458.719,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 16",
+    "x": 515.733,
+    "y": 127.722,
+    "z": -426.113,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 17",
+    "x": 504.788,
+    "y": 134.363,
+    "z": -408.94,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 18",
+    "x": 558.558,
+    "y": 121.321,
+    "z": -386.51,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 19",
+    "x": 615.225,
+    "y": 231.003,
+    "z": -476.392,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 20",
+    "x": 624.337,
+    "y": 224.247,
+    "z": -461.098,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 21",
+    "x": 684.493,
+    "y": 126.295,
+    "z": -550.566,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 22",
+    "x": 721.537,
+    "y": 124.83,
+    "z": -574.815,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 23",
+    "x": 542.056,
+    "y": 121.0,
+    "z": -686.609,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 24",
+    "x": 437.1,
+    "y": 166.738,
+    "z": -735.87,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 25",
+    "x": 432.69,
+    "y": 136.481,
+    "z": -468.38,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 26",
+    "x": 120.033,
+    "y": 204.708,
+    "z": -447.079,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 27",
+    "x": -25.004,
+    "y": 204.866,
+    "z": -274.934,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 28",
+    "x": -42.397,
+    "y": 204.869,
+    "z": -268.283,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 29",
+    "x": -209.732,
+    "y": 121.508,
+    "z": -79.509,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 30",
+    "x": -214.264,
+    "y": 121.84,
+    "z": -51.389,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 31",
+    "x": -203.136,
+    "y": 204.697,
+    "z": -11.803,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 32",
+    "x": -391.744,
+    "y": 131.123,
+    "z": -341.732,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 33",
+    "x": -407.654,
+    "y": 125.018,
+    "z": -357.601,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 34",
+    "x": -386.909,
+    "y": 204.852,
+    "z": -421.164,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 35",
+    "x": -623.058,
+    "y": 206.668,
+    "z": -363.085,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 36",
+    "x": -608.944,
+    "y": 204.817,
+    "z": -343.994,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 37",
+    "x": -550.909,
+    "y": 201.034,
+    "z": -274.866,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 38",
+    "x": -642.352,
+    "y": 126.88,
+    "z": -106.673,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 39",
+    "x": -884.434,
+    "y": 124.86,
+    "z": -237.199,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 40",
+    "x": -906.564,
+    "y": 124.977,
+    "z": -238.458,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 41",
+    "x": -732.889,
+    "y": 175.816,
+    "z": -15.911,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 42",
+    "x": -710.222,
+    "y": 176.41,
+    "z": 11.671,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 43",
+    "x": -447.544,
+    "y": 201.074,
+    "z": -55.32,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 44",
+    "x": -332.907,
+    "y": 204.878,
+    "z": 101.244,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 45",
+    "x": -342.197,
+    "y": 210.018,
+    "z": 119.588,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 46",
+    "x": -225.409,
+    "y": 127.185,
+    "z": 113.898,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 47",
+    "x": -799.536,
+    "y": 127.161,
+    "z": 693.555,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 48",
+    "x": 145.928,
+    "y": 121.158,
+    "z": 381.871,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 49",
+    "x": 153.974,
+    "y": 124.021,
+    "z": 394.547,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 50",
+    "x": 229.864,
+    "y": 204.852,
+    "z": 587.131,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 51",
+    "x": 367.871,
+    "y": 121.117,
+    "z": 399.126,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 52",
+    "x": 174.948,
+    "y": 204.747,
+    "z": 104.143,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 53",
+    "x": 199.687,
+    "y": 121.25,
+    "z": 114.269,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 54",
+    "x": 304.682,
+    "y": 123.396,
+    "z": 169.568,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 55",
+    "x": 509.245,
+    "y": 124.833,
+    "z": -144.894,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 56",
+    "x": 523.588,
+    "y": 122.088,
+    "z": -133.906,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 57",
+    "x": 562.859,
+    "y": 207.04,
+    "z": -104.55,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 58",
+    "x": 653.59,
+    "y": 124.674,
+    "z": 94.877,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 59",
+    "x": 673.491,
+    "y": 127.858,
+    "z": 119.419,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 60",
+    "x": 729.542,
+    "y": 147.663,
+    "z": 210.341,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 61",
+    "x": 729.406,
+    "y": 186.333,
+    "z": 199.536,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 62",
+    "x": 750.482,
+    "y": 193.532,
+    "z": 226.833,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 63",
+    "x": 801.617,
+    "y": 216.006,
+    "z": 282.473,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 64",
+    "x": 764.614,
+    "y": 193.694,
+    "z": 277.553,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 65",
+    "x": 866.431,
+    "y": 122.881,
+    "z": 236.531,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 66",
+    "x": 809.225,
+    "y": 134.603,
+    "z": 311.724,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 67",
+    "x": 742.875,
+    "y": 129.618,
+    "z": 398.528,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 68",
+    "x": 695.501,
+    "y": 181.543,
+    "z": 306.421,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 69",
+    "x": 674.09,
+    "y": 173.017,
+    "z": 316.896,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 70",
+    "x": 623.849,
+    "y": 122.924,
+    "z": 343.23,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai HilichurlXaThuQuanDaoTaoVang16 71",
+    "x": 615.596,
+    "y": 124.737,
+    "z": 321.082,
+    "delay_ms": 0
+  }
+]

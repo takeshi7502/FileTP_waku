@@ -1,0 +1,289 @@
+[
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 1",
+    "x": 764.718,
+    "y": 708.152,
+    "z": 217.427,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 2",
+    "x": 957.369,
+    "y": 731.475,
+    "z": 280.69,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 3",
+    "x": 1005.279,
+    "y": 748.099,
+    "z": 268.092,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 4",
+    "x": 1161.48,
+    "y": 741.732,
+    "z": 397.956,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 5",
+    "x": 1147.904,
+    "y": 741.213,
+    "z": 400.49,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 6",
+    "x": 1102.363,
+    "y": 714.447,
+    "z": 439.685,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 7",
+    "x": 1102.096,
+    "y": 714.757,
+    "z": 449.083,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 8",
+    "x": 1033.919,
+    "y": 738.952,
+    "z": 424.827,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 9",
+    "x": 1013.76,
+    "y": 738.413,
+    "z": 434.365,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 10",
+    "x": 1009.521,
+    "y": 793.679,
+    "z": 390.173,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 11",
+    "x": 976.338,
+    "y": 785.859,
+    "z": 426.465,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 12",
+    "x": 1033.195,
+    "y": 843.956,
+    "z": 512.51,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 13",
+    "x": 995.15,
+    "y": 918.933,
+    "z": 509.111,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 14",
+    "x": 1065.103,
+    "y": 916.565,
+    "z": 523.146,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 15",
+    "x": 1133.37,
+    "y": 962.199,
+    "z": 514.094,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 16",
+    "x": 1147.448,
+    "y": 969.622,
+    "z": 506.295,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 17",
+    "x": 1162.815,
+    "y": 968.313,
+    "z": 523.019,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 18",
+    "x": 1170.333,
+    "y": 963.149,
+    "z": 543.808,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 19",
+    "x": 1140.317,
+    "y": 961.572,
+    "z": 557.62,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 20",
+    "x": 1123.591,
+    "y": 960.631,
+    "z": 546.297,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 21",
+    "x": 1099.276,
+    "y": 960.332,
+    "z": 582.774,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 22",
+    "x": 1062.676,
+    "y": 847.385,
+    "z": 562.111,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 23",
+    "x": 1047.021,
+    "y": 844.807,
+    "z": 555.744,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 24",
+    "x": 1008.627,
+    "y": 848.021,
+    "z": 620.576,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 25",
+    "x": 1004.245,
+    "y": 910.887,
+    "z": 643.648,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 26",
+    "x": 1020.072,
+    "y": 911.857,
+    "z": 661.853,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 27",
+    "x": 1001.648,
+    "y": 910.875,
+    "z": 659.856,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 28",
+    "x": 966.193,
+    "y": 863.377,
+    "z": 683.031,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 29",
+    "x": 950.465,
+    "y": 867.0,
+    "z": 678.56,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 30",
+    "x": 957.389,
+    "y": 843.599,
+    "z": 595.3,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 31",
+    "x": 918.956,
+    "y": 904.971,
+    "z": 549.077,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 32",
+    "x": 921.972,
+    "y": 992.717,
+    "z": 641.328,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 33",
+    "x": 961.375,
+    "y": 1023.964,
+    "z": 846.051,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 34",
+    "x": 944.052,
+    "y": 1025.0,
+    "z": 836.386,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 35",
+    "x": 930.421,
+    "y": 1024.993,
+    "z": 845.424,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 36",
+    "x": 921.289,
+    "y": 1024.852,
+    "z": 857.605,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 37",
+    "x": 997.824,
+    "y": 1015.356,
+    "z": 882.194,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 38",
+    "x": 979.578,
+    "y": 1022.337,
+    "z": 929.713,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 39",
+    "x": 1007.033,
+    "y": 1022.743,
+    "z": 917.993,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 40",
+    "x": 996.256,
+    "y": 1022.513,
+    "z": 941.161,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob TreasureHoardersUndergroundMines 41",
+    "x": 1016.237,
+    "y": 1018.128,
+    "z": 951.762,
+    "delay_ms": 0
+  }
+]

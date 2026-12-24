@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Snez VolkoklakTundraTeleportWaypoint 1",
+    "x": 7501.184,
+    "y": 268.983,
+    "z": 7981.058,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez VolkoklakTundraTeleportWaypoint 2",
+    "x": 7608.671,
+    "y": 208.878,
+    "z": 7843.444,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez VolkoklakTundraTeleportWaypoint 3",
+    "x": 7722.255,
+    "y": 217.195,
+    "z": 7668.703,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez VolkoklakTundraTeleportWaypoint 4",
+    "x": 7960.396,
+    "y": 197.851,
+    "z": 7462.032,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez VolkoklakTundraTeleportWaypoint 5",
+    "x": 7901.676,
+    "y": 198.826,
+    "z": 7143.76,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez VolkoklakTundraTeleportWaypoint 6",
+    "x": 8337.77,
+    "y": 197.193,
+    "z": 7395.194,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez VolkoklakTundraTeleportWaypoint 7",
+    "x": 8525.986,
+    "y": 219.664,
+    "z": 7816.045,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez VolkoklakTundraTeleportWaypoint 8",
+    "x": 7972.846,
+    "y": 198.07,
+    "z": 8112.298,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez VolkoklakTundraTeleportWaypoint 9",
+    "x": 8160.029,
+    "y": 210.044,
+    "z": 8245.602,
+    "delay_ms": 0
+  }
+]

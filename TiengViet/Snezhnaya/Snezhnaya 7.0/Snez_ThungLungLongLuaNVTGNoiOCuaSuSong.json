@@ -1,0 +1,653 @@
+[
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 1",
+    "x": 9226.769,
+    "y": 180.28,
+    "z": 7943.38,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 2",
+    "x": 9223.312,
+    "y": 189.37,
+    "z": 8012.299,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 3",
+    "x": 9188.174,
+    "y": 180.367,
+    "z": 8082.63,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 4",
+    "x": 9180.827,
+    "y": 180.205,
+    "z": 8082.744,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 5",
+    "x": 9182.379,
+    "y": 179.069,
+    "z": 8093.726,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 6",
+    "x": 9128.214,
+    "y": 123.176,
+    "z": 8238.352,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 7",
+    "x": 9014.734,
+    "y": 93.754,
+    "z": 8290.75,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 8",
+    "x": 9007.829,
+    "y": 93.965,
+    "z": 8296.762,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 9",
+    "x": 9009.258,
+    "y": 94.489,
+    "z": 8299.709,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 10",
+    "x": 9017.558,
+    "y": 94.663,
+    "z": 8300.356,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 11",
+    "x": 9021.028,
+    "y": 94.341,
+    "z": 8311.587,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 12",
+    "x": 9032.735,
+    "y": 90.128,
+    "z": 8313.532,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 13",
+    "x": 9022.124,
+    "y": 62.1,
+    "z": 8377.464,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 14",
+    "x": 9065.723,
+    "y": 55.926,
+    "z": 8381.599,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 15",
+    "x": 9042.951,
+    "y": 56.643,
+    "z": 8427.071,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 16",
+    "x": 9093.228,
+    "y": 57.505,
+    "z": 8412.344,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 17",
+    "x": 9118.829,
+    "y": 13.566,
+    "z": 8414.95,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 18",
+    "x": 9115.396,
+    "y": 13.584,
+    "z": 8433.682,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 19",
+    "x": 9089.387,
+    "y": 5.813,
+    "z": 8443.067,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 20",
+    "x": 9090.784,
+    "y": 5.566,
+    "z": 8444.352,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 21",
+    "x": 9095.901,
+    "y": 5.744,
+    "z": 8444.056,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 22",
+    "x": 9093.122,
+    "y": 5.566,
+    "z": 8446.268,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 23",
+    "x": 9080.682,
+    "y": 5.623,
+    "z": 8456.16,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 24",
+    "x": 9067.942,
+    "y": 4.695,
+    "z": 8467.533,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 25",
+    "x": 9045.207,
+    "y": 5.896,
+    "z": 8476.207,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 26",
+    "x": 9060.393,
+    "y": 5.662,
+    "z": 8468.099,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 27",
+    "x": 9065.803,
+    "y": 5.628,
+    "z": 8476.942,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 28",
+    "x": 9067.837,
+    "y": 5.67,
+    "z": 8479.263,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 29",
+    "x": 9083.192,
+    "y": 5.699,
+    "z": 8481.801,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 30",
+    "x": 9081.812,
+    "y": 5.696,
+    "z": 8481.705,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 31",
+    "x": 9088.846,
+    "y": -2.429,
+    "z": 8465.045,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 32",
+    "x": 9102.822,
+    "y": 5.612,
+    "z": 8446.324,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 33",
+    "x": 9087.912,
+    "y": 5.67,
+    "z": 8477.919,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 34",
+    "x": 9083.616,
+    "y": 5.636,
+    "z": 8480.241,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 35",
+    "x": 9062.164,
+    "y": -10.424,
+    "z": 8460.178,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 36",
+    "x": 9061.352,
+    "y": -2.505,
+    "z": 8496.269,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 37",
+    "x": 9066.524,
+    "y": -9.579,
+    "z": 8486.897,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 38",
+    "x": 9073.864,
+    "y": -9.582,
+    "z": 8493.414,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 39",
+    "x": 9080.147,
+    "y": 5.534,
+    "z": 8496.365,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 40",
+    "x": 9084.248,
+    "y": 5.655,
+    "z": 8481.587,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 41",
+    "x": 9086.286,
+    "y": 5.689,
+    "z": 8478.031,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 42",
+    "x": 9047.476,
+    "y": 5.767,
+    "z": 8473.01,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 43",
+    "x": 9048.652,
+    "y": 6.265,
+    "z": 8468.528,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 44",
+    "x": 9036.456,
+    "y": 7.11,
+    "z": 8460.688,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 45",
+    "x": 9036.417,
+    "y": 7.109,
+    "z": 8462.326,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 46",
+    "x": 9040.054,
+    "y": 5.828,
+    "z": 8445.8,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 47",
+    "x": 9060.319,
+    "y": 10.422,
+    "z": 8431.373,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 48",
+    "x": 9068.742,
+    "y": 45.666,
+    "z": 8445.351,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 49",
+    "x": 9013.451,
+    "y": 56.082,
+    "z": 8505.282,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 50",
+    "x": 8855.763,
+    "y": 40.622,
+    "z": 8510.04,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 51",
+    "x": 8840.015,
+    "y": 56.908,
+    "z": 8526.35,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 52",
+    "x": 8850.76,
+    "y": 39.887,
+    "z": 8536.206,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 53",
+    "x": 8821.962,
+    "y": 28.145,
+    "z": 8529.415,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 54",
+    "x": 8811.4,
+    "y": 28.165,
+    "z": 8517.0,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 55",
+    "x": 8823.033,
+    "y": 29.179,
+    "z": 8533.925,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 56",
+    "x": 8821.244,
+    "y": 28.241,
+    "z": 8555.386,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 57",
+    "x": 8814.334,
+    "y": 27.777,
+    "z": 8543.459,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 58",
+    "x": 8812.216,
+    "y": 27.656,
+    "z": 8547.062,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 59",
+    "x": 8809.309,
+    "y": 27.671,
+    "z": 8549.076,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 60",
+    "x": 8804.934,
+    "y": 27.681,
+    "z": 8554.383,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 61",
+    "x": 8843.159,
+    "y": 35.465,
+    "z": 8577.03,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 62",
+    "x": 8877.239,
+    "y": 37.21,
+    "z": 8546.291,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 63",
+    "x": 8913.767,
+    "y": 48.642,
+    "z": 8461.706,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 64",
+    "x": 8915.076,
+    "y": 49.364,
+    "z": 8454.472,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 65",
+    "x": 8867.294,
+    "y": 75.499,
+    "z": 8442.946,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 66",
+    "x": 8844.187,
+    "y": 75.503,
+    "z": 8457.57,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 67",
+    "x": 8796.317,
+    "y": 86.644,
+    "z": 8486.989,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 68",
+    "x": 8771.563,
+    "y": 87.32,
+    "z": 8513.067,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 69",
+    "x": 8767.429,
+    "y": 87.281,
+    "z": 8505.621,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 70",
+    "x": 8769.062,
+    "y": 87.31,
+    "z": 8503.546,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 71",
+    "x": 8772.896,
+    "y": 87.296,
+    "z": 8512.84,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 72",
+    "x": 8765.51,
+    "y": 87.295,
+    "z": 8518.547,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 73",
+    "x": 8737.719,
+    "y": 93.482,
+    "z": 8497.048,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 74",
+    "x": 8735.326,
+    "y": 95.232,
+    "z": 8503.065,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 75",
+    "x": 8724.844,
+    "y": 107.283,
+    "z": 8509.809,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 76",
+    "x": 8744.173,
+    "y": 105.292,
+    "z": 8541.78,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 77",
+    "x": 8727.369,
+    "y": 90.302,
+    "z": 8533.508,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 78",
+    "x": 8715.012,
+    "y": 91.312,
+    "z": 8524.604,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 79",
+    "x": 8714.749,
+    "y": 90.096,
+    "z": 8535.072,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 80",
+    "x": 8714.527,
+    "y": 91.322,
+    "z": 8523.336,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 81",
+    "x": 8709.677,
+    "y": 89.862,
+    "z": 8539.795,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 82",
+    "x": 8698.585,
+    "y": 153.287,
+    "z": 8547.681,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 83",
+    "x": 8668.678,
+    "y": 145.989,
+    "z": 8558.62,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 84",
+    "x": 8662.647,
+    "y": 147.373,
+    "z": 8549.373,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 85",
+    "x": 8653.1,
+    "y": 153.426,
+    "z": 8574.93,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 86",
+    "x": 8676.071,
+    "y": 145.879,
+    "z": 8560.659,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 87",
+    "x": 8655.973,
+    "y": 153.449,
+    "z": 8583.663,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 88",
+    "x": 8652.878,
+    "y": 153.411,
+    "z": 8575.582,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 89",
+    "x": 8660.394,
+    "y": 146.001,
+    "z": 8571.272,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 90",
+    "x": 8682.039,
+    "y": 129.297,
+    "z": 8597.079,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 91",
+    "x": 8730.916,
+    "y": 130.883,
+    "z": 8725.265,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 92",
+    "x": 8704.617,
+    "y": 124.75,
+    "z": 8822.283,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez ThungLungLongLuaNVTGNoiOCuaSuSong 93",
+    "x": 8729.523,
+    "y": 113.553,
+    "z": 8854.89,
+    "delay_ms": 0
+  }
+]

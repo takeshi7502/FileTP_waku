@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Wild FrogEnkanomiya 1",
+    "x": 1271.231,
+    "y": 236.696,
+    "z": -769.089,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild FrogEnkanomiya 2",
+    "x": 681.0,
+    "y": 242.87,
+    "z": 554.961,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild FrogEnkanomiya 3",
+    "x": 503.222,
+    "y": 173.51,
+    "z": 674.451,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild FrogEnkanomiya 4",
+    "x": -140.064,
+    "y": 229.03,
+    "z": 232.51,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild FrogEnkanomiya 5",
+    "x": -264.523,
+    "y": 218.17,
+    "z": 180.933,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild FrogEnkanomiya 6",
+    "x": -25.679,
+    "y": 197.6,
+    "z": 1547.377,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild FrogEnkanomiya 7",
+    "x": -47.166,
+    "y": 197.6,
+    "z": 1523.464,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild FrogEnkanomiya 8",
+    "x": -71.216,
+    "y": 197.6,
+    "z": 1541.395,
+    "delay_ms": 0
+  },
+  {
+    "name": "Wild FrogEnkanomiya 9",
+    "x": -61.555,
+    "y": 197.183,
+    "z": 1561.359,
+    "delay_ms": 0
+  }
+]

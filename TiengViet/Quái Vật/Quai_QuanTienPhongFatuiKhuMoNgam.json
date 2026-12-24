@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Quai QuanTienPhongFatuiKhuMoNgam 1",
+    "x": 731.077,
+    "y": 733.914,
+    "z": 181.056,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai QuanTienPhongFatuiKhuMoNgam 2",
+    "x": 740.426,
+    "y": 724.035,
+    "z": 204.74,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai QuanTienPhongFatuiKhuMoNgam 3",
+    "x": 885.797,
+    "y": 710.666,
+    "z": 200.266,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai QuanTienPhongFatuiKhuMoNgam 4",
+    "x": 947.594,
+    "y": 718.777,
+    "z": 303.325,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai QuanTienPhongFatuiKhuMoNgam 5",
+    "x": 961.781,
+    "y": 720.999,
+    "z": 313.907,
+    "delay_ms": 0
+  }
+]

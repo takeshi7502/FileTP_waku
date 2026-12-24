@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Nod HiisiIslandWorldQuestStoneBeforeTheGate 1",
+    "x": 1758.118,
+    "y": 223.854,
+    "z": 10441.146,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod HiisiIslandWorldQuestStoneBeforeTheGate 2",
+    "x": 1811.528,
+    "y": 226.708,
+    "z": 10406.479,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod HiisiIslandWorldQuestStoneBeforeTheGate 3",
+    "x": 1809.141,
+    "y": 228.462,
+    "z": 10396.992,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod HiisiIslandWorldQuestStoneBeforeTheGate 4",
+    "x": 1757.772,
+    "y": 223.839,
+    "z": 10437.479,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod HiisiIslandWorldQuestStoneBeforeTheGate 5",
+    "x": 1782.667,
+    "y": 233.821,
+    "z": 10420.557,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod HiisiIslandWorldQuestStoneBeforeTheGate 6",
+    "x": 1762.523,
+    "y": 223.828,
+    "z": 10432.741,
+    "delay_ms": 0
+  }
+]

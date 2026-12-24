@@ -1,0 +1,44 @@
+[
+  {
+    "name": "DV EchXanhQuanDaoTaoVang16 1",
+    "x": 359.526,
+    "y": 184.596,
+    "z": 415.263,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV EchXanhQuanDaoTaoVang16 2",
+    "x": 181.43,
+    "y": 214.636,
+    "z": 302.469,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV EchXanhQuanDaoTaoVang16 3",
+    "x": 253.93,
+    "y": 121.0,
+    "z": 231.518,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV EchXanhQuanDaoTaoVang16 4",
+    "x": 262.777,
+    "y": 121.183,
+    "z": 207.228,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV EchXanhQuanDaoTaoVang16 5",
+    "x": -713.762,
+    "y": 121.62,
+    "z": 2.652,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV EchXanhQuanDaoTaoVang16 6",
+    "x": -729.8,
+    "y": 121.62,
+    "z": -6.406,
+    "delay_ms": 0
+  }
+]

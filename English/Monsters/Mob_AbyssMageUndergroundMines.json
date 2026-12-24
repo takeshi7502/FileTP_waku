@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Mob AbyssMageUndergroundMines 1",
+    "x": 268.526,
+    "y": 88.341,
+    "z": 1423.513,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageUndergroundMines 2",
+    "x": 359.137,
+    "y": 661.842,
+    "z": 476.754,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageUndergroundMines 3",
+    "x": 398.715,
+    "y": 660.641,
+    "z": 344.528,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageUndergroundMines 4",
+    "x": 456.512,
+    "y": 406.648,
+    "z": 425.91,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageUndergroundMines 5",
+    "x": 375.979,
+    "y": 394.211,
+    "z": 541.187,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageUndergroundMines 6",
+    "x": 523.201,
+    "y": 377.929,
+    "z": 701.755,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageUndergroundMines 7",
+    "x": 670.47,
+    "y": 420.898,
+    "z": 754.11,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageUndergroundMines 8",
+    "x": 718.005,
+    "y": 377.81,
+    "z": 684.219,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageUndergroundMines 9",
+    "x": 809.296,
+    "y": 707.475,
+    "z": 231.336,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageUndergroundMines 10",
+    "x": 1193.298,
+    "y": 744.771,
+    "z": 362.142,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageUndergroundMines 11",
+    "x": 950.988,
+    "y": 905.306,
+    "z": 659.73,
+    "delay_ms": 0
+  }
+]

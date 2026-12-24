@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Snez FlamefeatherValleyTeleportWaypoint 1",
+    "x": 9285.552,
+    "y": 196.208,
+    "z": 7896.058,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyTeleportWaypoint 2",
+    "x": 9124.754,
+    "y": 123.911,
+    "z": 8236.589,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyTeleportWaypoint 3",
+    "x": 9115.678,
+    "y": 13.986,
+    "z": 8408.894,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyTeleportWaypoint 4",
+    "x": 9029.282,
+    "y": 60.633,
+    "z": 8509.695,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyTeleportWaypoint 5",
+    "x": 8900.807,
+    "y": 77.777,
+    "z": 8410.443,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyTeleportWaypoint 6",
+    "x": 8785.989,
+    "y": 87.564,
+    "z": 8497.618,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyTeleportWaypoint 7",
+    "x": 8757.696,
+    "y": 134.534,
+    "z": 8633.026,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FlamefeatherValleyTeleportWaypoint 8",
+    "x": 8702.259,
+    "y": 125.067,
+    "z": 8822.507,
+    "delay_ms": 0
+  }
+]

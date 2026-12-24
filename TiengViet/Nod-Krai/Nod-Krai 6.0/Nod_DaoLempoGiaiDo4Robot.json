@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Nod DaoLempoGiaiDo4Robot 1",
+    "x": 1613.035,
+    "y": 205.862,
+    "z": 9885.486,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DaoLempoGiaiDo4Robot 2",
+    "x": 1607.646,
+    "y": 206.668,
+    "z": 9879.408,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DaoLempoGiaiDo4Robot 3",
+    "x": 1569.044,
+    "y": 200.883,
+    "z": 9872.798,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DaoLempoGiaiDo4Robot 4",
+    "x": 1572.742,
+    "y": 201.206,
+    "z": 9869.157,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DaoLempoGiaiDo4Robot 5",
+    "x": 1570.923,
+    "y": 202.201,
+    "z": 9889.846,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod DaoLempoGiaiDo4Robot 6",
+    "x": 1562.469,
+    "y": 202.154,
+    "z": 9892.482,
+    "delay_ms": 0
+  }
+]

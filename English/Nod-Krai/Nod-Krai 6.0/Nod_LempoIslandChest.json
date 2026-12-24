@@ -1,0 +1,562 @@
+[
+  {
+    "name": "Nod LempoIslandChest 1",
+    "x": 1851.536,
+    "y": 271.64,
+    "z": 9772.294,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 2",
+    "x": 1902.843,
+    "y": 200.247,
+    "z": 9890.31,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 3",
+    "x": 1740.581,
+    "y": 242.712,
+    "z": 10002.733,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 4",
+    "x": 1692.865,
+    "y": 226.298,
+    "z": 10056.314,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 5",
+    "x": 1715.5,
+    "y": 200.038,
+    "z": 10124.406,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 6",
+    "x": 1569.589,
+    "y": 212.489,
+    "z": 10102.003,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 7",
+    "x": 1681.283,
+    "y": 259.525,
+    "z": 9986.6,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 8",
+    "x": 1544.611,
+    "y": 201.137,
+    "z": 9821.442,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 9",
+    "x": 1562.348,
+    "y": 213.971,
+    "z": 9737.287,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 10",
+    "x": 1582.23,
+    "y": 214.332,
+    "z": 9746.642,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 11",
+    "x": 1577.458,
+    "y": 199.237,
+    "z": 9664.547,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 12",
+    "x": 1627.5,
+    "y": 200.028,
+    "z": 9738.879,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 13",
+    "x": 1845.73,
+    "y": 229.24,
+    "z": 9603.182,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 14",
+    "x": 1886.62,
+    "y": 206.112,
+    "z": 9678.309,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 15",
+    "x": 1497.848,
+    "y": 204.313,
+    "z": 9406.625,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 16",
+    "x": 1596.115,
+    "y": 231.144,
+    "z": 9381.901,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 17",
+    "x": 1602.99,
+    "y": 216.329,
+    "z": 9424.477,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 18",
+    "x": 1685.604,
+    "y": 228.841,
+    "z": 9498.173,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 19",
+    "x": 1611.293,
+    "y": 243.818,
+    "z": 9470.265,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 20",
+    "x": 1593.801,
+    "y": 229.073,
+    "z": 9495.465,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 21",
+    "x": 1565.436,
+    "y": 250.958,
+    "z": 9406.403,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 22",
+    "x": 1613.8,
+    "y": 249.905,
+    "z": 9401.696,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 23",
+    "x": 1636.539,
+    "y": 259.444,
+    "z": 9357.53,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 24",
+    "x": 1678.222,
+    "y": 277.721,
+    "z": 9397.43,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 25",
+    "x": 1744.509,
+    "y": 228.201,
+    "z": 9471.966,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 26",
+    "x": 1803.369,
+    "y": 252.369,
+    "z": 9465.272,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 27",
+    "x": 1830.481,
+    "y": 256.598,
+    "z": 9336.036,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 28",
+    "x": 1911.439,
+    "y": 237.723,
+    "z": 9313.347,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 29",
+    "x": 1957.202,
+    "y": 253.051,
+    "z": 9458.676,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 30",
+    "x": 1969.243,
+    "y": 253.959,
+    "z": 9460.511,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 31",
+    "x": 1938.179,
+    "y": 200.645,
+    "z": 9534.114,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 32",
+    "x": 2139.794,
+    "y": 202.19,
+    "z": 9573.504,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 33",
+    "x": 2245.188,
+    "y": 201.832,
+    "z": 9544.101,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 34",
+    "x": 2310.793,
+    "y": 200.274,
+    "z": 9604.146,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 35",
+    "x": 2361.509,
+    "y": 200.208,
+    "z": 9639.785,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 36",
+    "x": 2261.521,
+    "y": 201.844,
+    "z": 9468.207,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 37",
+    "x": 2157.702,
+    "y": 209.385,
+    "z": 9333.357,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 38",
+    "x": 2151.374,
+    "y": 307.986,
+    "z": 9341.24,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 39",
+    "x": 2041.783,
+    "y": 288.471,
+    "z": 9293.705,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 40",
+    "x": 1998.565,
+    "y": 213.552,
+    "z": 9373.637,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 41",
+    "x": 1851.415,
+    "y": 248.902,
+    "z": 9206.683,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 42",
+    "x": 1918.826,
+    "y": 259.736,
+    "z": 9190.617,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 43",
+    "x": 2059.283,
+    "y": 200.4,
+    "z": 9098.976,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 44",
+    "x": 2100.576,
+    "y": 200.553,
+    "z": 9202.888,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 45",
+    "x": 2248.434,
+    "y": 270.192,
+    "z": 9224.056,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 46",
+    "x": 2210.658,
+    "y": 280.13,
+    "z": 9232.627,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 47",
+    "x": 2325.994,
+    "y": 265.83,
+    "z": 9124.428,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 48",
+    "x": 2260.202,
+    "y": 230.498,
+    "z": 9143.59,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 49",
+    "x": 2147.349,
+    "y": 290.474,
+    "z": 9192.476,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 50",
+    "x": 2214.224,
+    "y": 265.156,
+    "z": 9037.904,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 51",
+    "x": 2157.505,
+    "y": 200.486,
+    "z": 8994.343,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 52",
+    "x": 2104.824,
+    "y": 200.971,
+    "z": 9033.728,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 53",
+    "x": 2174.604,
+    "y": 200.103,
+    "z": 8926.247,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 54",
+    "x": 2139.912,
+    "y": 200.103,
+    "z": 8721.754,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 55",
+    "x": 2273.462,
+    "y": 262.501,
+    "z": 8758.892,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 56",
+    "x": 2414.668,
+    "y": 200.247,
+    "z": 8754.668,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 57",
+    "x": 2493.55,
+    "y": 200.42,
+    "z": 8816.113,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 58",
+    "x": 2139.955,
+    "y": -155.181,
+    "z": 9012.44,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 59",
+    "x": 2215.6,
+    "y": -159.42,
+    "z": 8974.229,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 60",
+    "x": 2227.558,
+    "y": -201.714,
+    "z": 8901.761,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 61",
+    "x": 2187.289,
+    "y": -207.061,
+    "z": 8791.618,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 62",
+    "x": 2195.411,
+    "y": -205.095,
+    "z": 8756.39,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 63",
+    "x": 2356.592,
+    "y": 215.562,
+    "z": 9240.563,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 64",
+    "x": 2377.546,
+    "y": 201.143,
+    "z": 9362.127,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 65",
+    "x": 2432.49,
+    "y": 201.997,
+    "z": 9080.316,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 66",
+    "x": 2438.223,
+    "y": 208.59,
+    "z": 9043.721,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 67",
+    "x": 2489.044,
+    "y": 212.84,
+    "z": 9064.542,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 68",
+    "x": 2592.212,
+    "y": 382.294,
+    "z": 9163.556,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 69",
+    "x": 2613.325,
+    "y": 358.466,
+    "z": 9283.101,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 70",
+    "x": 2711.157,
+    "y": 383.841,
+    "z": 9290.866,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 71",
+    "x": 2486.971,
+    "y": 293.695,
+    "z": 8948.214,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 72",
+    "x": 2934.958,
+    "y": 204.391,
+    "z": 9253.411,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 73",
+    "x": 2870.828,
+    "y": 241.72,
+    "z": 9114.613,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 74",
+    "x": 2770.3,
+    "y": 262.221,
+    "z": 9055.661,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 75",
+    "x": 2798.802,
+    "y": 255.82,
+    "z": 9159.609,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 76",
+    "x": 2776.582,
+    "y": 211.594,
+    "z": 9135.383,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 77",
+    "x": 2698.821,
+    "y": 211.757,
+    "z": 9142.625,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 78",
+    "x": 2784.176,
+    "y": 197.601,
+    "z": 9013.862,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 79",
+    "x": 1629.476,
+    "y": 225.127,
+    "z": 9456.66,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod LempoIslandChest 80",
+    "x": 1952.368,
+    "y": 209.234,
+    "z": 9776.347,
+    "delay_ms": 0
+  }
+]

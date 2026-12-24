@@ -1,0 +1,1276 @@
+[
+  {
+    "name": "Quai PhapSuVucSau 1",
+    "x": -6734.593,
+    "y": 202.563,
+    "z": -2559.092,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 2",
+    "x": -6368.987,
+    "y": 258.076,
+    "z": -2582.671,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 3",
+    "x": -6198.441,
+    "y": 226.447,
+    "z": -2575.859,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 4",
+    "x": -6211.477,
+    "y": 247.91,
+    "z": -2710.526,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 5",
+    "x": -6115.594,
+    "y": 224.549,
+    "z": -2770.966,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 6",
+    "x": -6223.989,
+    "y": 205.497,
+    "z": -2781.433,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 7",
+    "x": -6253.741,
+    "y": 203.917,
+    "z": -2829.545,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 8",
+    "x": -6238.885,
+    "y": 208.719,
+    "z": -2854.585,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 9",
+    "x": -6316.673,
+    "y": 242.835,
+    "z": -2824.799,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 10",
+    "x": -6276.297,
+    "y": 229.698,
+    "z": -2869.164,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 11",
+    "x": -6281.104,
+    "y": 225.991,
+    "z": -2887.422,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 12",
+    "x": -6335.759,
+    "y": 202.548,
+    "z": -2958.226,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 13",
+    "x": -6119.572,
+    "y": 201.019,
+    "z": -3189.963,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 14",
+    "x": -6026.33,
+    "y": 201.997,
+    "z": -3204.016,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 15",
+    "x": -4862.56,
+    "y": 209.888,
+    "z": -4778.367,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 16",
+    "x": -4286.256,
+    "y": 217.077,
+    "z": -3911.667,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 17",
+    "x": -3583.646,
+    "y": 201.108,
+    "z": -3637.28,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 18",
+    "x": -3566.047,
+    "y": 201.276,
+    "z": -3487.593,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 19",
+    "x": -2864.228,
+    "y": 201.274,
+    "z": -4275.86,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 20",
+    "x": -2748.633,
+    "y": 216.591,
+    "z": -4337.994,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 21",
+    "x": -2224.82,
+    "y": 201.0,
+    "z": -4394.165,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 22",
+    "x": -2700.7,
+    "y": 201.223,
+    "z": -4001.753,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 23",
+    "x": -3156.618,
+    "y": 201.986,
+    "z": -3531.24,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 24",
+    "x": -3168.593,
+    "y": 201.557,
+    "z": -3454.872,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 25",
+    "x": -3519.538,
+    "y": 204.354,
+    "z": -3193.308,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 26",
+    "x": -3467.27,
+    "y": 201.0,
+    "z": -3002.637,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 27",
+    "x": -3549.939,
+    "y": 201.0,
+    "z": -2962.26,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 28",
+    "x": -3713.779,
+    "y": 281.218,
+    "z": -3161.361,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 29",
+    "x": -3926.462,
+    "y": 280.302,
+    "z": -3147.416,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 30",
+    "x": -3852.252,
+    "y": 230.704,
+    "z": -2976.967,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 31",
+    "x": -3828.688,
+    "y": 202.133,
+    "z": -2951.886,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 32",
+    "x": -3945.236,
+    "y": 204.275,
+    "z": -2964.078,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 33",
+    "x": -3870.841,
+    "y": 201.314,
+    "z": -2899.6,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 34",
+    "x": -3864.958,
+    "y": 201.0,
+    "z": -2519.406,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 35",
+    "x": -3878.933,
+    "y": 201.339,
+    "z": -2503.138,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 36",
+    "x": -4775.536,
+    "y": 207.014,
+    "z": -2530.395,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 37",
+    "x": -4952.166,
+    "y": 201.481,
+    "z": -2519.119,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 38",
+    "x": -3952.754,
+    "y": 234.733,
+    "z": -2155.719,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 39",
+    "x": -3779.379,
+    "y": 203.362,
+    "z": -486.707,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 40",
+    "x": -3768.711,
+    "y": 203.949,
+    "z": -500.014,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 41",
+    "x": -3725.315,
+    "y": 121.989,
+    "z": -662.242,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 42",
+    "x": -3956.408,
+    "y": 201.137,
+    "z": -1115.539,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 43",
+    "x": -3428.932,
+    "y": 207.19,
+    "z": -1007.953,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 44",
+    "x": -85.263,
+    "y": 201.0,
+    "z": -874.575,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 45",
+    "x": -102.971,
+    "y": 203.919,
+    "z": -991.099,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 46",
+    "x": -183.984,
+    "y": 201.407,
+    "z": -1000.74,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 47",
+    "x": -211.067,
+    "y": 201.363,
+    "z": -1005.826,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 48",
+    "x": -255.062,
+    "y": 270.69,
+    "z": -986.609,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 49",
+    "x": -288.644,
+    "y": 201.0,
+    "z": -798.069,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 50",
+    "x": -135.965,
+    "y": 201.681,
+    "z": -217.609,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 51",
+    "x": 552.767,
+    "y": 203.725,
+    "z": -620.19,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 52",
+    "x": 490.366,
+    "y": 200.9,
+    "z": -189.438,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 53",
+    "x": 389.209,
+    "y": 209.102,
+    "z": -106.669,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 54",
+    "x": 411.86,
+    "y": 202.447,
+    "z": -78.976,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 55",
+    "x": 431.47,
+    "y": 207.505,
+    "z": -39.19,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 56",
+    "x": 709.629,
+    "y": 201.407,
+    "z": 179.825,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 57",
+    "x": 525.817,
+    "y": 195.99,
+    "z": 233.176,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 58",
+    "x": 543.44,
+    "y": 197.345,
+    "z": 272.701,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 59",
+    "x": 497.532,
+    "y": 197.737,
+    "z": 299.532,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 60",
+    "x": 308.36,
+    "y": 228.999,
+    "z": 452.094,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 61",
+    "x": 234.606,
+    "y": 207.009,
+    "z": 458.243,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 62",
+    "x": 142.252,
+    "y": 218.408,
+    "z": 810.636,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 63",
+    "x": 531.114,
+    "y": 201.0,
+    "z": 790.882,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 64",
+    "x": 685.36,
+    "y": 240.122,
+    "z": 796.063,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 65",
+    "x": 874.458,
+    "y": 239.804,
+    "z": 855.358,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 66",
+    "x": 662.795,
+    "y": 230.804,
+    "z": 1033.371,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 67",
+    "x": 434.722,
+    "y": 248.084,
+    "z": 1094.397,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 68",
+    "x": 363.138,
+    "y": 236.742,
+    "z": 1011.638,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 69",
+    "x": 295.291,
+    "y": 255.694,
+    "z": 1164.483,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 70",
+    "x": 86.084,
+    "y": 217.578,
+    "z": 1165.481,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 71",
+    "x": -498.373,
+    "y": 187.224,
+    "z": 881.193,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 72",
+    "x": -787.884,
+    "y": 171.323,
+    "z": 782.705,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 73",
+    "x": -889.039,
+    "y": 172.911,
+    "z": 881.91,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 74",
+    "x": -649.21,
+    "y": 146.87,
+    "z": 883.093,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 75",
+    "x": -479.496,
+    "y": 197.647,
+    "z": 1078.49,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 76",
+    "x": -718.841,
+    "y": 165.366,
+    "z": 1054.617,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 77",
+    "x": -862.413,
+    "y": 161.862,
+    "z": 1284.033,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 78",
+    "x": -877.546,
+    "y": 156.2,
+    "z": 1308.117,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 79",
+    "x": -653.111,
+    "y": 213.478,
+    "z": 1295.917,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 80",
+    "x": -455.426,
+    "y": 209.399,
+    "z": 1240.039,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 81",
+    "x": -448.271,
+    "y": 189.237,
+    "z": 1198.333,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 82",
+    "x": -604.153,
+    "y": 257.596,
+    "z": 2279.98,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 83",
+    "x": -1101.911,
+    "y": 229.621,
+    "z": 2879.572,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 84",
+    "x": -1471.701,
+    "y": 237.068,
+    "z": 2620.114,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 85",
+    "x": -1469.933,
+    "y": 183.283,
+    "z": 2451.379,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 86",
+    "x": -1812.42,
+    "y": 319.513,
+    "z": 2312.525,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 87",
+    "x": -1821.118,
+    "y": 317.603,
+    "z": 2294.864,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 88",
+    "x": -1839.06,
+    "y": 315.74,
+    "z": 2297.005,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 89",
+    "x": -1468.577,
+    "y": 157.248,
+    "z": 2606.051,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 90",
+    "x": -1581.48,
+    "y": 128.803,
+    "z": 2693.618,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 91",
+    "x": -1612.891,
+    "y": 143.637,
+    "z": 2642.75,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 92",
+    "x": -1710.962,
+    "y": 153.889,
+    "z": 2743.703,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 93",
+    "x": -1270.669,
+    "y": 181.689,
+    "z": 2962.619,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 94",
+    "x": -1517.669,
+    "y": 185.362,
+    "z": 3314.256,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 95",
+    "x": -1711.98,
+    "y": 350.722,
+    "z": 3603.716,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 96",
+    "x": -1675.344,
+    "y": 107.93,
+    "z": 5031.022,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 97",
+    "x": -1586.69,
+    "y": -20.2,
+    "z": 5816.006,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 98",
+    "x": -292.226,
+    "y": 129.212,
+    "z": 5643.845,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 99",
+    "x": -276.501,
+    "y": 133.756,
+    "z": 5628.475,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 100",
+    "x": -195.413,
+    "y": -48.0,
+    "z": 4814.958,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 101",
+    "x": -786.388,
+    "y": -23.757,
+    "z": 4432.431,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 102",
+    "x": -919.902,
+    "y": 211.577,
+    "z": 3823.087,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 103",
+    "x": -759.191,
+    "y": 156.241,
+    "z": 4039.001,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 104",
+    "x": -688.597,
+    "y": 135.706,
+    "z": 4079.804,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 105",
+    "x": -590.261,
+    "y": 164.558,
+    "z": 4052.669,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 106",
+    "x": -651.522,
+    "y": 142.689,
+    "z": 3946.477,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 107",
+    "x": -560.134,
+    "y": 153.548,
+    "z": 3839.675,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 108",
+    "x": -621.129,
+    "y": 128.869,
+    "z": 3773.364,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 109",
+    "x": -688.966,
+    "y": 138.099,
+    "z": 3754.013,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 110",
+    "x": -705.21,
+    "y": 232.781,
+    "z": 3154.747,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 111",
+    "x": 69.325,
+    "y": 252.271,
+    "z": 2266.048,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 112",
+    "x": 166.01,
+    "y": 289.382,
+    "z": 2460.395,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 113",
+    "x": 530.925,
+    "y": 138.058,
+    "z": 2383.699,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 114",
+    "x": 234.657,
+    "y": 308.674,
+    "z": 2124.375,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 115",
+    "x": 233.386,
+    "y": 203.785,
+    "z": 1259.513,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 116",
+    "x": 345.336,
+    "y": 284.871,
+    "z": 1461.342,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 117",
+    "x": 332.927,
+    "y": 238.275,
+    "z": 1707.465,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 118",
+    "x": 489.935,
+    "y": 300.774,
+    "z": 1630.619,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 119",
+    "x": 595.499,
+    "y": 239.617,
+    "z": 1549.778,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 120",
+    "x": 597.303,
+    "y": 362.344,
+    "z": 1854.424,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 121",
+    "x": 700.993,
+    "y": 320.484,
+    "z": 1767.721,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 122",
+    "x": 724.931,
+    "y": 247.904,
+    "z": 1596.646,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 123",
+    "x": 1582.512,
+    "y": 202.512,
+    "z": 1138.028,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 124",
+    "x": 1425.992,
+    "y": 214.635,
+    "z": 645.984,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 125",
+    "x": 1109.451,
+    "y": 214.538,
+    "z": 410.47,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 126",
+    "x": 1112.297,
+    "y": 202.81,
+    "z": 290.945,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 127",
+    "x": 1732.769,
+    "y": 299.881,
+    "z": 386.467,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 128",
+    "x": 1500.713,
+    "y": 204.966,
+    "z": 173.753,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 129",
+    "x": 1546.482,
+    "y": 223.141,
+    "z": 28.441,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 130",
+    "x": 1539.909,
+    "y": 271.765,
+    "z": -85.013,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 131",
+    "x": 1441.855,
+    "y": 215.0,
+    "z": 58.842,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 132",
+    "x": 1312.984,
+    "y": 201.216,
+    "z": -90.339,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 133",
+    "x": 1250.733,
+    "y": 203.047,
+    "z": -76.964,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 134",
+    "x": 1217.657,
+    "y": 201.0,
+    "z": -132.284,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 135",
+    "x": 1029.83,
+    "y": 210.342,
+    "z": 24.153,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 136",
+    "x": 1091.244,
+    "y": 201.197,
+    "z": -85.619,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 137",
+    "x": 1159.833,
+    "y": 206.097,
+    "z": -190.396,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 138",
+    "x": 1238.467,
+    "y": 250.374,
+    "z": -376.001,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 139",
+    "x": 1071.479,
+    "y": 381.015,
+    "z": -625.498,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 140",
+    "x": 947.41,
+    "y": 367.11,
+    "z": -721.791,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 141",
+    "x": 895.826,
+    "y": 203.176,
+    "z": -1133.005,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 142",
+    "x": 902.438,
+    "y": 200.419,
+    "z": -1182.66,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 143",
+    "x": 1020.455,
+    "y": 317.303,
+    "z": -1128.689,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 144",
+    "x": 1214.958,
+    "y": 309.643,
+    "z": -1079.705,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 145",
+    "x": 1382.502,
+    "y": 277.235,
+    "z": -1126.427,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 146",
+    "x": 1390.895,
+    "y": 275.269,
+    "z": -1111.537,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 147",
+    "x": 1494.596,
+    "y": 267.1,
+    "z": -688.452,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 148",
+    "x": 1510.186,
+    "y": 267.955,
+    "z": -691.596,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 149",
+    "x": 1661.76,
+    "y": 267.376,
+    "z": -774.18,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 150",
+    "x": 1892.375,
+    "y": 239.299,
+    "z": -347.246,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 151",
+    "x": 2005.105,
+    "y": 227.279,
+    "z": -692.329,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 152",
+    "x": 2205.944,
+    "y": 211.157,
+    "z": -509.314,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 153",
+    "x": 2203.617,
+    "y": 280.609,
+    "z": -203.371,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 154",
+    "x": 2327.035,
+    "y": 295.677,
+    "z": -156.037,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 155",
+    "x": 2530.365,
+    "y": 206.333,
+    "z": 216.358,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 156",
+    "x": 2732.241,
+    "y": 241.558,
+    "z": 313.693,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 157",
+    "x": 2567.131,
+    "y": 262.842,
+    "z": -332.948,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 158",
+    "x": 2738.412,
+    "y": 249.212,
+    "z": -494.299,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 159",
+    "x": 2529.097,
+    "y": 206.042,
+    "z": -775.358,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 160",
+    "x": 2177.692,
+    "y": 237.221,
+    "z": -1301.326,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 161",
+    "x": 2154.256,
+    "y": 223.158,
+    "z": -1367.306,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 162",
+    "x": 2258.67,
+    "y": 256.52,
+    "z": -1476.648,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 163",
+    "x": 2653.911,
+    "y": 231.616,
+    "z": -1147.956,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 164",
+    "x": 2680.348,
+    "y": 241.701,
+    "z": -1213.442,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 165",
+    "x": 2701.309,
+    "y": 245.752,
+    "z": -1283.78,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 166",
+    "x": 2802.49,
+    "y": 272.052,
+    "z": -1488.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 167",
+    "x": 2781.486,
+    "y": 274.148,
+    "z": -1511.796,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 168",
+    "x": 2871.024,
+    "y": 274.082,
+    "z": -1606.022,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 169",
+    "x": 2731.514,
+    "y": 287.419,
+    "z": -1575.351,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 170",
+    "x": 2239.258,
+    "y": 245.12,
+    "z": -1581.607,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 171",
+    "x": 2035.336,
+    "y": 223.377,
+    "z": -1566.798,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 172",
+    "x": 1784.943,
+    "y": 248.011,
+    "z": -1137.193,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 173",
+    "x": 1601.481,
+    "y": 288.85,
+    "z": -1243.89,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 174",
+    "x": 1237.503,
+    "y": 312.976,
+    "z": -1295.134,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 175",
+    "x": 1362.535,
+    "y": 289.587,
+    "z": -1369.574,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 176",
+    "x": 1204.02,
+    "y": 260.293,
+    "z": -1510.342,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 177",
+    "x": 1466.241,
+    "y": 264.037,
+    "z": -1560.6,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 178",
+    "x": 1394.554,
+    "y": 270.63,
+    "z": -1657.149,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 179",
+    "x": 1273.998,
+    "y": 259.484,
+    "z": -1692.625,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 180",
+    "x": 1232.429,
+    "y": 265.875,
+    "z": -1703.914,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 181",
+    "x": 1414.281,
+    "y": 310.21,
+    "z": -1930.178,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSau 182",
+    "x": 1485.017,
+    "y": 331.662,
+    "z": -1987.81,
+    "delay_ms": 0
+  }
+]

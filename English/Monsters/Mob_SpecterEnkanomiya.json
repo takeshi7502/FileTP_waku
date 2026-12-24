@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Mob SpecterEnkanomiya 1",
+    "x": -771.081,
+    "y": 184.851,
+    "z": -211.326,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SpecterEnkanomiya 2",
+    "x": -728.595,
+    "y": 182.949,
+    "z": -201.48,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SpecterEnkanomiya 3",
+    "x": -754.258,
+    "y": 203.679,
+    "z": -148.69,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SpecterEnkanomiya 4",
+    "x": -343.03,
+    "y": 209.077,
+    "z": 1619.392,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SpecterEnkanomiya 5",
+    "x": -34.33,
+    "y": 198.202,
+    "z": 1550.703,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SpecterEnkanomiya 6",
+    "x": 36.805,
+    "y": 202.777,
+    "z": 1562.011,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SpecterEnkanomiya 7",
+    "x": 1273.935,
+    "y": 181.023,
+    "z": 853.368,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SpecterEnkanomiya 8",
+    "x": 1287.858,
+    "y": 181.378,
+    "z": 819.16,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SpecterEnkanomiya 9",
+    "x": 1341.585,
+    "y": 180.5,
+    "z": 832.63,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SpecterEnkanomiya 10",
+    "x": 1360.375,
+    "y": 218.151,
+    "z": 811.003,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SpecterEnkanomiya 11",
+    "x": 1448.145,
+    "y": 202.381,
+    "z": 822.143,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SpecterEnkanomiya 12",
+    "x": 1461.488,
+    "y": 202.12,
+    "z": 833.03,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SpecterEnkanomiya 13",
+    "x": 456.157,
+    "y": 176.843,
+    "z": -198.858,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SpecterEnkanomiya 14",
+    "x": 401.106,
+    "y": 170.054,
+    "z": -204.948,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SpecterEnkanomiya 15",
+    "x": 1165.302,
+    "y": 231.247,
+    "z": -642.459,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SpecterEnkanomiya 16",
+    "x": 1171.669,
+    "y": 249.893,
+    "z": -715.732,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SpecterEnkanomiya 17",
+    "x": 1259.084,
+    "y": 237.266,
+    "z": -762.98,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SpecterEnkanomiya 18",
+    "x": 1305.817,
+    "y": 268.129,
+    "z": -782.473,
+    "delay_ms": 0
+  }
+]

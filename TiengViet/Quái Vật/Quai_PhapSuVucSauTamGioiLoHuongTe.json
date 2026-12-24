@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Quai PhapSuVucSauTamGioiLoHuongTe 1",
+    "x": 494.385,
+    "y": 184.284,
+    "z": -366.256,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSauTamGioiLoHuongTe 2",
+    "x": -213.329,
+    "y": 228.191,
+    "z": 320.58,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSauTamGioiLoHuongTe 3",
+    "x": -333.761,
+    "y": 270.424,
+    "z": 321.387,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSauTamGioiLoHuongTe 4",
+    "x": -494.214,
+    "y": 217.132,
+    "z": 453.491,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSauTamGioiLoHuongTe 5",
+    "x": -312.33,
+    "y": 257.296,
+    "z": 410.445,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSauTamGioiLoHuongTe 6",
+    "x": -227.202,
+    "y": 242.522,
+    "z": 471.099,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSauTamGioiLoHuongTe 7",
+    "x": -98.398,
+    "y": 242.801,
+    "z": 356.923,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSauTamGioiLoHuongTe 8",
+    "x": 664.893,
+    "y": 263.373,
+    "z": 632.461,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai PhapSuVucSauTamGioiLoHuongTe 9",
+    "x": 501.534,
+    "y": 151.526,
+    "z": 914.665,
+    "delay_ms": 0
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Mob ShadowyHuskUndergroundMines 1",
+    "x": 1051.157,
+    "y": 1016.406,
+    "z": 959.939,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ShadowyHuskUndergroundMines 2",
+    "x": 731.367,
+    "y": 884.663,
+    "z": 922.993,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ShadowyHuskUndergroundMines 3",
+    "x": 806.597,
+    "y": 792.0,
+    "z": 629.856,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ShadowyHuskUndergroundMines 4",
+    "x": 406.486,
+    "y": 413.252,
+    "z": 596.394,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ShadowyHuskUndergroundMines 5",
+    "x": 597.655,
+    "y": 384.365,
+    "z": 754.751,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ShadowyHuskUndergroundMines 6",
+    "x": 383.786,
+    "y": 85.361,
+    "z": 1069.986,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ShadowyHuskUndergroundMines 7",
+    "x": 353.138,
+    "y": 160.299,
+    "z": 733.904,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ShadowyHuskUndergroundMines 8",
+    "x": 123.631,
+    "y": 144.817,
+    "z": 608.203,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ShadowyHuskUndergroundMines 9",
+    "x": 139.705,
+    "y": 308.524,
+    "z": 307.315,
+    "delay_ms": 0
+  }
+]

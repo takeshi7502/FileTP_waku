@@ -1,0 +1,58 @@
+[
+  {
+    "name": "TDTT GiaiDoKhoKhoiMau7 1",
+    "x": -82.308,
+    "y": 90.204,
+    "z": 1026.862,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT GiaiDoKhoKhoiMau7 2",
+    "x": -113.838,
+    "y": 98.008,
+    "z": 1010.415,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT GiaiDoKhoKhoiMau7 3",
+    "x": -79.612,
+    "y": 104.223,
+    "z": 1014.733,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT GiaiDoKhoKhoiMau7 4",
+    "x": -74.334,
+    "y": 100.885,
+    "z": 1013.877,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT GiaiDoKhoKhoiMau7 5",
+    "x": -82.475,
+    "y": 88.296,
+    "z": 1011.698,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT GiaiDoKhoKhoiMau7 6",
+    "x": -86.979,
+    "y": 91.287,
+    "z": 1005.878,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT GiaiDoKhoKhoiMau7 7",
+    "x": -114.944,
+    "y": 98.935,
+    "z": 1018.651,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT GiaiDoKhoKhoiMau7 8",
+    "x": -81.637,
+    "y": 88.019,
+    "z": 1030.039,
+    "delay_ms": 0
+  }
+]

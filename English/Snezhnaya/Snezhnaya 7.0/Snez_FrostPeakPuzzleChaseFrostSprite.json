@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Snez FrostPeakPuzzleChaseFrostSprite 1",
+    "x": 8342.838,
+    "y": 499.143,
+    "z": 6196.355,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakPuzzleChaseFrostSprite 2",
+    "x": 8346.804,
+    "y": 496.392,
+    "z": 6196.869,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakPuzzleChaseFrostSprite 3",
+    "x": 8352.626,
+    "y": 505.933,
+    "z": 6169.978,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakPuzzleChaseFrostSprite 4",
+    "x": 8327.133,
+    "y": 512.087,
+    "z": 6136.334,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakPuzzleChaseFrostSprite 5",
+    "x": 8325.213,
+    "y": 511.561,
+    "z": 6137.598,
+    "delay_ms": 0
+  }
+]

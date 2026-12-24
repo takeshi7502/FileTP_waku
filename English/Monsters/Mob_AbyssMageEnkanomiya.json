@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Mob AbyssMageEnkanomiya 1",
+    "x": 274.071,
+    "y": 237.379,
+    "z": -377.89,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageEnkanomiya 2",
+    "x": 392.196,
+    "y": 188.372,
+    "z": -270.47,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageEnkanomiya 3",
+    "x": 335.977,
+    "y": 164.74,
+    "z": -220.245,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageEnkanomiya 4",
+    "x": 529.004,
+    "y": 165.68,
+    "z": -221.809,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageEnkanomiya 5",
+    "x": 320.967,
+    "y": 222.965,
+    "z": 87.435,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageEnkanomiya 6",
+    "x": -106.674,
+    "y": 241.829,
+    "z": 154.859,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageEnkanomiya 7",
+    "x": -245.942,
+    "y": 229.404,
+    "z": 334.043,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageEnkanomiya 8",
+    "x": -238.904,
+    "y": 242.637,
+    "z": 462.453,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageEnkanomiya 9",
+    "x": -483.859,
+    "y": 224.573,
+    "z": 529.468,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageEnkanomiya 10",
+    "x": -295.679,
+    "y": 257.917,
+    "z": 311.466,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageEnkanomiya 11",
+    "x": 140.154,
+    "y": 302.499,
+    "z": 202.96,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageEnkanomiya 12",
+    "x": 229.8,
+    "y": 337.81,
+    "z": 268.192,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageEnkanomiya 13",
+    "x": 325.537,
+    "y": 337.972,
+    "z": 256.452,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageEnkanomiya 14",
+    "x": 425.912,
+    "y": 215.85,
+    "z": 311.202,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageEnkanomiya 15",
+    "x": 503.378,
+    "y": 208.02,
+    "z": 589.306,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageEnkanomiya 16",
+    "x": 537.247,
+    "y": 193.643,
+    "z": 565.964,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageEnkanomiya 17",
+    "x": 610.845,
+    "y": 254.576,
+    "z": 573.347,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob AbyssMageEnkanomiya 18",
+    "x": 663.943,
+    "y": 260.528,
+    "z": 526.711,
+    "delay_ms": 0
+  }
+]

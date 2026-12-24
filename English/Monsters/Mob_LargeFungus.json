@@ -1,0 +1,2557 @@
+[
+  {
+    "name": "Mob LargeFungus 1",
+    "x": 584.422,
+    "y": 138.366,
+    "z": 2563.116,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 2",
+    "x": 564.81,
+    "y": 98.0,
+    "z": 2531.383,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 3",
+    "x": 478.682,
+    "y": 135.236,
+    "z": 2498.47,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 4",
+    "x": 498.16,
+    "y": 98.0,
+    "z": 2455.671,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 5",
+    "x": 531.59,
+    "y": 138.606,
+    "z": 2379.308,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 6",
+    "x": 450.973,
+    "y": 192.483,
+    "z": 2226.047,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 7",
+    "x": 414.869,
+    "y": 228.986,
+    "z": 2360.214,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 8",
+    "x": 295.955,
+    "y": 201.0,
+    "z": 2510.52,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 9",
+    "x": 167.075,
+    "y": 331.33,
+    "z": 2411.595,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 10",
+    "x": 120.114,
+    "y": 310.04,
+    "z": 2381.631,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 11",
+    "x": 116.874,
+    "y": 285.402,
+    "z": 2436.158,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 12",
+    "x": -82.249,
+    "y": 269.35,
+    "z": 2380.182,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 13",
+    "x": -92.141,
+    "y": 174.86,
+    "z": 2122.542,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 14",
+    "x": -44.149,
+    "y": 304.295,
+    "z": 2260.45,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 15",
+    "x": -115.671,
+    "y": 308.382,
+    "z": 2167.238,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 16",
+    "x": -325.016,
+    "y": 280.969,
+    "z": 2120.752,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 17",
+    "x": -477.81,
+    "y": 216.803,
+    "z": 2338.399,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 18",
+    "x": -721.598,
+    "y": 226.149,
+    "z": 2241.851,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 19",
+    "x": -909.879,
+    "y": 212.171,
+    "z": 2377.72,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 20",
+    "x": -724.067,
+    "y": 168.541,
+    "z": 2668.817,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 21",
+    "x": -870.54,
+    "y": 225.571,
+    "z": 2811.287,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 22",
+    "x": -1015.488,
+    "y": 242.61,
+    "z": 2914.177,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 23",
+    "x": -965.208,
+    "y": 219.972,
+    "z": 2556.471,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 24",
+    "x": -971.648,
+    "y": 221.471,
+    "z": 2443.336,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 25",
+    "x": -1231.659,
+    "y": 156.751,
+    "z": 2154.775,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 26",
+    "x": -1356.639,
+    "y": 272.66,
+    "z": 1926.196,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 27",
+    "x": -1590.978,
+    "y": 121.508,
+    "z": 2097.632,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 28",
+    "x": -1667.889,
+    "y": 97.882,
+    "z": 2091.552,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 29",
+    "x": -1711.887,
+    "y": 336.694,
+    "z": 2422.963,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 30",
+    "x": -1477.425,
+    "y": 136.229,
+    "z": 2566.338,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 31",
+    "x": -1145.655,
+    "y": 263.601,
+    "z": 2501.099,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 32",
+    "x": -1318.255,
+    "y": 285.305,
+    "z": 2789.396,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 33",
+    "x": -1375.767,
+    "y": 151.462,
+    "z": 2868.505,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 34",
+    "x": -1486.463,
+    "y": 272.726,
+    "z": 2859.142,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 35",
+    "x": -1490.273,
+    "y": 201.344,
+    "z": 2698.87,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 36",
+    "x": -1520.664,
+    "y": 204.334,
+    "z": 2749.02,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 37",
+    "x": -1609.752,
+    "y": 209.821,
+    "z": 2766.832,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 38",
+    "x": -1624.825,
+    "y": 214.637,
+    "z": 2778.505,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 39",
+    "x": -1634.401,
+    "y": 215.317,
+    "z": 2762.926,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 40",
+    "x": -1816.585,
+    "y": 257.994,
+    "z": 2738.911,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 41",
+    "x": -1874.377,
+    "y": 260.666,
+    "z": 2798.452,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 42",
+    "x": -1861.541,
+    "y": 112.529,
+    "z": 2924.791,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 43",
+    "x": -1866.051,
+    "y": 88.0,
+    "z": 2926.735,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 44",
+    "x": -1864.648,
+    "y": 101.386,
+    "z": 2939.13,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 45",
+    "x": -1811.444,
+    "y": 243.415,
+    "z": 2908.973,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 46",
+    "x": -1746.411,
+    "y": 219.919,
+    "z": 2975.549,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 47",
+    "x": -1693.823,
+    "y": 199.599,
+    "z": 3019.052,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 48",
+    "x": -1646.293,
+    "y": 222.747,
+    "z": 3017.226,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 49",
+    "x": -1557.505,
+    "y": 256.348,
+    "z": 2987.326,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 50",
+    "x": -1499.654,
+    "y": 220.095,
+    "z": 3120.607,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 51",
+    "x": -1423.434,
+    "y": 177.5,
+    "z": 3220.748,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 52",
+    "x": -1345.721,
+    "y": 178.282,
+    "z": 3171.423,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 53",
+    "x": -1301.813,
+    "y": 216.193,
+    "z": 3069.502,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 54",
+    "x": -1350.701,
+    "y": 203.033,
+    "z": 3243.616,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 55",
+    "x": -1393.161,
+    "y": 129.017,
+    "z": 3382.94,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 56",
+    "x": -1309.53,
+    "y": 170.106,
+    "z": 3362.738,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 57",
+    "x": -1230.984,
+    "y": 204.185,
+    "z": 3387.612,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 58",
+    "x": -1162.156,
+    "y": 266.778,
+    "z": 3302.072,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 59",
+    "x": -986.889,
+    "y": 339.267,
+    "z": 3147.825,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 60",
+    "x": -885.369,
+    "y": 226.881,
+    "z": 3263.604,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 61",
+    "x": -886.227,
+    "y": 318.153,
+    "z": 3290.199,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 62",
+    "x": -742.832,
+    "y": 255.356,
+    "z": 3241.126,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 63",
+    "x": -676.17,
+    "y": 252.082,
+    "z": 3054.478,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 64",
+    "x": -708.042,
+    "y": 203.247,
+    "z": 2935.447,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 65",
+    "x": -610.676,
+    "y": 225.18,
+    "z": 2907.344,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 66",
+    "x": -513.276,
+    "y": 205.95,
+    "z": 3060.698,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 67",
+    "x": -574.854,
+    "y": 219.977,
+    "z": 3220.31,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 68",
+    "x": -522.032,
+    "y": 191.372,
+    "z": 3360.549,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 69",
+    "x": -407.613,
+    "y": 249.587,
+    "z": 3399.412,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 70",
+    "x": -289.49,
+    "y": 204.631,
+    "z": 3298.466,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 71",
+    "x": -196.601,
+    "y": 239.064,
+    "z": 3164.896,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 72",
+    "x": -108.488,
+    "y": 216.883,
+    "z": 2931.583,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 73",
+    "x": -101.283,
+    "y": 275.218,
+    "z": 2837.009,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 74",
+    "x": -13.302,
+    "y": 198.553,
+    "z": 2880.223,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 75",
+    "x": 22.064,
+    "y": 112.118,
+    "z": 2938.819,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 76",
+    "x": 31.478,
+    "y": 102.597,
+    "z": 2960.829,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 77",
+    "x": 45.897,
+    "y": 103.105,
+    "z": 2970.585,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 78",
+    "x": 145.812,
+    "y": 183.456,
+    "z": 2799.255,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 79",
+    "x": 209.017,
+    "y": 99.216,
+    "z": 2967.121,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 80",
+    "x": 246.34,
+    "y": 95.972,
+    "z": 2988.644,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 81",
+    "x": 223.067,
+    "y": 91.648,
+    "z": 3026.367,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 82",
+    "x": 108.67,
+    "y": 133.026,
+    "z": 3046.101,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 83",
+    "x": 88.012,
+    "y": 136.613,
+    "z": 3050.08,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 84",
+    "x": -160.493,
+    "y": 251.911,
+    "z": 3191.237,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 85",
+    "x": -192.774,
+    "y": 265.34,
+    "z": 3212.1,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 86",
+    "x": -151.139,
+    "y": 253.275,
+    "z": 3527.774,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 87",
+    "x": -182.503,
+    "y": 309.309,
+    "z": 3660.832,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 88",
+    "x": -297.662,
+    "y": 243.609,
+    "z": 3638.161,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 89",
+    "x": -213.082,
+    "y": 224.823,
+    "z": 3831.588,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 90",
+    "x": -145.377,
+    "y": 237.666,
+    "z": 3861.693,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 91",
+    "x": -100.396,
+    "y": 54.795,
+    "z": 3907.031,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 92",
+    "x": -265.654,
+    "y": 242.699,
+    "z": 3931.213,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 93",
+    "x": -278.375,
+    "y": 334.85,
+    "z": 4079.789,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 94",
+    "x": -298.472,
+    "y": 329.248,
+    "z": 4078.506,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 95",
+    "x": -310.481,
+    "y": 146.073,
+    "z": 3963.977,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 96",
+    "x": -621.974,
+    "y": 163.418,
+    "z": 4149.107,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 97",
+    "x": -556.341,
+    "y": -39.285,
+    "z": 3824.318,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 98",
+    "x": -587.003,
+    "y": 128.586,
+    "z": 3723.172,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 99",
+    "x": -584.75,
+    "y": 33.056,
+    "z": 3703.712,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 100",
+    "x": -607.353,
+    "y": 31.856,
+    "z": 3714.761,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 101",
+    "x": -638.609,
+    "y": 32.97,
+    "z": 3731.873,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 102",
+    "x": -641.253,
+    "y": 32.443,
+    "z": 3760.765,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 103",
+    "x": -635.058,
+    "y": 126.002,
+    "z": 3812.087,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 104",
+    "x": -692.223,
+    "y": 221.609,
+    "z": 3636.094,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 105",
+    "x": -864.524,
+    "y": 177.027,
+    "z": 3676.876,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 106",
+    "x": -918.668,
+    "y": 210.01,
+    "z": 3817.477,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 107",
+    "x": -982.834,
+    "y": 210.691,
+    "z": 3769.994,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 108",
+    "x": -1106.498,
+    "y": 187.513,
+    "z": 3738.226,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 109",
+    "x": -1142.368,
+    "y": 83.896,
+    "z": 3830.253,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 110",
+    "x": -1205.533,
+    "y": 237.893,
+    "z": 3916.322,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 111",
+    "x": -1391.851,
+    "y": 269.33,
+    "z": 3936.962,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 112",
+    "x": -1396.807,
+    "y": 270.617,
+    "z": 3906.458,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 113",
+    "x": -1395.686,
+    "y": 261.912,
+    "z": 3848.973,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 114",
+    "x": -1321.711,
+    "y": 284.082,
+    "z": 3856.603,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 115",
+    "x": -1340.429,
+    "y": 245.004,
+    "z": 3774.988,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 116",
+    "x": -1466.613,
+    "y": 292.7,
+    "z": 3688.812,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 117",
+    "x": -1619.024,
+    "y": 289.254,
+    "z": 3578.834,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 118",
+    "x": -1758.746,
+    "y": 333.098,
+    "z": 3706.391,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 119",
+    "x": -1778.185,
+    "y": 266.736,
+    "z": 3687.667,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 120",
+    "x": -1838.073,
+    "y": 284.721,
+    "z": 3961.294,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 121",
+    "x": -1817.844,
+    "y": 297.405,
+    "z": 4038.563,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 122",
+    "x": -1844.761,
+    "y": 325.081,
+    "z": 4047.821,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 123",
+    "x": -1882.825,
+    "y": 320.134,
+    "z": 4044.489,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 124",
+    "x": -2106.858,
+    "y": 300.672,
+    "z": 3952.025,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 125",
+    "x": -2287.885,
+    "y": 337.808,
+    "z": 4137.991,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 126",
+    "x": -2414.792,
+    "y": 257.562,
+    "z": 4256.9,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 127",
+    "x": -2453.288,
+    "y": 257.528,
+    "z": 4377.389,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 128",
+    "x": -2460.386,
+    "y": 257.843,
+    "z": 4363.739,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 129",
+    "x": -2425.285,
+    "y": 256.57,
+    "z": 4264.737,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 130",
+    "x": -2435.245,
+    "y": 253.97,
+    "z": 4199.644,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 131",
+    "x": -2529.382,
+    "y": 258.716,
+    "z": 4249.598,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 132",
+    "x": -2622.325,
+    "y": 242.868,
+    "z": 4291.888,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 133",
+    "x": -2551.839,
+    "y": 257.33,
+    "z": 4169.916,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 134",
+    "x": -2617.621,
+    "y": 268.916,
+    "z": 4131.514,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 135",
+    "x": -2588.302,
+    "y": 289.555,
+    "z": 4023.517,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 136",
+    "x": -2376.035,
+    "y": 353.343,
+    "z": 3991.658,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 137",
+    "x": -2446.909,
+    "y": 337.6,
+    "z": 3950.865,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 138",
+    "x": -2460.665,
+    "y": 338.76,
+    "z": 3937.999,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 139",
+    "x": -2474.312,
+    "y": 324.715,
+    "z": 3871.611,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 140",
+    "x": -1861.298,
+    "y": 371.76,
+    "z": 3608.574,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 141",
+    "x": -1772.545,
+    "y": 335.859,
+    "z": 3537.758,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 142",
+    "x": -1785.891,
+    "y": 174.339,
+    "z": 3639.984,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 143",
+    "x": -1789.498,
+    "y": 154.76,
+    "z": 3546.667,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 144",
+    "x": -1861.745,
+    "y": 12.763,
+    "z": 3332.641,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 145",
+    "x": -1902.743,
+    "y": 11.123,
+    "z": 3279.463,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 146",
+    "x": -1910.484,
+    "y": 47.134,
+    "z": 3214.849,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 147",
+    "x": -1898.092,
+    "y": 47.83,
+    "z": 3206.063,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 148",
+    "x": -1837.508,
+    "y": 140.871,
+    "z": 3278.442,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 149",
+    "x": -1699.455,
+    "y": 150.04,
+    "z": 3424.577,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 150",
+    "x": -1459.748,
+    "y": 276.799,
+    "z": 3591.747,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 151",
+    "x": -1283.381,
+    "y": 213.045,
+    "z": 3509.417,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 152",
+    "x": -1231.038,
+    "y": 115.152,
+    "z": 3691.734,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 153",
+    "x": -1163.685,
+    "y": 84.382,
+    "z": 3737.097,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 154",
+    "x": -1235.876,
+    "y": 237.898,
+    "z": 3684.968,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 155",
+    "x": -1218.496,
+    "y": 237.508,
+    "z": 3674.035,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 156",
+    "x": -1124.983,
+    "y": 187.745,
+    "z": 3597.675,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 157",
+    "x": -1042.073,
+    "y": 171.3,
+    "z": 3632.539,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 158",
+    "x": -901.053,
+    "y": 246.792,
+    "z": 3555.171,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 159",
+    "x": -963.632,
+    "y": 267.204,
+    "z": 3407.027,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 160",
+    "x": -737.935,
+    "y": 134.652,
+    "z": 3414.242,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 161",
+    "x": -719.738,
+    "y": 125.67,
+    "z": 3448.632,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 162",
+    "x": -831.92,
+    "y": -40.8,
+    "z": 3175.203,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 163",
+    "x": -1655.873,
+    "y": 285.891,
+    "z": 3968.163,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 164",
+    "x": -1665.603,
+    "y": 271.184,
+    "z": 4067.542,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 165",
+    "x": -1564.049,
+    "y": 227.64,
+    "z": 4148.978,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 166",
+    "x": -1395.213,
+    "y": 204.405,
+    "z": 4180.622,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 167",
+    "x": -1470.744,
+    "y": 113.535,
+    "z": 4371.029,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 168",
+    "x": -1671.174,
+    "y": 96.778,
+    "z": 4494.75,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 169",
+    "x": -1662.865,
+    "y": 33.776,
+    "z": 4497.694,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 170",
+    "x": -1385.265,
+    "y": 47.758,
+    "z": 4643.61,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 171",
+    "x": -1250.693,
+    "y": 124.461,
+    "z": 4616.142,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 172",
+    "x": -1351.797,
+    "y": 90.476,
+    "z": 4657.823,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 173",
+    "x": -1377.918,
+    "y": 77.865,
+    "z": 4704.604,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 174",
+    "x": -1415.416,
+    "y": 17.917,
+    "z": 4771.17,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 175",
+    "x": -1506.832,
+    "y": 83.458,
+    "z": 4855.104,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 176",
+    "x": -1663.879,
+    "y": 152.321,
+    "z": 4678.901,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 177",
+    "x": -1712.263,
+    "y": 171.91,
+    "z": 4739.825,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 178",
+    "x": -1881.193,
+    "y": 208.225,
+    "z": 4724.593,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 179",
+    "x": -1825.994,
+    "y": 214.498,
+    "z": 4631.489,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 180",
+    "x": -1754.893,
+    "y": 214.748,
+    "z": 4618.588,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 181",
+    "x": -1749.509,
+    "y": 258.886,
+    "z": 4474.305,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 182",
+    "x": -1863.133,
+    "y": 282.387,
+    "z": 4468.954,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 183",
+    "x": -1798.4,
+    "y": 362.623,
+    "z": 4420.107,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 184",
+    "x": -1741.634,
+    "y": 355.32,
+    "z": 4398.088,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 185",
+    "x": -1826.722,
+    "y": 414.018,
+    "z": 4309.59,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 186",
+    "x": -1811.541,
+    "y": 417.957,
+    "z": 4250.639,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 187",
+    "x": -1790.563,
+    "y": 369.578,
+    "z": 4216.655,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 188",
+    "x": -1851.767,
+    "y": 379.75,
+    "z": 4189.304,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 189",
+    "x": -1881.447,
+    "y": 379.974,
+    "z": 4183.034,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 190",
+    "x": -1909.842,
+    "y": 384.097,
+    "z": 4253.248,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 191",
+    "x": -1893.646,
+    "y": 361.302,
+    "z": 4315.451,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 192",
+    "x": -2134.146,
+    "y": 316.481,
+    "z": 4177.606,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 193",
+    "x": -2167.976,
+    "y": 325.079,
+    "z": 4217.967,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 194",
+    "x": -2270.483,
+    "y": 299.212,
+    "z": 4228.937,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 195",
+    "x": -2205.251,
+    "y": 276.624,
+    "z": 4367.412,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 196",
+    "x": -2129.963,
+    "y": 314.226,
+    "z": 4247.766,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 197",
+    "x": -2061.312,
+    "y": 256.333,
+    "z": 4337.51,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 198",
+    "x": -2066.396,
+    "y": 214.056,
+    "z": 4291.441,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 199",
+    "x": -2059.081,
+    "y": 50.609,
+    "z": 4416.266,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 200",
+    "x": -2043.002,
+    "y": 78.422,
+    "z": 4548.232,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 201",
+    "x": -2127.057,
+    "y": 55.113,
+    "z": 4528.494,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 202",
+    "x": -2139.518,
+    "y": 44.272,
+    "z": 4376.394,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 203",
+    "x": -2378.222,
+    "y": 48.404,
+    "z": 4270.26,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 204",
+    "x": -2409.69,
+    "y": 47.035,
+    "z": 4306.079,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 205",
+    "x": -2443.771,
+    "y": 26.202,
+    "z": 4350.911,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 206",
+    "x": -2436.629,
+    "y": 54.957,
+    "z": 4419.614,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 207",
+    "x": -2458.9,
+    "y": 150.833,
+    "z": 4531.45,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 208",
+    "x": -2699.543,
+    "y": 70.014,
+    "z": 4498.743,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 209",
+    "x": -2576.872,
+    "y": 114.782,
+    "z": 4622.345,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 210",
+    "x": -2540.05,
+    "y": 124.743,
+    "z": 4680.804,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 211",
+    "x": -2403.227,
+    "y": 110.939,
+    "z": 4764.832,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 212",
+    "x": -2448.381,
+    "y": 153.832,
+    "z": 4560.419,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 213",
+    "x": -2419.329,
+    "y": 184.99,
+    "z": 4550.584,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 214",
+    "x": -2416.004,
+    "y": 153.432,
+    "z": 4550.95,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 215",
+    "x": -2315.352,
+    "y": 231.197,
+    "z": 4475.945,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 216",
+    "x": -2292.185,
+    "y": 73.612,
+    "z": 4568.196,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 217",
+    "x": -2227.719,
+    "y": 170.066,
+    "z": 4693.736,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 218",
+    "x": -2268.322,
+    "y": 138.542,
+    "z": 4759.492,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 219",
+    "x": -2132.922,
+    "y": 162.359,
+    "z": 4674.519,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 220",
+    "x": -2114.563,
+    "y": 149.55,
+    "z": 4775.744,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 221",
+    "x": -2190.247,
+    "y": 131.405,
+    "z": 4832.075,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 222",
+    "x": -2206.162,
+    "y": 140.003,
+    "z": 4984.747,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 223",
+    "x": -2104.684,
+    "y": 150.655,
+    "z": 4876.392,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 224",
+    "x": -2037.962,
+    "y": 130.038,
+    "z": 4862.695,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 225",
+    "x": -1929.394,
+    "y": 169.041,
+    "z": 4806.32,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 226",
+    "x": -2096.782,
+    "y": 180.103,
+    "z": 5054.77,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 227",
+    "x": -1988.955,
+    "y": 141.185,
+    "z": 5060.92,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 228",
+    "x": -1949.151,
+    "y": 133.085,
+    "z": 5026.118,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 229",
+    "x": -1872.283,
+    "y": 122.402,
+    "z": 5001.084,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 230",
+    "x": -1793.648,
+    "y": 120.57,
+    "z": 5010.663,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 231",
+    "x": -1889.211,
+    "y": 128.545,
+    "z": 5042.653,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 232",
+    "x": -1906.398,
+    "y": 127.188,
+    "z": 5071.58,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 233",
+    "x": -1907.743,
+    "y": 140.649,
+    "z": 5139.497,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 234",
+    "x": -1902.103,
+    "y": 137.856,
+    "z": 5172.656,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 235",
+    "x": -1903.894,
+    "y": 148.402,
+    "z": 5286.688,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 236",
+    "x": -1863.313,
+    "y": 135.132,
+    "z": 5166.729,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 237",
+    "x": -1814.797,
+    "y": 128.667,
+    "z": 5169.511,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 238",
+    "x": -1770.372,
+    "y": 124.321,
+    "z": 5137.865,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 239",
+    "x": -1776.38,
+    "y": 128.28,
+    "z": 5181.306,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 240",
+    "x": -1431.163,
+    "y": 46.863,
+    "z": 5242.477,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 241",
+    "x": -1416.614,
+    "y": 42.502,
+    "z": 5212.72,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 242",
+    "x": -1320.96,
+    "y": 45.539,
+    "z": 5217.766,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 243",
+    "x": -1315.073,
+    "y": 47.881,
+    "z": 5356.217,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 244",
+    "x": -1158.093,
+    "y": 60.521,
+    "z": 5459.899,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 245",
+    "x": -943.016,
+    "y": -36.185,
+    "z": 5013.953,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 246",
+    "x": -904.558,
+    "y": -34.631,
+    "z": 5018.756,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 247",
+    "x": -824.335,
+    "y": -48.915,
+    "z": 5016.599,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 248",
+    "x": -841.589,
+    "y": -63.295,
+    "z": 5057.186,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 249",
+    "x": -945.373,
+    "y": -189.958,
+    "z": 5087.302,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 250",
+    "x": -947.33,
+    "y": -157.043,
+    "z": 4973.257,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 251",
+    "x": -1026.745,
+    "y": -147.405,
+    "z": 4952.317,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 252",
+    "x": -864.361,
+    "y": -137.778,
+    "z": 4899.837,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 253",
+    "x": -829.185,
+    "y": -58.053,
+    "z": 4891.4,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 254",
+    "x": -753.662,
+    "y": -57.835,
+    "z": 4911.11,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 255",
+    "x": -777.721,
+    "y": -83.568,
+    "z": 4827.329,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 256",
+    "x": -973.994,
+    "y": 42.402,
+    "z": 4670.799,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 257",
+    "x": -990.821,
+    "y": 62.115,
+    "z": 4529.565,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 258",
+    "x": -984.399,
+    "y": -27.684,
+    "z": 4450.491,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 259",
+    "x": -979.133,
+    "y": -27.337,
+    "z": 4413.011,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 260",
+    "x": -961.589,
+    "y": -17.59,
+    "z": 4422.873,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 261",
+    "x": -920.728,
+    "y": -26.251,
+    "z": 4391.623,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 262",
+    "x": -935.721,
+    "y": -56.996,
+    "z": 4376.392,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 263",
+    "x": -916.887,
+    "y": -83.55,
+    "z": 4449.306,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 264",
+    "x": -877.522,
+    "y": -85.213,
+    "z": 4450.013,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 265",
+    "x": -913.551,
+    "y": -34.715,
+    "z": 4414.571,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 266",
+    "x": -797.705,
+    "y": 66.704,
+    "z": 4422.781,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 267",
+    "x": -743.55,
+    "y": -63.634,
+    "z": 4405.713,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 268",
+    "x": -685.042,
+    "y": -47.8,
+    "z": 4387.875,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 269",
+    "x": -675.639,
+    "y": -54.888,
+    "z": 4413.51,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 270",
+    "x": -674.779,
+    "y": -67.207,
+    "z": 4442.988,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 271",
+    "x": -252.316,
+    "y": -11.687,
+    "z": 4614.327,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 272",
+    "x": -102.248,
+    "y": 36.239,
+    "z": 4895.427,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 273",
+    "x": -532.503,
+    "y": -46.28,
+    "z": 5327.264,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 274",
+    "x": -542.832,
+    "y": -53.163,
+    "z": 5349.136,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 275",
+    "x": -442.448,
+    "y": -23.036,
+    "z": 5313.588,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 276",
+    "x": -426.103,
+    "y": -25.993,
+    "z": 5308.944,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 277",
+    "x": -280.461,
+    "y": 129.633,
+    "z": 5554.168,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 278",
+    "x": -317.663,
+    "y": -118.843,
+    "z": 5470.933,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 279",
+    "x": -301.683,
+    "y": -181.086,
+    "z": 5492.024,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 280",
+    "x": -331.85,
+    "y": -114.746,
+    "z": 5474.248,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 281",
+    "x": -417.895,
+    "y": -239.581,
+    "z": 5511.543,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 282",
+    "x": -473.797,
+    "y": -88.207,
+    "z": 5467.597,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 283",
+    "x": -500.78,
+    "y": -62.232,
+    "z": 5462.687,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 284",
+    "x": -424.416,
+    "y": -72.672,
+    "z": 5523.428,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 285",
+    "x": -471.829,
+    "y": -37.473,
+    "z": 5561.7,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 286",
+    "x": -698.709,
+    "y": -228.438,
+    "z": 5794.79,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 287",
+    "x": -758.612,
+    "y": -270.328,
+    "z": 5975.268,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 288",
+    "x": -736.52,
+    "y": -277.126,
+    "z": 5998.119,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 289",
+    "x": -832.675,
+    "y": -251.627,
+    "z": 6036.121,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 290",
+    "x": -857.194,
+    "y": -248.188,
+    "z": 6024.232,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 291",
+    "x": -869.157,
+    "y": -245.215,
+    "z": 5981.032,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 292",
+    "x": -914.148,
+    "y": -246.797,
+    "z": 5982.004,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 293",
+    "x": -1059.543,
+    "y": -42.775,
+    "z": 5593.457,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 294",
+    "x": -1249.238,
+    "y": -67.005,
+    "z": 5576.782,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 295",
+    "x": -1488.768,
+    "y": -28.159,
+    "z": 5516.088,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 296",
+    "x": -1467.471,
+    "y": 19.522,
+    "z": 5687.412,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 297",
+    "x": -1697.335,
+    "y": -15.675,
+    "z": 5825.88,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 298",
+    "x": -1688.402,
+    "y": 10.802,
+    "z": 5571.129,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 299",
+    "x": -1794.092,
+    "y": 146.554,
+    "z": 5589.858,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 300",
+    "x": -1809.057,
+    "y": 159.572,
+    "z": 5547.516,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 301",
+    "x": -1895.72,
+    "y": 157.565,
+    "z": 5428.716,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 302",
+    "x": -1923.923,
+    "y": 149.44,
+    "z": 5517.364,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 303",
+    "x": -1894.303,
+    "y": 145.158,
+    "z": 5590.14,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 304",
+    "x": -1827.442,
+    "y": -30.191,
+    "z": 5499.233,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 305",
+    "x": -1897.01,
+    "y": 6.228,
+    "z": 5516.925,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 306",
+    "x": -2138.976,
+    "y": -13.135,
+    "z": 5358.881,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 307",
+    "x": -2011.024,
+    "y": -20.555,
+    "z": 5546.082,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 308",
+    "x": -1982.19,
+    "y": 146.982,
+    "z": 5654.443,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 309",
+    "x": -2062.699,
+    "y": 157.261,
+    "z": 5721.955,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 310",
+    "x": -2029.391,
+    "y": 152.02,
+    "z": 5740.812,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 311",
+    "x": -1988.754,
+    "y": 151.436,
+    "z": 5792.713,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 312",
+    "x": -2010.133,
+    "y": 155.721,
+    "z": 5828.639,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 313",
+    "x": -1989.575,
+    "y": 156.451,
+    "z": 5870.83,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 314",
+    "x": -1870.83,
+    "y": 168.175,
+    "z": 5712.933,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 315",
+    "x": -2100.88,
+    "y": 159.171,
+    "z": 5996.915,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 316",
+    "x": -2164.489,
+    "y": 168.457,
+    "z": 6027.44,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 317",
+    "x": -2150.219,
+    "y": 169.074,
+    "z": 6003.388,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 318",
+    "x": -2116.206,
+    "y": 159.33,
+    "z": 5907.547,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 319",
+    "x": -2213.67,
+    "y": 170.064,
+    "z": 5841.604,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 320",
+    "x": -2357.944,
+    "y": -50.811,
+    "z": 5899.827,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 321",
+    "x": -2351.75,
+    "y": -51.768,
+    "z": 5938.346,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 322",
+    "x": -2374.791,
+    "y": -38.436,
+    "z": 5982.506,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 323",
+    "x": -2407.899,
+    "y": -30.479,
+    "z": 5903.787,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 324",
+    "x": -2606.985,
+    "y": 12.158,
+    "z": 5921.348,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 325",
+    "x": -2581.426,
+    "y": -0.042,
+    "z": 5886.928,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 326",
+    "x": -2600.588,
+    "y": -1.43,
+    "z": 5876.754,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 327",
+    "x": -2623.599,
+    "y": -9.066,
+    "z": 5877.145,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 328",
+    "x": -2650.701,
+    "y": -15.35,
+    "z": 5745.218,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 329",
+    "x": -2747.723,
+    "y": 64.781,
+    "z": 5837.609,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 330",
+    "x": -2824.735,
+    "y": 76.517,
+    "z": 5815.636,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 331",
+    "x": -2848.739,
+    "y": 179.661,
+    "z": 5812.357,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 332",
+    "x": -2849.848,
+    "y": 180.412,
+    "z": 5792.49,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 333",
+    "x": -2724.525,
+    "y": 198.305,
+    "z": 5596.582,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 334",
+    "x": -2700.831,
+    "y": 196.884,
+    "z": 5568.898,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 335",
+    "x": -2682.49,
+    "y": 175.971,
+    "z": 5410.383,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 336",
+    "x": -2576.564,
+    "y": 166.591,
+    "z": 5350.439,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 337",
+    "x": -2632.264,
+    "y": 162.202,
+    "z": 5297.184,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 338",
+    "x": -2551.329,
+    "y": 153.227,
+    "z": 5268.754,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 339",
+    "x": -2569.78,
+    "y": 152.045,
+    "z": 5219.181,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 340",
+    "x": -2582.374,
+    "y": 150.197,
+    "z": 5173.597,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 341",
+    "x": -2628.147,
+    "y": 9.508,
+    "z": 5318.235,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 342",
+    "x": -2549.315,
+    "y": -38.709,
+    "z": 5391.377,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 343",
+    "x": -2665.782,
+    "y": -65.933,
+    "z": 5395.7,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 344",
+    "x": -2687.604,
+    "y": -86.591,
+    "z": 5338.748,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 345",
+    "x": -2708.177,
+    "y": 164.238,
+    "z": 4975.763,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 346",
+    "x": -2660.576,
+    "y": 169.181,
+    "z": 4913.121,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 347",
+    "x": -2571.112,
+    "y": 181.52,
+    "z": 4846.433,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 348",
+    "x": -2620.454,
+    "y": 215.283,
+    "z": 4731.482,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 349",
+    "x": -2719.658,
+    "y": 244.348,
+    "z": 4850.837,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 350",
+    "x": -2733.324,
+    "y": 327.759,
+    "z": 4772.37,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 351",
+    "x": -2769.36,
+    "y": 327.557,
+    "z": 4754.724,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 352",
+    "x": -2958.861,
+    "y": 298.6,
+    "z": 4729.797,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 353",
+    "x": -2944.621,
+    "y": 310.685,
+    "z": 4556.532,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 354",
+    "x": -3112.336,
+    "y": 177.307,
+    "z": 4663.053,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 355",
+    "x": -3068.775,
+    "y": 318.513,
+    "z": 4855.64,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 356",
+    "x": -3049.439,
+    "y": 293.677,
+    "z": 4983.837,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 357",
+    "x": -3208.07,
+    "y": 323.958,
+    "z": 4833.735,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 358",
+    "x": -3291.197,
+    "y": 237.891,
+    "z": 4627.206,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 359",
+    "x": -3305.775,
+    "y": 200.616,
+    "z": 4612.75,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 360",
+    "x": -3336.283,
+    "y": 228.179,
+    "z": 4573.491,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 361",
+    "x": -3305.623,
+    "y": 215.199,
+    "z": 4553.408,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 362",
+    "x": -3293.866,
+    "y": 231.54,
+    "z": 4546.45,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 363",
+    "x": -2897.363,
+    "y": 158.316,
+    "z": 4391.839,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 364",
+    "x": -3019.562,
+    "y": 2.207,
+    "z": 4279.825,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob LargeFungus 365",
+    "x": -3210.365,
+    "y": 36.25,
+    "z": 4315.045,
+    "delay_ms": 0
+  }
+]

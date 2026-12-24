@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Nod WavechaserPlainsTeleportWaypoint 1",
+    "x": 5566.91,
+    "y": 246.886,
+    "z": 9665.484,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod WavechaserPlainsTeleportWaypoint 2",
+    "x": 5549.198,
+    "y": 232.51,
+    "z": 9771.44,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod WavechaserPlainsTeleportWaypoint 3",
+    "x": 5481.171,
+    "y": 200.448,
+    "z": 10030.889,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod WavechaserPlainsTeleportWaypoint 4",
+    "x": 5630.484,
+    "y": 211.525,
+    "z": 10057.622,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod WavechaserPlainsTeleportWaypoint 5",
+    "x": 5719.695,
+    "y": 223.007,
+    "z": 9927.648,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod WavechaserPlainsTeleportWaypoint 6",
+    "x": 5759.29,
+    "y": 200.522,
+    "z": 10274.925,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod WavechaserPlainsTeleportWaypoint 7",
+    "x": 5677.152,
+    "y": 278.467,
+    "z": 9702.03,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod WavechaserPlainsTeleportWaypoint 8",
+    "x": 5696.502,
+    "y": 198.82,
+    "z": 9666.939,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod WavechaserPlainsTeleportWaypoint 9",
+    "x": 5733.606,
+    "y": 220.429,
+    "z": 9512.474,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod WavechaserPlainsTeleportWaypoint 10",
+    "x": 5864.61,
+    "y": 260.494,
+    "z": 9541.249,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod WavechaserPlainsTeleportWaypoint 11",
+    "x": 5812.145,
+    "y": 270.015,
+    "z": 9777.162,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nod WavechaserPlainsTeleportWaypoint 12",
+    "x": 5271.163,
+    "y": 200.443,
+    "z": 9847.866,
+    "delay_ms": 0
+  }
+]

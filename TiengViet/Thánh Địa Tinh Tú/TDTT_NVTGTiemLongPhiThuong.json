@@ -1,0 +1,93 @@
+[
+  {
+    "name": "TDTT NVTGTiemLongPhiThuong 1",
+    "x": 308.555,
+    "y": 76.952,
+    "z": -377.119,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT NVTGTiemLongPhiThuong 2",
+    "x": 346.116,
+    "y": 91.35,
+    "z": -425.673,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT NVTGTiemLongPhiThuong 3",
+    "x": 325.747,
+    "y": 80.196,
+    "z": -409.483,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT NVTGTiemLongPhiThuong 4",
+    "x": 343.831,
+    "y": 76.145,
+    "z": -382.201,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT NVTGTiemLongPhiThuong 5",
+    "x": 341.155,
+    "y": 78.922,
+    "z": -398.022,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT NVTGTiemLongPhiThuong 6",
+    "x": 341.556,
+    "y": 76.104,
+    "z": -380.057,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT NVTGTiemLongPhiThuong 7",
+    "x": 388.746,
+    "y": 110.615,
+    "z": -470.009,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT NVTGTiemLongPhiThuong 8",
+    "x": 379.177,
+    "y": 119.069,
+    "z": -470.392,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT NVTGTiemLongPhiThuong 9",
+    "x": 232.763,
+    "y": 201.515,
+    "z": -520.291,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT NVTGTiemLongPhiThuong 10",
+    "x": 234.107,
+    "y": 201.672,
+    "z": -519.87,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT NVTGTiemLongPhiThuong 11",
+    "x": 220.64,
+    "y": 191.02,
+    "z": -495.417,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT NVTGTiemLongPhiThuong 12",
+    "x": 343.032,
+    "y": 76.043,
+    "z": -377.621,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT NVTGTiemLongPhiThuong 13",
+    "x": 344.048,
+    "y": 76.29,
+    "z": -384.376,
+    "delay_ms": 0
+  }
+]

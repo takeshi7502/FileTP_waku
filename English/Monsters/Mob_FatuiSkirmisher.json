@@ -1,0 +1,1052 @@
+[
+  {
+    "name": "Mob FatuiSkirmisher 1",
+    "x": -2388.995,
+    "y": 265.984,
+    "z": -4310.115,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 2",
+    "x": -2458.68,
+    "y": 257.645,
+    "z": -4255.172,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 3",
+    "x": -2445.372,
+    "y": 226.778,
+    "z": -4190.547,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 4",
+    "x": -4360.693,
+    "y": 204.711,
+    "z": -3964.787,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 5",
+    "x": -4336.804,
+    "y": 202.647,
+    "z": -3944.458,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 6",
+    "x": -4404.606,
+    "y": 186.726,
+    "z": -3843.845,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 7",
+    "x": -4424.59,
+    "y": 218.763,
+    "z": -3836.747,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 8",
+    "x": -4431.741,
+    "y": 178.23,
+    "z": -3816.25,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 9",
+    "x": -4480.566,
+    "y": 215.156,
+    "z": -3848.366,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 10",
+    "x": -4485.883,
+    "y": 201.594,
+    "z": -3768.041,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 11",
+    "x": -4410.87,
+    "y": 200.719,
+    "z": -3675.909,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 12",
+    "x": -4366.593,
+    "y": 210.443,
+    "z": -3731.829,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 13",
+    "x": -4336.476,
+    "y": 203.159,
+    "z": -3702.481,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 14",
+    "x": -3914.136,
+    "y": 205.449,
+    "z": -3032.472,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 15",
+    "x": -3803.613,
+    "y": 272.923,
+    "z": -3210.249,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 16",
+    "x": -3787.766,
+    "y": 206.091,
+    "z": -3193.544,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 17",
+    "x": -3757.328,
+    "y": 201.481,
+    "z": -3115.509,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 18",
+    "x": -3691.689,
+    "y": 204.676,
+    "z": -3232.553,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 19",
+    "x": -3670.617,
+    "y": 206.845,
+    "z": -3185.026,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 20",
+    "x": -3486.838,
+    "y": 201.0,
+    "z": -3151.034,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 21",
+    "x": -3656.966,
+    "y": 232.262,
+    "z": -3080.24,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 22",
+    "x": -3734.779,
+    "y": 244.568,
+    "z": -3032.565,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 23",
+    "x": -3718.945,
+    "y": 261.162,
+    "z": -2965.724,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 24",
+    "x": -3905.793,
+    "y": 214.847,
+    "z": -2090.678,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 25",
+    "x": -3891.992,
+    "y": 209.978,
+    "z": -2068.295,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 26",
+    "x": -3667.144,
+    "y": 223.588,
+    "z": -1977.542,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 27",
+    "x": -4066.551,
+    "y": 201.981,
+    "z": -879.238,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 28",
+    "x": -4092.0,
+    "y": 213.234,
+    "z": -1167.151,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 29",
+    "x": -3999.573,
+    "y": 202.535,
+    "z": -1277.291,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 30",
+    "x": -3997.535,
+    "y": 204.153,
+    "z": -1251.712,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 31",
+    "x": -3833.629,
+    "y": 200.655,
+    "z": -1256.891,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 32",
+    "x": -3528.91,
+    "y": 201.936,
+    "z": -647.077,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 33",
+    "x": -255.579,
+    "y": 203.122,
+    "z": -909.1,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 34",
+    "x": 1212.579,
+    "y": 314.895,
+    "z": -1810.185,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 35",
+    "x": 1526.168,
+    "y": 288.521,
+    "z": -1293.039,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 36",
+    "x": 1397.82,
+    "y": 307.302,
+    "z": -1270.668,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 37",
+    "x": 1397.384,
+    "y": 285.759,
+    "z": -1036.956,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 38",
+    "x": 1321.991,
+    "y": 283.287,
+    "z": -953.856,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 39",
+    "x": 1336.737,
+    "y": 303.242,
+    "z": -906.583,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 40",
+    "x": 1337.802,
+    "y": 309.243,
+    "z": -888.502,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 41",
+    "x": 1332.958,
+    "y": 316.978,
+    "z": -842.848,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 42",
+    "x": 1365.043,
+    "y": 292.846,
+    "z": -740.571,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 43",
+    "x": 1360.968,
+    "y": 278.45,
+    "z": -680.603,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 44",
+    "x": 1422.622,
+    "y": 276.517,
+    "z": -663.251,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 45",
+    "x": 1372.439,
+    "y": 269.821,
+    "z": -621.595,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 46",
+    "x": 1345.245,
+    "y": 270.107,
+    "z": -587.514,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 47",
+    "x": 1366.117,
+    "y": 269.456,
+    "z": -567.792,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 48",
+    "x": 1365.455,
+    "y": 269.568,
+    "z": -552.244,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 49",
+    "x": 1341.419,
+    "y": 271.119,
+    "z": -526.186,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 50",
+    "x": 1006.473,
+    "y": 379.322,
+    "z": -671.86,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 51",
+    "x": 957.201,
+    "y": 343.057,
+    "z": -606.715,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 52",
+    "x": 956.97,
+    "y": 343.179,
+    "z": -592.327,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 53",
+    "x": 775.005,
+    "y": 327.033,
+    "z": -530.741,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 54",
+    "x": 798.304,
+    "y": 239.423,
+    "z": -221.071,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 55",
+    "x": 850.219,
+    "y": 279.778,
+    "z": -221.502,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 56",
+    "x": 875.164,
+    "y": 272.964,
+    "z": -197.07,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 57",
+    "x": 1330.609,
+    "y": 272.952,
+    "z": -507.287,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 58",
+    "x": 1394.123,
+    "y": 272.165,
+    "z": -502.585,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 59",
+    "x": 1411.759,
+    "y": 278.502,
+    "z": -476.409,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 60",
+    "x": 1512.083,
+    "y": 231.755,
+    "z": -345.689,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 61",
+    "x": 1738.614,
+    "y": 276.082,
+    "z": -50.861,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 62",
+    "x": 2379.282,
+    "y": 293.149,
+    "z": -218.607,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 63",
+    "x": 2912.095,
+    "y": 218.888,
+    "z": -37.316,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 64",
+    "x": 2931.817,
+    "y": 219.689,
+    "z": -21.802,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 65",
+    "x": 2772.616,
+    "y": 231.67,
+    "z": 446.785,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 66",
+    "x": 1341.459,
+    "y": 201.7,
+    "z": 633.97,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 67",
+    "x": 1332.6,
+    "y": 201.0,
+    "z": 926.452,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 68",
+    "x": 950.164,
+    "y": 212.325,
+    "z": 666.988,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 69",
+    "x": 119.973,
+    "y": 244.404,
+    "z": 130.478,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 70",
+    "x": 496.277,
+    "y": 225.079,
+    "z": 870.258,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 71",
+    "x": 480.026,
+    "y": 224.306,
+    "z": 946.218,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 72",
+    "x": 425.283,
+    "y": 216.031,
+    "z": 966.075,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 73",
+    "x": 188.719,
+    "y": 187.788,
+    "z": 1270.659,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 74",
+    "x": 160.981,
+    "y": 189.995,
+    "z": 1247.142,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 75",
+    "x": 131.416,
+    "y": 189.574,
+    "z": 1256.299,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 76",
+    "x": -147.306,
+    "y": 212.488,
+    "z": 1150.869,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 77",
+    "x": -204.45,
+    "y": 182.467,
+    "z": 992.364,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 78",
+    "x": -213.427,
+    "y": 182.3,
+    "z": 965.044,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 79",
+    "x": -228.3,
+    "y": 186.895,
+    "z": 916.182,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 80",
+    "x": -165.466,
+    "y": 197.637,
+    "z": 873.682,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 81",
+    "x": -242.928,
+    "y": 204.594,
+    "z": 1125.246,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 82",
+    "x": -251.291,
+    "y": 198.686,
+    "z": 1071.613,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 83",
+    "x": -504.426,
+    "y": 183.032,
+    "z": 1129.482,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 84",
+    "x": -525.53,
+    "y": 185.217,
+    "z": 1149.18,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 85",
+    "x": -550.105,
+    "y": 182.881,
+    "z": 1143.329,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 86",
+    "x": -799.212,
+    "y": 316.869,
+    "z": 613.922,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 87",
+    "x": -1019.699,
+    "y": 241.971,
+    "z": 1016.202,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 88",
+    "x": -675.193,
+    "y": 101.354,
+    "z": 1728.138,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 89",
+    "x": -601.138,
+    "y": 232.926,
+    "z": 1977.94,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 90",
+    "x": -609.81,
+    "y": 235.923,
+    "z": 1990.073,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 91",
+    "x": -588.901,
+    "y": 236.79,
+    "z": 1987.055,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 92",
+    "x": -933.223,
+    "y": 209.53,
+    "z": 2331.931,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 93",
+    "x": -317.437,
+    "y": 256.477,
+    "z": 2206.227,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 94",
+    "x": -309.99,
+    "y": 249.29,
+    "z": 2217.8,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 95",
+    "x": -153.295,
+    "y": 220.639,
+    "z": 2486.865,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 96",
+    "x": -1340.128,
+    "y": 279.896,
+    "z": 2773.147,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 97",
+    "x": -1493.161,
+    "y": 257.787,
+    "z": 2990.542,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 98",
+    "x": -1473.678,
+    "y": 266.761,
+    "z": 3003.199,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 99",
+    "x": -1205.79,
+    "y": 220.462,
+    "z": 3089.037,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 100",
+    "x": -1229.612,
+    "y": 219.166,
+    "z": 3112.073,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 101",
+    "x": -1095.538,
+    "y": 265.769,
+    "z": 3913.302,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 102",
+    "x": -1082.575,
+    "y": 273.522,
+    "z": 3928.507,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 103",
+    "x": -1064.652,
+    "y": 257.916,
+    "z": 3876.434,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 104",
+    "x": -477.176,
+    "y": 195.413,
+    "z": 3501.326,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 105",
+    "x": -211.379,
+    "y": 223.672,
+    "z": 3901.213,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 106",
+    "x": -204.241,
+    "y": 225.138,
+    "z": 3915.473,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 107",
+    "x": -160.4,
+    "y": 225.464,
+    "z": 3961.067,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 108",
+    "x": -159.494,
+    "y": 230.368,
+    "z": 4022.636,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 109",
+    "x": -139.849,
+    "y": 226.119,
+    "z": 4034.962,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 110",
+    "x": -139.974,
+    "y": 225.317,
+    "z": 4017.438,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 111",
+    "x": -122.614,
+    "y": 232.435,
+    "z": 4019.142,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 112",
+    "x": -115.11,
+    "y": 231.161,
+    "z": 4037.238,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 113",
+    "x": -211.371,
+    "y": -32.539,
+    "z": 4768.297,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 114",
+    "x": -716.829,
+    "y": 83.854,
+    "z": 4341.045,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 115",
+    "x": -819.925,
+    "y": 143.945,
+    "z": 4262.956,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 116",
+    "x": -785.83,
+    "y": 103.239,
+    "z": 4736.488,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 117",
+    "x": -796.073,
+    "y": 99.803,
+    "z": 4747.564,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 118",
+    "x": -831.806,
+    "y": 88.758,
+    "z": 4730.708,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 119",
+    "x": -1253.098,
+    "y": 69.589,
+    "z": 5141.853,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 120",
+    "x": -665.545,
+    "y": 101.816,
+    "z": 5669.506,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 121",
+    "x": -653.768,
+    "y": 102.995,
+    "z": 5678.981,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 122",
+    "x": -1279.953,
+    "y": 16.155,
+    "z": 5754.808,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 123",
+    "x": -2000.474,
+    "y": 2.747,
+    "z": 5603.46,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 124",
+    "x": -2014.358,
+    "y": 2.034,
+    "z": 5611.94,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 125",
+    "x": -1968.711,
+    "y": 145.242,
+    "z": 5649.718,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 126",
+    "x": -1938.472,
+    "y": 150.289,
+    "z": 5883.225,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 127",
+    "x": -1963.328,
+    "y": 152.355,
+    "z": 5885.681,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 128",
+    "x": -2051.958,
+    "y": 145.603,
+    "z": 5944.066,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 129",
+    "x": -2094.395,
+    "y": 155.719,
+    "z": 5887.144,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 130",
+    "x": -2168.612,
+    "y": 162.746,
+    "z": 5905.409,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 131",
+    "x": -2183.459,
+    "y": 172.283,
+    "z": 6007.541,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 132",
+    "x": -2175.85,
+    "y": 65.427,
+    "z": 5957.293,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 133",
+    "x": -2170.254,
+    "y": 38.702,
+    "z": 5874.088,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 134",
+    "x": -2182.06,
+    "y": 41.588,
+    "z": 5862.642,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 135",
+    "x": -2109.114,
+    "y": 18.999,
+    "z": 5885.187,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 136",
+    "x": -2125.079,
+    "y": -60.806,
+    "z": 5884.421,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 137",
+    "x": -2110.695,
+    "y": -63.581,
+    "z": 5867.827,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 138",
+    "x": -2061.829,
+    "y": -32.98,
+    "z": 5770.731,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 139",
+    "x": -2124.35,
+    "y": -44.439,
+    "z": 5779.589,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 140",
+    "x": -2169.373,
+    "y": -57.0,
+    "z": 5794.575,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 141",
+    "x": -2144.073,
+    "y": 10.383,
+    "z": 5528.458,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 142",
+    "x": -2247.53,
+    "y": 16.126,
+    "z": 5327.732,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 143",
+    "x": -2185.891,
+    "y": 206.408,
+    "z": 4669.574,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 144",
+    "x": -3015.432,
+    "y": 315.703,
+    "z": 4799.113,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 145",
+    "x": -3082.176,
+    "y": 322.152,
+    "z": 4796.318,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 146",
+    "x": -3110.152,
+    "y": 323.998,
+    "z": 4787.389,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 147",
+    "x": -2714.216,
+    "y": 229.921,
+    "z": 4662.05,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 148",
+    "x": -2632.206,
+    "y": 270.108,
+    "z": 4139.294,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 149",
+    "x": -2668.799,
+    "y": 278.516,
+    "z": 4018.418,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FatuiSkirmisher 150",
+    "x": -2647.488,
+    "y": 281.003,
+    "z": 4003.937,
+    "delay_ms": 0
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Nat NVTGHonDaoCoDocTenLaDemDen 1",
+    "x": 172.007,
+    "y": 243.817,
+    "z": 9670.416,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat NVTGHonDaoCoDocTenLaDemDen 2",
+    "x": 224.604,
+    "y": 248.529,
+    "z": 9724.498,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat NVTGHonDaoCoDocTenLaDemDen 3",
+    "x": 195.649,
+    "y": 360.068,
+    "z": 9656.183,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat NVTGHonDaoCoDocTenLaDemDen 4",
+    "x": 147.696,
+    "y": 233.816,
+    "z": 9623.759,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat NVTGHonDaoCoDocTenLaDemDen 5",
+    "x": 222.299,
+    "y": 247.293,
+    "z": 9668.724,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat NVTGHonDaoCoDocTenLaDemDen 6",
+    "x": 228.656,
+    "y": 237.989,
+    "z": 9642.062,
+    "delay_ms": 0
+  }
+]

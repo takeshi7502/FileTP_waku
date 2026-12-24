@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Nat GiaiDoKhoBatThuCung 1",
+    "x": -2388.52,
+    "y": 214.255,
+    "z": 9662.025,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat GiaiDoKhoBatThuCung 2",
+    "x": -2368.75,
+    "y": 206.81,
+    "z": 9600.709,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat GiaiDoKhoBatThuCung 3",
+    "x": -2421.785,
+    "y": 220.668,
+    "z": 9677.438,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat GiaiDoKhoBatThuCung 4",
+    "x": -2476.628,
+    "y": 208.17,
+    "z": 9642.886,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat GiaiDoKhoBatThuCung 5",
+    "x": -2486.173,
+    "y": 220.023,
+    "z": 9746.926,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat GiaiDoKhoBatThuCung 6",
+    "x": -2570.842,
+    "y": 203.508,
+    "z": 9636.745,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat GiaiDoKhoBatThuCung 7",
+    "x": -2572.053,
+    "y": 203.727,
+    "z": 9639.374,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat GiaiDoKhoBatThuCung 8",
+    "x": -2395.4,
+    "y": 223.202,
+    "z": 9736.981,
+    "delay_ms": 0
+  }
+]

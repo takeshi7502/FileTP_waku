@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Mob MitachurlEnkanomiya 1",
+    "x": 359.605,
+    "y": 146.162,
+    "z": 928.294,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob MitachurlEnkanomiya 2",
+    "x": 489.838,
+    "y": 147.223,
+    "z": 925.792,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob MitachurlEnkanomiya 3",
+    "x": 467.314,
+    "y": 169.346,
+    "z": 878.614,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob MitachurlEnkanomiya 4",
+    "x": 534.207,
+    "y": 203.065,
+    "z": 744.934,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob MitachurlEnkanomiya 5",
+    "x": 589.543,
+    "y": 224.014,
+    "z": 726.417,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob MitachurlEnkanomiya 6",
+    "x": 530.872,
+    "y": 191.197,
+    "z": 534.334,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob MitachurlEnkanomiya 7",
+    "x": 451.642,
+    "y": 231.178,
+    "z": 229.159,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob MitachurlEnkanomiya 8",
+    "x": 349.372,
+    "y": 290.208,
+    "z": 366.282,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob MitachurlEnkanomiya 9",
+    "x": 140.667,
+    "y": 260.693,
+    "z": 362.846,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob MitachurlEnkanomiya 10",
+    "x": -296.233,
+    "y": 255.701,
+    "z": 409.442,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob MitachurlEnkanomiya 11",
+    "x": -137.603,
+    "y": 235.178,
+    "z": 312.681,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob MitachurlEnkanomiya 12",
+    "x": 137.183,
+    "y": 301.747,
+    "z": 209.095,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob MitachurlEnkanomiya 13",
+    "x": 244.116,
+    "y": 342.622,
+    "z": 145.909,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob MitachurlEnkanomiya 14",
+    "x": 333.517,
+    "y": 188.557,
+    "z": 117.299,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob MitachurlEnkanomiya 15",
+    "x": 272.719,
+    "y": 203.488,
+    "z": -204.022,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob MitachurlEnkanomiya 16",
+    "x": 394.616,
+    "y": 137.103,
+    "z": -243.868,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob MitachurlEnkanomiya 17",
+    "x": 241.68,
+    "y": 197.477,
+    "z": -451.455,
+    "delay_ms": 0
+  }
+]

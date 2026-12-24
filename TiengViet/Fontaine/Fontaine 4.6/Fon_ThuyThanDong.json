@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Fon ThuyThanDong 1",
+    "x": 1213.288,
+    "y": 301.5,
+    "z": 4369.326,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon ThuyThanDong 2",
+    "x": 1242.88,
+    "y": 372.988,
+    "z": 4268.547,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon ThuyThanDong 3",
+    "x": 1167.363,
+    "y": 318.032,
+    "z": 4287.587,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon ThuyThanDong 4",
+    "x": 1275.261,
+    "y": 100.384,
+    "z": 3924.532,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon ThuyThanDong 5",
+    "x": 1245.95,
+    "y": 85.054,
+    "z": 3899.775,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon ThuyThanDong 6",
+    "x": 1205.905,
+    "y": 155.642,
+    "z": 3862.781,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon ThuyThanDong 7",
+    "x": 1261.266,
+    "y": 103.71,
+    "z": 3802.622,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon ThuyThanDong 8",
+    "x": 1139.906,
+    "y": 50.746,
+    "z": 3896.126,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon ThuyThanDong 9",
+    "x": 1137.119,
+    "y": 46.667,
+    "z": 3746.432,
+    "delay_ms": 0
+  }
+]

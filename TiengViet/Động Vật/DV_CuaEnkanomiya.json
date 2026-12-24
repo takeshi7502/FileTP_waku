@@ -1,0 +1,30 @@
+[
+  {
+    "name": "DV CuaEnkanomiya 1",
+    "x": -348.355,
+    "y": 217.238,
+    "z": 400.192,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV CuaEnkanomiya 2",
+    "x": -170.653,
+    "y": 203.813,
+    "z": 1636.501,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV CuaEnkanomiya 3",
+    "x": -152.599,
+    "y": 203.764,
+    "z": 1625.251,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV CuaEnkanomiya 4",
+    "x": -119.295,
+    "y": 204.17,
+    "z": 1629.638,
+    "delay_ms": 0
+  }
+]

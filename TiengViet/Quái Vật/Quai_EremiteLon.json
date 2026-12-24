@@ -1,0 +1,1052 @@
+[
+  {
+    "name": "Quai EremiteLon 1",
+    "x": 531.829,
+    "y": 314.398,
+    "z": 2465.24,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 2",
+    "x": 170.271,
+    "y": 288.244,
+    "z": 2479.567,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 3",
+    "x": 100.947,
+    "y": 252.237,
+    "z": 2753.213,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 4",
+    "x": -30.667,
+    "y": 192.209,
+    "z": 2826.781,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 5",
+    "x": -208.714,
+    "y": 203.977,
+    "z": 2631.453,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 6",
+    "x": -35.43,
+    "y": 280.138,
+    "z": 2503.852,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 7",
+    "x": -144.998,
+    "y": 233.514,
+    "z": 2312.301,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 8",
+    "x": -266.271,
+    "y": 300.111,
+    "z": 1993.122,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 9",
+    "x": -356.658,
+    "y": 275.862,
+    "z": 2169.53,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 10",
+    "x": -667.296,
+    "y": 236.296,
+    "z": 2249.194,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 11",
+    "x": -713.807,
+    "y": 243.468,
+    "z": 2331.188,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 12",
+    "x": -1117.582,
+    "y": 269.935,
+    "z": 2185.551,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 13",
+    "x": -1095.804,
+    "y": 275.707,
+    "z": 2037.583,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 14",
+    "x": -1092.277,
+    "y": 275.196,
+    "z": 2029.624,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 15",
+    "x": -1211.919,
+    "y": 313.649,
+    "z": 2049.099,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 16",
+    "x": -1365.836,
+    "y": 437.463,
+    "z": 1943.337,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 17",
+    "x": -1489.161,
+    "y": 357.968,
+    "z": 2072.351,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 18",
+    "x": -1567.544,
+    "y": 525.024,
+    "z": 2155.928,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 19",
+    "x": -1735.902,
+    "y": 398.228,
+    "z": 2203.92,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 20",
+    "x": -988.207,
+    "y": 202.801,
+    "z": 2636.486,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 21",
+    "x": -981.558,
+    "y": 211.485,
+    "z": 2827.793,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 22",
+    "x": -965.666,
+    "y": 252.706,
+    "z": 3028.364,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 23",
+    "x": -624.872,
+    "y": 149.5,
+    "z": 2714.386,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 24",
+    "x": -549.958,
+    "y": 203.06,
+    "z": 2948.212,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 25",
+    "x": -341.876,
+    "y": 201.455,
+    "z": 3019.883,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 26",
+    "x": -377.359,
+    "y": 213.454,
+    "z": 3155.676,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 27",
+    "x": -661.369,
+    "y": 230.933,
+    "z": 3171.337,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 28",
+    "x": -679.876,
+    "y": 262.784,
+    "z": 3268.762,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 29",
+    "x": -857.241,
+    "y": 219.533,
+    "z": 3256.512,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 30",
+    "x": -732.064,
+    "y": 247.938,
+    "z": 3411.263,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 31",
+    "x": -746.232,
+    "y": 245.397,
+    "z": 3422.127,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 32",
+    "x": -733.885,
+    "y": 239.761,
+    "z": 3444.67,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 33",
+    "x": -449.698,
+    "y": 225.466,
+    "z": 3430.686,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 34",
+    "x": -488.714,
+    "y": 202.883,
+    "z": 3478.977,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 35",
+    "x": -479.389,
+    "y": 196.197,
+    "z": 3498.287,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 36",
+    "x": -515.567,
+    "y": 181.826,
+    "z": 3518.591,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 37",
+    "x": -373.159,
+    "y": 207.68,
+    "z": 3625.24,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 38",
+    "x": -379.249,
+    "y": 214.45,
+    "z": 3686.705,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 39",
+    "x": -349.243,
+    "y": 225.919,
+    "z": 3749.953,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 40",
+    "x": -274.085,
+    "y": 224.2,
+    "z": 3810.847,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 41",
+    "x": -360.917,
+    "y": 213.279,
+    "z": 3813.661,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 42",
+    "x": -523.609,
+    "y": 219.935,
+    "z": 3711.346,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 43",
+    "x": -795.021,
+    "y": 192.217,
+    "z": 3812.365,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 44",
+    "x": -764.486,
+    "y": 194.921,
+    "z": 3621.181,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 45",
+    "x": -843.846,
+    "y": 240.375,
+    "z": 3555.613,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 46",
+    "x": -833.134,
+    "y": 232.746,
+    "z": 3523.116,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 47",
+    "x": -1075.17,
+    "y": 255.062,
+    "z": 3450.803,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 48",
+    "x": -1243.263,
+    "y": 242.41,
+    "z": 3213.065,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 49",
+    "x": -1310.744,
+    "y": 264.596,
+    "z": 2939.527,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 50",
+    "x": -1435.073,
+    "y": 268.477,
+    "z": 2898.737,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 51",
+    "x": -1540.963,
+    "y": 224.314,
+    "z": 2811.515,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 52",
+    "x": -1573.005,
+    "y": 239.8,
+    "z": 2857.277,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 53",
+    "x": -1618.447,
+    "y": 218.75,
+    "z": 2879.011,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 54",
+    "x": -1757.624,
+    "y": 255.619,
+    "z": 2866.997,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 55",
+    "x": -1869.522,
+    "y": 262.823,
+    "z": 2771.128,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 56",
+    "x": -1796.998,
+    "y": 224.501,
+    "z": 2955.862,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 57",
+    "x": -1921.141,
+    "y": 208.68,
+    "z": 2959.355,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 58",
+    "x": -1905.805,
+    "y": 244.79,
+    "z": 3362.249,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 59",
+    "x": -1897.219,
+    "y": 241.659,
+    "z": 3375.402,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 60",
+    "x": -1499.414,
+    "y": 202.358,
+    "z": 3503.463,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 61",
+    "x": -1400.242,
+    "y": 182.819,
+    "z": 3472.316,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 62",
+    "x": -1442.989,
+    "y": 272.812,
+    "z": 3549.406,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 63",
+    "x": -1518.969,
+    "y": 242.662,
+    "z": 3759.667,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 64",
+    "x": -1485.114,
+    "y": 241.962,
+    "z": 3798.58,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 65",
+    "x": -1475.104,
+    "y": 246.552,
+    "z": 3814.687,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 66",
+    "x": -1445.137,
+    "y": 261.709,
+    "z": 3822.578,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 67",
+    "x": -1415.862,
+    "y": 274.362,
+    "z": 3910.364,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 68",
+    "x": -1414.235,
+    "y": 273.449,
+    "z": 3932.639,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 69",
+    "x": -1173.05,
+    "y": 216.91,
+    "z": 3781.623,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 70",
+    "x": -1501.52,
+    "y": 210.311,
+    "z": 4244.723,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 71",
+    "x": -1589.059,
+    "y": 277.441,
+    "z": 4035.804,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 72",
+    "x": -2021.074,
+    "y": 350.032,
+    "z": 4146.671,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 73",
+    "x": -2286.12,
+    "y": 274.446,
+    "z": 3973.232,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 74",
+    "x": -2339.207,
+    "y": 358.103,
+    "z": 3989.448,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 75",
+    "x": -2337.104,
+    "y": 353.41,
+    "z": 4006.291,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 76",
+    "x": -2393.572,
+    "y": 387.342,
+    "z": 4098.138,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 77",
+    "x": -2604.352,
+    "y": 239.13,
+    "z": 4335.534,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 78",
+    "x": -2824.045,
+    "y": 81.104,
+    "z": 4482.507,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 79",
+    "x": -2844.927,
+    "y": 26.547,
+    "z": 4487.199,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 80",
+    "x": -2641.597,
+    "y": 91.97,
+    "z": 4518.785,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 81",
+    "x": -2359.321,
+    "y": 106.509,
+    "z": 4825.742,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 82",
+    "x": -2383.761,
+    "y": 158.694,
+    "z": 4706.334,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 83",
+    "x": -2271.978,
+    "y": 277.556,
+    "z": 4406.322,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 84",
+    "x": -2282.503,
+    "y": 358.739,
+    "z": 4313.342,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 85",
+    "x": -2204.161,
+    "y": 331.536,
+    "z": 4243.723,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 86",
+    "x": -1990.966,
+    "y": 193.949,
+    "z": 4414.552,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 87",
+    "x": -2238.31,
+    "y": 231.15,
+    "z": 4576.252,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 88",
+    "x": -1986.494,
+    "y": 177.193,
+    "z": 4769.903,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 89",
+    "x": -2123.59,
+    "y": 141.71,
+    "z": 4975.188,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 90",
+    "x": -1888.499,
+    "y": 103.914,
+    "z": 4893.065,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 91",
+    "x": -1817.108,
+    "y": 224.853,
+    "z": 4702.772,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 92",
+    "x": -1439.651,
+    "y": 32.462,
+    "z": 4676.756,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 93",
+    "x": -1449.236,
+    "y": 32.342,
+    "z": 4692.858,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 94",
+    "x": -1540.544,
+    "y": 81.252,
+    "z": 4723.959,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 95",
+    "x": -1587.87,
+    "y": 84.106,
+    "z": 4732.767,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 96",
+    "x": -1182.345,
+    "y": 112.388,
+    "z": 4859.573,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 97",
+    "x": -1192.427,
+    "y": 128.865,
+    "z": 4734.273,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 98",
+    "x": -853.206,
+    "y": 84.825,
+    "z": 4411.741,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 99",
+    "x": -640.683,
+    "y": 100.573,
+    "z": 4313.817,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 100",
+    "x": -590.27,
+    "y": 62.254,
+    "z": 4434.617,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 101",
+    "x": -583.894,
+    "y": 173.457,
+    "z": 4213.547,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 102",
+    "x": -289.101,
+    "y": 246.779,
+    "z": 4242.554,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 103",
+    "x": -385.002,
+    "y": 41.175,
+    "z": 4508.29,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 104",
+    "x": -563.849,
+    "y": 115.935,
+    "z": 4606.639,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 105",
+    "x": -589.893,
+    "y": 36.097,
+    "z": 4514.516,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 106",
+    "x": -776.689,
+    "y": 64.308,
+    "z": 4577.804,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 107",
+    "x": -788.573,
+    "y": 92.577,
+    "z": 4593.297,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 108",
+    "x": -836.767,
+    "y": 70.453,
+    "z": 4657.261,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 109",
+    "x": -1095.753,
+    "y": 132.428,
+    "z": 4928.227,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 110",
+    "x": -1228.512,
+    "y": 68.698,
+    "z": 4974.529,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 111",
+    "x": -1231.074,
+    "y": 85.436,
+    "z": 5008.134,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 112",
+    "x": -1899.757,
+    "y": 157.076,
+    "z": 5431.95,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 113",
+    "x": -1869.348,
+    "y": 157.065,
+    "z": 5482.283,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 114",
+    "x": -1965.793,
+    "y": 154.662,
+    "z": 5560.1,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 115",
+    "x": -2522.138,
+    "y": 143.081,
+    "z": 5158.681,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 116",
+    "x": -2530.202,
+    "y": 143.533,
+    "z": 5171.931,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 117",
+    "x": -2630.093,
+    "y": 168.06,
+    "z": 5344.399,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 118",
+    "x": -2636.808,
+    "y": 146.881,
+    "z": 4942.097,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 119",
+    "x": -2734.003,
+    "y": 328.534,
+    "z": 4755.654,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 120",
+    "x": -2931.942,
+    "y": 315.601,
+    "z": 4887.613,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 121",
+    "x": -3016.807,
+    "y": 258.196,
+    "z": 4887.252,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 122",
+    "x": -3023.716,
+    "y": 272.762,
+    "z": 4727.131,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 123",
+    "x": -2997.117,
+    "y": 321.155,
+    "z": 4613.322,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 124",
+    "x": -3058.319,
+    "y": 353.394,
+    "z": 4698.353,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 125",
+    "x": -3091.91,
+    "y": 325.44,
+    "z": 4640.968,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 126",
+    "x": -3141.831,
+    "y": 279.101,
+    "z": 4715.307,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 127",
+    "x": -3201.771,
+    "y": 273.983,
+    "z": 4748.628,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 128",
+    "x": -3168.372,
+    "y": 257.425,
+    "z": 4777.746,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 129",
+    "x": -3115.692,
+    "y": 262.222,
+    "z": 4885.182,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 130",
+    "x": -2959.447,
+    "y": 271.747,
+    "z": 5006.917,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 131",
+    "x": -2962.571,
+    "y": 148.438,
+    "z": 5417.66,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 132",
+    "x": -2552.711,
+    "y": 200.629,
+    "z": 5701.221,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 133",
+    "x": -2579.491,
+    "y": 204.362,
+    "z": 5705.002,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 134",
+    "x": -1972.111,
+    "y": 152.927,
+    "z": 5825.904,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 135",
+    "x": -1385.607,
+    "y": 69.537,
+    "z": 5495.949,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 136",
+    "x": -1400.253,
+    "y": 2.971,
+    "z": 5362.782,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 137",
+    "x": -1378.783,
+    "y": 31.161,
+    "z": 5336.807,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 138",
+    "x": -1328.43,
+    "y": 6.752,
+    "z": 5369.522,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 139",
+    "x": -1224.611,
+    "y": -0.27,
+    "z": 5473.947,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 140",
+    "x": -1199.43,
+    "y": -23.665,
+    "z": 5494.082,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 141",
+    "x": -1200.563,
+    "y": 42.717,
+    "z": 5526.429,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 142",
+    "x": -835.707,
+    "y": 111.316,
+    "z": 5951.784,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 143",
+    "x": -759.07,
+    "y": 139.882,
+    "z": 6053.032,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 144",
+    "x": -601.484,
+    "y": 152.884,
+    "z": 6015.183,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 145",
+    "x": -546.568,
+    "y": 151.533,
+    "z": 5932.552,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 146",
+    "x": -587.338,
+    "y": 40.394,
+    "z": 5730.295,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 147",
+    "x": -89.803,
+    "y": 76.099,
+    "z": 5287.448,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 148",
+    "x": -171.366,
+    "y": 89.548,
+    "z": 5052.296,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 149",
+    "x": -131.392,
+    "y": 9.761,
+    "z": 5061.743,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai EremiteLon 150",
+    "x": -122.693,
+    "y": -6.579,
+    "z": 4939.538,
+    "delay_ms": 0
+  }
+]

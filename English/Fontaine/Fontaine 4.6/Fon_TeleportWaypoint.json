@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Fon TeleportWaypoint 1",
+    "x": 1256.889,
+    "y": 290.221,
+    "z": 4451.833,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 2",
+    "x": 1168.873,
+    "y": 301.842,
+    "z": 4324.398,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 3",
+    "x": 1227.183,
+    "y": 83.423,
+    "z": 4032.896,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 4",
+    "x": 1287.927,
+    "y": 111.026,
+    "z": 3878.866,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 5",
+    "x": 1233.491,
+    "y": 113.867,
+    "z": 3837.575,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 6",
+    "x": 1132.036,
+    "y": 35.679,
+    "z": 3857.678,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fon TeleportWaypoint 7",
+    "x": 1284.023,
+    "y": 290.506,
+    "z": 4200.568,
+    "delay_ms": 0
+  }
+]

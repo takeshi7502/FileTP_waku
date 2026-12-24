@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Nat TeleportWaypointAfter3Chapters 1",
+    "x": 1344.874,
+    "y": 210.087,
+    "z": 15033.466,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypointAfter3Chapters 2",
+    "x": 1420.266,
+    "y": 200.21,
+    "z": 15191.705,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypointAfter3Chapters 3",
+    "x": 1634.772,
+    "y": 242.216,
+    "z": 15203.845,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypointAfter3Chapters 4",
+    "x": 1603.912,
+    "y": 236.143,
+    "z": 15052.34,
+    "delay_ms": 0
+  }
+]

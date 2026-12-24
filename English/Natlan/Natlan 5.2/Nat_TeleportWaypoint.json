@@ -1,0 +1,240 @@
+[
+  {
+    "name": "Nat TeleportWaypoint 1",
+    "x": -1777.449,
+    "y": 161.937,
+    "z": 9520.916,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 2",
+    "x": -1288.811,
+    "y": 223.171,
+    "z": 9847.058,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 3",
+    "x": -616.109,
+    "y": 288.069,
+    "z": 9755.533,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 4",
+    "x": -1667.753,
+    "y": 240.907,
+    "z": 9470.129,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 5",
+    "x": -638.663,
+    "y": 290.342,
+    "z": 10033.257,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 6",
+    "x": -1857.213,
+    "y": 152.053,
+    "z": 9643.325,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 7",
+    "x": -383.929,
+    "y": -10.425,
+    "z": 9683.148,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 8",
+    "x": 21.148,
+    "y": 214.821,
+    "z": 10073.648,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 9",
+    "x": -394.361,
+    "y": 269.711,
+    "z": 9869.066,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 10",
+    "x": -338.675,
+    "y": 279.548,
+    "z": 10010.21,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 11",
+    "x": -846.509,
+    "y": 246.702,
+    "z": 9716.547,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 12",
+    "x": -1420.887,
+    "y": 215.891,
+    "z": 9306.804,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 13",
+    "x": -1605.085,
+    "y": 236.769,
+    "z": 9970.918,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 14",
+    "x": -208.541,
+    "y": 644.47,
+    "z": 10077.973,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 15",
+    "x": -1768.511,
+    "y": 173.009,
+    "z": 9781.832,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 16",
+    "x": -576.309,
+    "y": 261.404,
+    "z": 9191.384,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 17",
+    "x": -399.752,
+    "y": 203.434,
+    "z": 10162.915,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 18",
+    "x": 258.437,
+    "y": 682.423,
+    "z": 9967.691,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 19",
+    "x": -1805.023,
+    "y": 118.267,
+    "z": 9393.044,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 20",
+    "x": -134.111,
+    "y": 467.074,
+    "z": 10119.76,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 21",
+    "x": -1112.834,
+    "y": 314.47,
+    "z": 9542.706,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 22",
+    "x": -31.195,
+    "y": 678.851,
+    "z": 9183.197,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 23",
+    "x": -1624.002,
+    "y": 173.763,
+    "z": 9691.031,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 24",
+    "x": -1287.746,
+    "y": 301.022,
+    "z": 9589.247,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 25",
+    "x": -1493.052,
+    "y": 22.24,
+    "z": 9386.707,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 26",
+    "x": 167.508,
+    "y": 243.758,
+    "z": 9674.369,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 27",
+    "x": -214.06,
+    "y": 472.439,
+    "z": 9954.806,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 28",
+    "x": 57.008,
+    "y": 795.669,
+    "z": 9702.962,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 29",
+    "x": -1551.957,
+    "y": 254.497,
+    "z": 9711.508,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 30",
+    "x": -1331.79,
+    "y": 50.858,
+    "z": 9350.395,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 31",
+    "x": -202.922,
+    "y": 209.208,
+    "z": 10276.451,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 32",
+    "x": -354.115,
+    "y": 266.959,
+    "z": 9428.334,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 33",
+    "x": -1851.981,
+    "y": 45.833,
+    "z": 9606.02,
+    "delay_ms": 0
+  },
+  {
+    "name": "Nat TeleportWaypoint 34",
+    "x": -1733.398,
+    "y": 114.209,
+    "z": 9230.664,
+    "delay_ms": 0
+  }
+]

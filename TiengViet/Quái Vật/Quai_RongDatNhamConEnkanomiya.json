@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Quai RongDatNhamConEnkanomiya 1",
+    "x": -262.699,
+    "y": 197.47,
+    "z": 1568.096,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamConEnkanomiya 2",
+    "x": -401.32,
+    "y": 181.1,
+    "z": 1499.091,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamConEnkanomiya 3",
+    "x": -376.929,
+    "y": 181.1,
+    "z": 1475.646,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamConEnkanomiya 4",
+    "x": -440.136,
+    "y": 181.1,
+    "z": 1431.7,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamConEnkanomiya 5",
+    "x": -311.879,
+    "y": 218.205,
+    "z": 359.371,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamConEnkanomiya 6",
+    "x": 495.782,
+    "y": 173.4,
+    "z": 666.342,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamConEnkanomiya 7",
+    "x": 648.528,
+    "y": 244.145,
+    "z": 733.743,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamConEnkanomiya 8",
+    "x": 651.704,
+    "y": 241.529,
+    "z": 711.908,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamConEnkanomiya 9",
+    "x": 685.49,
+    "y": 242.32,
+    "z": 552.489,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamConEnkanomiya 10",
+    "x": 865.931,
+    "y": 217.023,
+    "z": 155.912,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamConEnkanomiya 11",
+    "x": 878.661,
+    "y": 217.322,
+    "z": 136.293,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamConEnkanomiya 12",
+    "x": 892.882,
+    "y": 217.365,
+    "z": 146.398,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamConEnkanomiya 13",
+    "x": 443.292,
+    "y": 141.606,
+    "z": -173.698,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamConEnkanomiya 14",
+    "x": 431.361,
+    "y": 142.009,
+    "z": -192.217,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamConEnkanomiya 15",
+    "x": 452.563,
+    "y": 142.044,
+    "z": -192.362,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamConEnkanomiya 16",
+    "x": 499.818,
+    "y": 131.735,
+    "z": -287.815,
+    "delay_ms": 0
+  }
+]

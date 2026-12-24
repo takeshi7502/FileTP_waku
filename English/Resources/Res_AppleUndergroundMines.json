@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Res AppleUndergroundMines 1",
+    "x": 1076.015,
+    "y": 963.169,
+    "z": 679.423,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res AppleUndergroundMines 2",
+    "x": 1032.796,
+    "y": 845.179,
+    "z": 528.826,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res AppleUndergroundMines 3",
+    "x": 875.512,
+    "y": 711.274,
+    "z": 210.515,
+    "delay_ms": 0
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Mob FungusUndergroundMines 1",
+    "x": 777.629,
+    "y": 706.477,
+    "z": 444.744,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FungusUndergroundMines 2",
+    "x": 749.262,
+    "y": 704.52,
+    "z": 438.176,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FungusUndergroundMines 3",
+    "x": 750.491,
+    "y": 707.495,
+    "z": 462.605,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FungusUndergroundMines 4",
+    "x": 175.42,
+    "y": 232.13,
+    "z": 388.769,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FungusUndergroundMines 5",
+    "x": 106.473,
+    "y": 144.768,
+    "z": 663.856,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FungusUndergroundMines 6",
+    "x": 195.518,
+    "y": 147.158,
+    "z": 761.204,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob FungusUndergroundMines 7",
+    "x": 290.764,
+    "y": 156.66,
+    "z": 766.173,
+    "delay_ms": 0
+  }
+]

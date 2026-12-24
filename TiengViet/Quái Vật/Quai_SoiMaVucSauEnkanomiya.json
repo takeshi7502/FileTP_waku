@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Quai SoiMaVucSauEnkanomiya 1",
+    "x": 345.842,
+    "y": 172.14,
+    "z": -270.946,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauEnkanomiya 2",
+    "x": 418.699,
+    "y": 168.905,
+    "z": -172.267,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauEnkanomiya 3",
+    "x": 245.955,
+    "y": 326.557,
+    "z": 211.662,
+    "delay_ms": 0
+  }
+]

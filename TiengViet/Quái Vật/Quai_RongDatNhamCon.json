@@ -1,0 +1,205 @@
+[
+  {
+    "name": "Quai RongDatNhamCon 1",
+    "x": -463.691,
+    "y": 202.097,
+    "z": -832.901,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 2",
+    "x": -117.233,
+    "y": 253.028,
+    "z": -37.83,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 3",
+    "x": -47.325,
+    "y": 261.908,
+    "z": -12.809,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 4",
+    "x": 779.294,
+    "y": 286.64,
+    "z": -421.565,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 5",
+    "x": 856.446,
+    "y": 292.817,
+    "z": -390.276,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 6",
+    "x": 950.382,
+    "y": 275.53,
+    "z": -337.094,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 7",
+    "x": 1390.537,
+    "y": 240.346,
+    "z": -321.687,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 8",
+    "x": 1483.348,
+    "y": 204.191,
+    "z": 351.057,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 9",
+    "x": 1138.489,
+    "y": 203.383,
+    "z": 437.287,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 10",
+    "x": 1086.207,
+    "y": 201.539,
+    "z": 774.136,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 11",
+    "x": 1542.921,
+    "y": 201.433,
+    "z": 1077.953,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 12",
+    "x": 1273.066,
+    "y": 280.53,
+    "z": 1564.272,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 13",
+    "x": 1285.948,
+    "y": 278.731,
+    "z": 1577.671,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 14",
+    "x": 1104.274,
+    "y": 231.906,
+    "z": 1645.9,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 15",
+    "x": 990.006,
+    "y": 254.437,
+    "z": 1642.295,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 16",
+    "x": 880.768,
+    "y": 233.084,
+    "z": 1811.361,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 17",
+    "x": 388.099,
+    "y": 281.586,
+    "z": 1613.621,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 18",
+    "x": 123.473,
+    "y": 221.974,
+    "z": 1115.871,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 19",
+    "x": -161.51,
+    "y": 334.079,
+    "z": 637.865,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 20",
+    "x": -313.011,
+    "y": 249.921,
+    "z": 741.695,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 21",
+    "x": -64.305,
+    "y": 248.858,
+    "z": 1097.268,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 22",
+    "x": -37.09,
+    "y": 249.209,
+    "z": 1088.875,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 23",
+    "x": -49.331,
+    "y": 256.281,
+    "z": 1107.76,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 24",
+    "x": -10.329,
+    "y": 206.875,
+    "z": 1290.339,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 25",
+    "x": -94.033,
+    "y": 327.152,
+    "z": 1693.703,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 26",
+    "x": -104.888,
+    "y": 323.065,
+    "z": 1680.126,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 27",
+    "x": -228.932,
+    "y": 340.254,
+    "z": 1847.978,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 28",
+    "x": -214.105,
+    "y": 303.797,
+    "z": 1931.711,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai RongDatNhamCon 29",
+    "x": -549.765,
+    "y": 141.417,
+    "z": 1776.871,
+    "delay_ms": 0
+  }
+]

@@ -1,0 +1,1388 @@
+[
+  {
+    "name": "Mob SmallEremites 1",
+    "x": 469.43,
+    "y": 276.182,
+    "z": 2429.858,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 2",
+    "x": 203.456,
+    "y": 378.494,
+    "z": 2036.766,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 3",
+    "x": 102.015,
+    "y": 285.667,
+    "z": 2350.88,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 4",
+    "x": 172.051,
+    "y": 289.889,
+    "z": 2471.169,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 5",
+    "x": -158.915,
+    "y": 206.21,
+    "z": 2852.02,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 6",
+    "x": -99.446,
+    "y": 217.529,
+    "z": 2918.647,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 7",
+    "x": -91.419,
+    "y": 252.01,
+    "z": 2913.364,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 8",
+    "x": -59.968,
+    "y": 258.365,
+    "z": 2913.334,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 9",
+    "x": -19.666,
+    "y": 196.269,
+    "z": 2842.532,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 10",
+    "x": -43.411,
+    "y": 193.951,
+    "z": 2833.604,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 11",
+    "x": -60.976,
+    "y": 187.438,
+    "z": 2807.304,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 12",
+    "x": -118.788,
+    "y": 238.521,
+    "z": 2719.426,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 13",
+    "x": -28.473,
+    "y": 229.06,
+    "z": 2466.918,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 14",
+    "x": -124.96,
+    "y": 232.46,
+    "z": 2346.802,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 15",
+    "x": -163.958,
+    "y": 260.802,
+    "z": 2226.891,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 16",
+    "x": -225.185,
+    "y": 257.477,
+    "z": 2217.459,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 17",
+    "x": -279.549,
+    "y": 232.022,
+    "z": 2263.785,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 18",
+    "x": -247.031,
+    "y": 246.232,
+    "z": 2211.899,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 19",
+    "x": -268.742,
+    "y": 300.317,
+    "z": 1993.742,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 20",
+    "x": -476.707,
+    "y": 285.678,
+    "z": 2236.826,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 21",
+    "x": -470.853,
+    "y": 204.9,
+    "z": 2360.121,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 22",
+    "x": -669.562,
+    "y": 235.156,
+    "z": 2249.13,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 23",
+    "x": -682.157,
+    "y": 229.126,
+    "z": 2259.082,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 24",
+    "x": -899.24,
+    "y": 207.332,
+    "z": 2592.576,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 25",
+    "x": -898.612,
+    "y": 201.011,
+    "z": 2721.478,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 26",
+    "x": -893.596,
+    "y": 201.465,
+    "z": 2747.061,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 27",
+    "x": -984.068,
+    "y": 211.621,
+    "z": 2830.152,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 28",
+    "x": -800.582,
+    "y": 201.138,
+    "z": 2866.857,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 29",
+    "x": -758.299,
+    "y": 214.405,
+    "z": 2792.991,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 30",
+    "x": -561.737,
+    "y": 201.362,
+    "z": 2919.835,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 31",
+    "x": -538.364,
+    "y": 201.347,
+    "z": 2924.24,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 32",
+    "x": -335.933,
+    "y": 201.636,
+    "z": 3021.436,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 33",
+    "x": -376.534,
+    "y": 212.782,
+    "z": 3154.764,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 34",
+    "x": -472.228,
+    "y": 202.825,
+    "z": 3119.592,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 35",
+    "x": -582.53,
+    "y": 216.89,
+    "z": 3129.919,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 36",
+    "x": -668.287,
+    "y": 242.15,
+    "z": 3247.323,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 37",
+    "x": -703.503,
+    "y": 261.897,
+    "z": 3272.296,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 38",
+    "x": -663.647,
+    "y": 229.397,
+    "z": 3323.641,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 39",
+    "x": -799.295,
+    "y": 304.025,
+    "z": 3296.176,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 40",
+    "x": -735.718,
+    "y": 245.478,
+    "z": 3417.765,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 41",
+    "x": -730.613,
+    "y": 239.867,
+    "z": 3448.039,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 42",
+    "x": -509.425,
+    "y": 207.019,
+    "z": 3438.953,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 43",
+    "x": -446.625,
+    "y": 226.421,
+    "z": 3423.795,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 44",
+    "x": -490.685,
+    "y": 202.994,
+    "z": 3477.837,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 45",
+    "x": -477.068,
+    "y": 194.936,
+    "z": 3502.987,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 46",
+    "x": -838.473,
+    "y": 233.46,
+    "z": 3538.593,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 47",
+    "x": -1089.074,
+    "y": 209.454,
+    "z": 3517.188,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 48",
+    "x": -1099.228,
+    "y": 214.393,
+    "z": 3502.541,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 49",
+    "x": -1079.201,
+    "y": 256.392,
+    "z": 3449.015,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 50",
+    "x": -1237.329,
+    "y": 243.272,
+    "z": 3215.07,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 51",
+    "x": -1255.934,
+    "y": 240.01,
+    "z": 3212.1,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 52",
+    "x": -1316.094,
+    "y": 185.114,
+    "z": 3470.622,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 53",
+    "x": -1411.078,
+    "y": 183.203,
+    "z": 3465.572,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 54",
+    "x": -1443.105,
+    "y": 272.793,
+    "z": 3555.536,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 55",
+    "x": -1507.123,
+    "y": 233.112,
+    "z": 3580.175,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 56",
+    "x": -1527.935,
+    "y": 232.025,
+    "z": 3582.917,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 57",
+    "x": -1582.153,
+    "y": 235.587,
+    "z": 2962.202,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 58",
+    "x": -1641.369,
+    "y": 218.041,
+    "z": 2979.663,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 59",
+    "x": -1577.665,
+    "y": 240.368,
+    "z": 2857.885,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 60",
+    "x": -1440.978,
+    "y": 268.354,
+    "z": 2901.27,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 61",
+    "x": -1321.917,
+    "y": 275.987,
+    "z": 2867.757,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 62",
+    "x": -1538.753,
+    "y": 202.473,
+    "z": 2691.599,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 63",
+    "x": -1530.177,
+    "y": 207.269,
+    "z": 2678.404,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 64",
+    "x": -1545.185,
+    "y": 202.143,
+    "z": 2690.23,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 65",
+    "x": -1322.478,
+    "y": 105.041,
+    "z": 2273.83,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 66",
+    "x": -1149.956,
+    "y": 287.318,
+    "z": 2154.97,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 67",
+    "x": -1171.855,
+    "y": 283.349,
+    "z": 2173.113,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 68",
+    "x": -1182.24,
+    "y": 289.183,
+    "z": 2160.222,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 69",
+    "x": -1732.972,
+    "y": 399.934,
+    "z": 2207.445,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 70",
+    "x": -1730.575,
+    "y": 400.559,
+    "z": 2189.339,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 71",
+    "x": -1737.883,
+    "y": 397.402,
+    "z": 2207.342,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 72",
+    "x": -1755.714,
+    "y": 266.196,
+    "z": 2860.59,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 73",
+    "x": -1766.267,
+    "y": 253.008,
+    "z": 2878.777,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 74",
+    "x": -1875.379,
+    "y": 260.653,
+    "z": 2798.643,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 75",
+    "x": -1932.227,
+    "y": 210.739,
+    "z": 2893.573,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 76",
+    "x": -1990.62,
+    "y": 289.307,
+    "z": 3370.473,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 77",
+    "x": -2000.104,
+    "y": 290.802,
+    "z": 3394.399,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 78",
+    "x": -1509.289,
+    "y": 242.15,
+    "z": 3725.99,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 79",
+    "x": -1512.406,
+    "y": 243.709,
+    "z": 3755.739,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 80",
+    "x": -1449.942,
+    "y": 284.359,
+    "z": 3717.433,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 81",
+    "x": -1401.884,
+    "y": 285.55,
+    "z": 3727.256,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 82",
+    "x": -1456.379,
+    "y": 243.381,
+    "z": 3793.924,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 83",
+    "x": -1441.765,
+    "y": 250.693,
+    "z": 3814.046,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 84",
+    "x": -1478.664,
+    "y": 244.443,
+    "z": 3806.29,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 85",
+    "x": -2002.457,
+    "y": 306.697,
+    "z": 3917.472,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 86",
+    "x": -2024.982,
+    "y": 343.066,
+    "z": 4000.101,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 87",
+    "x": -2019.288,
+    "y": 349.938,
+    "z": 4146.976,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 88",
+    "x": -1747.053,
+    "y": 288.864,
+    "z": 4044.212,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 89",
+    "x": -2212.723,
+    "y": 333.708,
+    "z": 4231.347,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 90",
+    "x": -2709.462,
+    "y": 280.272,
+    "z": 4126.913,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 91",
+    "x": -2734.091,
+    "y": 280.867,
+    "z": 4121.851,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 92",
+    "x": -2814.384,
+    "y": 313.619,
+    "z": 4148.036,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 93",
+    "x": -2842.822,
+    "y": 310.617,
+    "z": 4152.494,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 94",
+    "x": -2807.972,
+    "y": 222.832,
+    "z": 4260.938,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 95",
+    "x": -2654.872,
+    "y": 260.08,
+    "z": 4238.664,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 96",
+    "x": -2610.728,
+    "y": 240.918,
+    "z": 4345.375,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 97",
+    "x": -2352.421,
+    "y": 262.965,
+    "z": 4346.615,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 98",
+    "x": -2344.815,
+    "y": 200.497,
+    "z": 4541.72,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 99",
+    "x": -2237.174,
+    "y": 227.587,
+    "z": 4564.551,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 100",
+    "x": -2166.503,
+    "y": 214.164,
+    "z": 4506.295,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 101",
+    "x": -2143.23,
+    "y": 170.063,
+    "z": 4495.007,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 102",
+    "x": -2118.599,
+    "y": 167.189,
+    "z": 4514.12,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 103",
+    "x": -2075.442,
+    "y": 168.947,
+    "z": 4433.684,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 104",
+    "x": -2075.238,
+    "y": 167.982,
+    "z": 4481.976,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 105",
+    "x": -1985.081,
+    "y": 195.588,
+    "z": 4422.031,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 106",
+    "x": -1905.053,
+    "y": 291.202,
+    "z": 4477.712,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 107",
+    "x": -1785.219,
+    "y": 418.115,
+    "z": 4338.01,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 108",
+    "x": -1724.839,
+    "y": 308.281,
+    "z": 4170.143,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 109",
+    "x": -1601.996,
+    "y": 255.588,
+    "z": 4079.449,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 110",
+    "x": -1497.009,
+    "y": 211.945,
+    "z": 4232.113,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 111",
+    "x": -1265.806,
+    "y": 238.332,
+    "z": 3751.459,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 112",
+    "x": -1255.641,
+    "y": 249.997,
+    "z": 3730.929,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 113",
+    "x": -1240.332,
+    "y": 244.711,
+    "z": 3724.865,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 114",
+    "x": -1212.484,
+    "y": 228.235,
+    "z": 3766.364,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 115",
+    "x": -1187.556,
+    "y": 222.449,
+    "z": 3747.248,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 116",
+    "x": -1172.712,
+    "y": 216.857,
+    "z": 3779.816,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 117",
+    "x": -802.114,
+    "y": 191.243,
+    "z": 3796.151,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 118",
+    "x": -1055.176,
+    "y": 343.744,
+    "z": 4012.153,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 119",
+    "x": -1051.262,
+    "y": 348.588,
+    "z": 4034.547,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 120",
+    "x": -450.417,
+    "y": 235.908,
+    "z": 3950.897,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 121",
+    "x": -363.374,
+    "y": 260.17,
+    "z": 3952.295,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 122",
+    "x": -293.972,
+    "y": 245.081,
+    "z": 4235.826,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 123",
+    "x": -602.197,
+    "y": 91.172,
+    "z": 4363.099,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 124",
+    "x": -693.418,
+    "y": 121.877,
+    "z": 4281.052,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 125",
+    "x": -859.835,
+    "y": 81.679,
+    "z": 4419.744,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 126",
+    "x": -790.264,
+    "y": 91.991,
+    "z": 4594.725,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 127",
+    "x": -782.255,
+    "y": 62.284,
+    "z": 4609.216,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 128",
+    "x": -797.886,
+    "y": 64.93,
+    "z": 4590.232,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 129",
+    "x": -843.569,
+    "y": 64.076,
+    "z": 4646.302,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 130",
+    "x": -1432.477,
+    "y": 33.079,
+    "z": 4747.064,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 131",
+    "x": -1411.172,
+    "y": 64.522,
+    "z": 5014.991,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 132",
+    "x": -1335.236,
+    "y": 83.727,
+    "z": 4896.587,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 133",
+    "x": -1089.36,
+    "y": 134.839,
+    "z": 4922.904,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 134",
+    "x": -1026.386,
+    "y": 86.479,
+    "z": 4976.921,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 135",
+    "x": -1234.125,
+    "y": 68.155,
+    "z": 4980.405,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 136",
+    "x": -1244.6,
+    "y": 81.426,
+    "z": 5013.69,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 137",
+    "x": -325.101,
+    "y": 214.894,
+    "z": 5344.128,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 138",
+    "x": -110.585,
+    "y": 65.735,
+    "z": 5282.13,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 139",
+    "x": -407.31,
+    "y": 88.705,
+    "z": 5698.821,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 140",
+    "x": -751.727,
+    "y": -7.277,
+    "z": 5704.622,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 141",
+    "x": -1154.205,
+    "y": -32.369,
+    "z": 5454.825,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 142",
+    "x": -1257.189,
+    "y": -3.324,
+    "z": 5403.317,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 143",
+    "x": -1310.95,
+    "y": -9.856,
+    "z": 5417.688,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 144",
+    "x": -1496.672,
+    "y": 12.454,
+    "z": 5447.928,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 145",
+    "x": -1740.643,
+    "y": 104.877,
+    "z": 4984.043,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 146",
+    "x": -1756.683,
+    "y": 105.647,
+    "z": 4991.925,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 147",
+    "x": -1836.794,
+    "y": 99.919,
+    "z": 4884.328,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 148",
+    "x": -1843.605,
+    "y": 222.712,
+    "z": 4700.417,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 149",
+    "x": -1882.92,
+    "y": 208.061,
+    "z": 4702.975,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 150",
+    "x": -2091.825,
+    "y": 174.781,
+    "z": 4622.195,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 151",
+    "x": -2169.203,
+    "y": 212.318,
+    "z": 4603.142,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 152",
+    "x": -2182.995,
+    "y": 206.199,
+    "z": 4668.501,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 153",
+    "x": -2267.616,
+    "y": 175.091,
+    "z": 4687.219,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 154",
+    "x": -2431.647,
+    "y": 116.739,
+    "z": 4705.754,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 155",
+    "x": -2451.958,
+    "y": 114.163,
+    "z": 4716.665,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 156",
+    "x": -2359.348,
+    "y": 106.81,
+    "z": 4819.969,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 157",
+    "x": -2295.333,
+    "y": 109.601,
+    "z": 4877.862,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 158",
+    "x": -1889.87,
+    "y": 103.826,
+    "z": 4888.025,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 159",
+    "x": -2108.508,
+    "y": 140.855,
+    "z": 4975.994,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 160",
+    "x": -2128.987,
+    "y": 151.848,
+    "z": 4984.0,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 161",
+    "x": -2242.33,
+    "y": 143.579,
+    "z": 5073.497,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 162",
+    "x": -2141.848,
+    "y": 165.083,
+    "z": 5091.687,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 163",
+    "x": -2146.009,
+    "y": 161.498,
+    "z": 5112.4,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 164",
+    "x": -1936.456,
+    "y": 154.203,
+    "z": 5464.06,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 165",
+    "x": -1957.098,
+    "y": 156.445,
+    "z": 5547.928,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 166",
+    "x": -1929.793,
+    "y": 149.62,
+    "z": 5553.033,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 167",
+    "x": -1961.907,
+    "y": 152.14,
+    "z": 5833.855,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 168",
+    "x": -2180.937,
+    "y": 168.111,
+    "z": 5841.238,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 169",
+    "x": -2573.998,
+    "y": 203.488,
+    "z": 5708.119,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 170",
+    "x": -2837.019,
+    "y": 204.922,
+    "z": 5952.536,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 171",
+    "x": -2968.854,
+    "y": 210.302,
+    "z": 5664.915,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 172",
+    "x": -2967.809,
+    "y": 148.002,
+    "z": 5410.563,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 173",
+    "x": -3002.864,
+    "y": 154.427,
+    "z": 5411.312,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 174",
+    "x": -2940.286,
+    "y": 211.934,
+    "z": 5165.298,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 175",
+    "x": -3118.932,
+    "y": 264.43,
+    "z": 4886.425,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 176",
+    "x": -3182.312,
+    "y": 255.504,
+    "z": 4824.05,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 177",
+    "x": -3193.537,
+    "y": 261.582,
+    "z": 4770.411,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 178",
+    "x": -3081.087,
+    "y": 260.222,
+    "z": 4841.02,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 179",
+    "x": -3016.933,
+    "y": 322.206,
+    "z": 4857.269,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 180",
+    "x": -3052.581,
+    "y": 354.322,
+    "z": 4693.686,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 181",
+    "x": -3002.335,
+    "y": 319.025,
+    "z": 4634.071,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 182",
+    "x": -2998.892,
+    "y": 262.762,
+    "z": 4730.469,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 183",
+    "x": -2946.006,
+    "y": 299.6,
+    "z": 4743.547,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 184",
+    "x": -2939.893,
+    "y": 314.972,
+    "z": 4891.523,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 185",
+    "x": -2882.243,
+    "y": 268.416,
+    "z": 4850.796,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 186",
+    "x": -2751.01,
+    "y": 254.826,
+    "z": 4873.717,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 187",
+    "x": -2753.329,
+    "y": 211.191,
+    "z": 4617.888,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 188",
+    "x": -2839.226,
+    "y": 244.845,
+    "z": 4580.958,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 189",
+    "x": -2835.342,
+    "y": 22.688,
+    "z": 4498.676,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 190",
+    "x": -2812.125,
+    "y": 33.393,
+    "z": 4385.273,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 191",
+    "x": -2634.435,
+    "y": 98.123,
+    "z": 4618.697,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 192",
+    "x": -2500.632,
+    "y": 194.146,
+    "z": 4529.373,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 193",
+    "x": -2498.69,
+    "y": 196.202,
+    "z": 4553.062,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 194",
+    "x": -2504.016,
+    "y": 192.979,
+    "z": 4614.743,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 195",
+    "x": -2611.868,
+    "y": 214.579,
+    "z": 4752.422,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 196",
+    "x": -2497.292,
+    "y": 125.821,
+    "z": 4889.213,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 197",
+    "x": -2677.453,
+    "y": 142.514,
+    "z": 5029.272,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SmallEremites 198",
+    "x": -2535.129,
+    "y": 143.442,
+    "z": 5164.062,
+    "delay_ms": 0
+  }
+]

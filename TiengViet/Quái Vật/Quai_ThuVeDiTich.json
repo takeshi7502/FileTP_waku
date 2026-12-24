@@ -1,0 +1,1101 @@
+[
+  {
+    "name": "Quai ThuVeDiTich 1",
+    "x": -2195.774,
+    "y": 185.132,
+    "z": -4346.561,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 2",
+    "x": -2201.914,
+    "y": 189.287,
+    "z": -4328.115,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 3",
+    "x": -2211.018,
+    "y": 189.219,
+    "z": -4312.211,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 4",
+    "x": -2231.546,
+    "y": 189.215,
+    "z": -4316.875,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 5",
+    "x": -2199.109,
+    "y": 229.084,
+    "z": -4267.13,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 6",
+    "x": -2272.053,
+    "y": 226.648,
+    "z": -4275.915,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 7",
+    "x": -2276.505,
+    "y": 193.096,
+    "z": -4309.984,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 8",
+    "x": -2289.601,
+    "y": 233.585,
+    "z": -4312.484,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 9",
+    "x": -2308.943,
+    "y": 235.836,
+    "z": -4329.886,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 10",
+    "x": -2341.609,
+    "y": 233.689,
+    "z": -4324.058,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 11",
+    "x": -2324.133,
+    "y": 229.93,
+    "z": -4306.932,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 12",
+    "x": -2342.791,
+    "y": 228.076,
+    "z": -4206.941,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 13",
+    "x": -2313.863,
+    "y": 240.918,
+    "z": -4180.239,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 14",
+    "x": -2327.772,
+    "y": 238.722,
+    "z": -4171.875,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 15",
+    "x": -2340.506,
+    "y": 239.937,
+    "z": -4184.394,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 16",
+    "x": -4238.212,
+    "y": 201.782,
+    "z": -4097.166,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 17",
+    "x": -4649.695,
+    "y": 121.407,
+    "z": -4229.622,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 18",
+    "x": -4641.171,
+    "y": 162.26,
+    "z": -4262.021,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 19",
+    "x": -4640.526,
+    "y": 141.591,
+    "z": -4271.369,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 20",
+    "x": -4649.187,
+    "y": 151.76,
+    "z": -4279.131,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 21",
+    "x": -4668.366,
+    "y": 162.306,
+    "z": -4275.487,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 22",
+    "x": -4650.345,
+    "y": 201.517,
+    "z": -4314.496,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 23",
+    "x": -4666.845,
+    "y": 202.539,
+    "z": -4323.364,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 24",
+    "x": -4685.537,
+    "y": 202.206,
+    "z": -4323.801,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 25",
+    "x": -4686.113,
+    "y": 142.756,
+    "z": -4281.038,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 26",
+    "x": -4687.776,
+    "y": 165.333,
+    "z": -4265.614,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 27",
+    "x": -4746.429,
+    "y": 201.064,
+    "z": -4263.952,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 28",
+    "x": -4672.199,
+    "y": 201.311,
+    "z": -4186.407,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 29",
+    "x": -4655.943,
+    "y": 186.042,
+    "z": -4238.252,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 30",
+    "x": -4649.233,
+    "y": 185.615,
+    "z": -4249.244,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 31",
+    "x": -4479.458,
+    "y": 201.936,
+    "z": -4192.759,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 32",
+    "x": -4482.939,
+    "y": 202.862,
+    "z": -4178.142,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 33",
+    "x": -4464.493,
+    "y": 201.356,
+    "z": -4174.496,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 34",
+    "x": -4471.853,
+    "y": 201.898,
+    "z": -4016.613,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 35",
+    "x": -4428.052,
+    "y": 165.475,
+    "z": -3776.283,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 36",
+    "x": -4318.33,
+    "y": 201.231,
+    "z": -3782.173,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 37",
+    "x": -4280.591,
+    "y": 201.42,
+    "z": -3793.702,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 38",
+    "x": -4255.654,
+    "y": 201.446,
+    "z": -3754.821,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 39",
+    "x": -4192.398,
+    "y": 199.571,
+    "z": -3838.517,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 40",
+    "x": -3422.87,
+    "y": 201.843,
+    "z": -3422.568,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 41",
+    "x": -3781.246,
+    "y": 262.997,
+    "z": -3056.282,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 42",
+    "x": -3879.67,
+    "y": 221.584,
+    "z": -3025.569,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 43",
+    "x": -6027.899,
+    "y": 207.047,
+    "z": -2884.777,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 44",
+    "x": -6055.524,
+    "y": 198.678,
+    "z": -2891.139,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 45",
+    "x": -6074.425,
+    "y": 209.965,
+    "z": -2882.966,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 46",
+    "x": -6086.533,
+    "y": 209.8,
+    "z": -2900.6,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 47",
+    "x": -6175.889,
+    "y": 220.494,
+    "z": -2926.33,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 48",
+    "x": -6079.849,
+    "y": 209.866,
+    "z": -2871.563,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 49",
+    "x": -6001.188,
+    "y": 164.69,
+    "z": -2799.22,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 50",
+    "x": -5990.816,
+    "y": 165.685,
+    "z": -2779.655,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 51",
+    "x": -6006.711,
+    "y": 155.537,
+    "z": -2736.567,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 52",
+    "x": -6097.818,
+    "y": 204.128,
+    "z": -2757.049,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 53",
+    "x": -6457.897,
+    "y": 245.98,
+    "z": -2552.434,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 54",
+    "x": -6447.976,
+    "y": 201.527,
+    "z": -2449.393,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 55",
+    "x": -6102.186,
+    "y": 201.38,
+    "z": -2637.215,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 56",
+    "x": -6092.03,
+    "y": 203.892,
+    "z": -2669.898,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 57",
+    "x": -6015.333,
+    "y": 201.343,
+    "z": -2645.76,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 58",
+    "x": -5956.065,
+    "y": 154.159,
+    "z": -2712.451,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 59",
+    "x": -5918.215,
+    "y": 166.49,
+    "z": -2656.775,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 60",
+    "x": -5909.013,
+    "y": 166.597,
+    "z": -2642.075,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 61",
+    "x": -5882.277,
+    "y": 202.871,
+    "z": -2522.708,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 62",
+    "x": -5886.75,
+    "y": 203.161,
+    "z": -2496.747,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 63",
+    "x": -5794.44,
+    "y": 211.013,
+    "z": -2579.23,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 64",
+    "x": -4181.024,
+    "y": 225.358,
+    "z": -2273.96,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 65",
+    "x": -4029.283,
+    "y": 264.952,
+    "z": -2220.201,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 66",
+    "x": -3887.448,
+    "y": 228.867,
+    "z": -2287.254,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 67",
+    "x": -3819.329,
+    "y": 250.777,
+    "z": -2342.084,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 68",
+    "x": -3749.909,
+    "y": 202.038,
+    "z": -1829.578,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 69",
+    "x": -3757.736,
+    "y": 205.306,
+    "z": -1823.522,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 70",
+    "x": -3476.663,
+    "y": 202.479,
+    "z": -798.947,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 71",
+    "x": -3552.139,
+    "y": 204.6,
+    "z": -683.672,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 72",
+    "x": -3589.245,
+    "y": 202.986,
+    "z": -555.546,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 73",
+    "x": -3712.383,
+    "y": 201.084,
+    "z": -341.761,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 74",
+    "x": -3805.803,
+    "y": 204.52,
+    "z": -464.925,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 75",
+    "x": -4091.026,
+    "y": 201.274,
+    "z": -1093.21,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 76",
+    "x": -3806.57,
+    "y": 201.604,
+    "z": -1318.612,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 77",
+    "x": -3643.193,
+    "y": 122.115,
+    "z": -938.854,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 78",
+    "x": -3651.028,
+    "y": 201.226,
+    "z": -1011.592,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 79",
+    "x": -3694.512,
+    "y": 201.294,
+    "z": -1060.224,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 80",
+    "x": -3647.93,
+    "y": 201.386,
+    "z": -1113.799,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 81",
+    "x": -3592.075,
+    "y": 201.075,
+    "z": -1204.536,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 82",
+    "x": -3557.312,
+    "y": 208.602,
+    "z": -1183.701,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 83",
+    "x": -3569.823,
+    "y": 177.412,
+    "z": -1135.518,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 84",
+    "x": -3544.399,
+    "y": 201.926,
+    "z": -1136.608,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 85",
+    "x": -3497.679,
+    "y": 201.101,
+    "z": -1116.622,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 86",
+    "x": -3500.072,
+    "y": 201.311,
+    "z": -1133.061,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 87",
+    "x": -3490.518,
+    "y": 201.138,
+    "z": -1154.343,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 88",
+    "x": -1361.72,
+    "y": 272.95,
+    "z": 1926.377,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 89",
+    "x": -1340.076,
+    "y": 273.893,
+    "z": 1921.068,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 90",
+    "x": -1345.905,
+    "y": 275.029,
+    "z": 1948.015,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 91",
+    "x": -1286.312,
+    "y": 283.201,
+    "z": 2185.91,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 92",
+    "x": -1506.222,
+    "y": 344.053,
+    "z": 2254.455,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 93",
+    "x": -1554.482,
+    "y": 235.254,
+    "z": 2330.632,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 94",
+    "x": -1521.465,
+    "y": 240.311,
+    "z": 2307.642,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 95",
+    "x": -1544.885,
+    "y": 252.577,
+    "z": 2378.945,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 96",
+    "x": -1260.611,
+    "y": 179.885,
+    "z": 2404.953,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 97",
+    "x": -1419.938,
+    "y": 202.611,
+    "z": 2514.935,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 98",
+    "x": -1571.137,
+    "y": 220.909,
+    "z": 2433.055,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 99",
+    "x": -1647.471,
+    "y": 206.306,
+    "z": 2535.031,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 100",
+    "x": -1590.732,
+    "y": 203.201,
+    "z": 2725.674,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 101",
+    "x": -1359.12,
+    "y": 275.395,
+    "z": 2780.033,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 102",
+    "x": -1356.154,
+    "y": 276.429,
+    "z": 2795.603,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 103",
+    "x": -1301.658,
+    "y": 280.987,
+    "z": 2851.056,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 104",
+    "x": -1312.247,
+    "y": 276.778,
+    "z": 2861.412,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 105",
+    "x": -1294.7,
+    "y": 277.467,
+    "z": 2880.922,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 106",
+    "x": -1292.838,
+    "y": 281.617,
+    "z": 2859.269,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 107",
+    "x": -1259.85,
+    "y": 143.584,
+    "z": 2753.514,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 108",
+    "x": -1246.633,
+    "y": 143.585,
+    "z": 2744.04,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 109",
+    "x": -1250.429,
+    "y": 143.586,
+    "z": 2767.004,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 110",
+    "x": -1237.005,
+    "y": 143.585,
+    "z": 2757.459,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 111",
+    "x": -1158.67,
+    "y": 151.985,
+    "z": 2234.279,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 112",
+    "x": -1042.323,
+    "y": 177.376,
+    "z": 2188.893,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 113",
+    "x": -1041.58,
+    "y": 177.977,
+    "z": 2172.341,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 114",
+    "x": -668.167,
+    "y": 103.8,
+    "z": 2285.894,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 115",
+    "x": -655.59,
+    "y": 215.344,
+    "z": 2987.899,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 116",
+    "x": -647.122,
+    "y": 218.211,
+    "z": 3005.792,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 117",
+    "x": -687.206,
+    "y": 217.225,
+    "z": 3002.662,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 118",
+    "x": -866.652,
+    "y": 20.39,
+    "z": 3224.502,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 119",
+    "x": -835.713,
+    "y": 32.147,
+    "z": 3330.665,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 120",
+    "x": -1290.027,
+    "y": 185.388,
+    "z": 3301.815,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 121",
+    "x": -1297.001,
+    "y": 189.133,
+    "z": 3279.131,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 122",
+    "x": -1301.772,
+    "y": 186.463,
+    "z": 3307.741,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 123",
+    "x": -1292.982,
+    "y": 178.399,
+    "z": 3333.4,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 124",
+    "x": -1503.209,
+    "y": 222.228,
+    "z": 3115.47,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 125",
+    "x": -1513.347,
+    "y": 215.164,
+    "z": 3147.292,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 126",
+    "x": -1572.17,
+    "y": 257.349,
+    "z": 3099.442,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 127",
+    "x": -1635.926,
+    "y": 196.511,
+    "z": 3480.632,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 128",
+    "x": -1653.765,
+    "y": 201.357,
+    "z": 3485.004,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 129",
+    "x": -1849.738,
+    "y": 93.296,
+    "z": 3451.924,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 130",
+    "x": -2448.543,
+    "y": 337.6,
+    "z": 3939.754,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 131",
+    "x": -1762.958,
+    "y": 346.548,
+    "z": 3619.918,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 132",
+    "x": -1809.714,
+    "y": 314.939,
+    "z": 3697.391,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 133",
+    "x": -1755.94,
+    "y": 306.8,
+    "z": 3652.767,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 134",
+    "x": -1675.541,
+    "y": 309.352,
+    "z": 3648.866,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 135",
+    "x": -901.846,
+    "y": 270.048,
+    "z": 3292.992,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 136",
+    "x": -893.968,
+    "y": 314.381,
+    "z": 3318.356,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 137",
+    "x": -820.526,
+    "y": 138.921,
+    "z": 3367.695,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 138",
+    "x": -819.804,
+    "y": 137.512,
+    "z": 3389.365,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 139",
+    "x": -791.767,
+    "y": 105.047,
+    "z": 3408.938,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 140",
+    "x": -769.529,
+    "y": 104.257,
+    "z": 3373.837,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 141",
+    "x": -581.58,
+    "y": 165.926,
+    "z": 3350.323,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 142",
+    "x": -628.819,
+    "y": 124.89,
+    "z": 3888.805,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 143",
+    "x": -1211.805,
+    "y": 73.221,
+    "z": 5157.689,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 144",
+    "x": -370.872,
+    "y": 118.372,
+    "z": 5905.826,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 145",
+    "x": -366.526,
+    "y": 100.363,
+    "z": 5847.347,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 146",
+    "x": -352.336,
+    "y": 107.403,
+    "z": 5844.63,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 147",
+    "x": -321.889,
+    "y": 159.239,
+    "z": 4423.525,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 148",
+    "x": -270.662,
+    "y": 105.096,
+    "z": 3940.288,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 149",
+    "x": 179.063,
+    "y": 106.646,
+    "z": 2894.809,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 150",
+    "x": 221.202,
+    "y": 106.416,
+    "z": 2832.547,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 151",
+    "x": 206.65,
+    "y": 106.338,
+    "z": 2837.613,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 152",
+    "x": 128.683,
+    "y": 104.067,
+    "z": 2834.176,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 153",
+    "x": -87.917,
+    "y": 276.64,
+    "z": 2817.836,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 154",
+    "x": -72.582,
+    "y": 281.4,
+    "z": 2789.536,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 155",
+    "x": -64.089,
+    "y": 246.162,
+    "z": 2339.606,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 156",
+    "x": 2646.592,
+    "y": 261.028,
+    "z": -365.002,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai ThuVeDiTich 157",
+    "x": 2656.793,
+    "y": 263.569,
+    "z": -380.363,
+    "delay_ms": 0
+  }
+]

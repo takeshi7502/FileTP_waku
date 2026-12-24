@@ -1,0 +1,100 @@
+[
+  {
+    "name": "TP UndergroundMines 1",
+    "x": 1017.56,
+    "y": 1086.44,
+    "z": 899.68,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP UndergroundMines 2",
+    "x": 1055.417,
+    "y": 960.656,
+    "z": 660.968,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP UndergroundMines 3",
+    "x": 765.515,
+    "y": 962.501,
+    "z": 892.996,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP UndergroundMines 4",
+    "x": 976.1387,
+    "y": 796.0706,
+    "z": 330.5787,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP UndergroundMines 5",
+    "x": 758.473,
+    "y": 759.9377,
+    "z": 277.5439,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP UndergroundMines 6",
+    "x": 951.7387,
+    "y": 950.4684,
+    "z": 543.2955999999999,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP UndergroundMines 7",
+    "x": 500.6311,
+    "y": 706.9879,
+    "z": 301.0886,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP UndergroundMines 8",
+    "x": 178.542,
+    "y": 306.915,
+    "z": 354.108,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP UndergroundMines 9",
+    "x": 703.5699999999999,
+    "y": 395.2707,
+    "z": 658.39,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP UndergroundMines 10",
+    "x": 211.86200000000002,
+    "y": 457.402,
+    "z": 591.9549999999999,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP UndergroundMines 11",
+    "x": 397.32800000000003,
+    "y": 418.426,
+    "z": 392.761,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP UndergroundMines 12",
+    "x": 338.696,
+    "y": 179.2602,
+    "z": 806.756,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP UndergroundMines 13",
+    "x": 508.062,
+    "y": 97.203,
+    "z": 1206.088,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP UndergroundMines 14",
+    "x": 302.97200000000004,
+    "y": 155.094,
+    "z": 1320.482,
+    "delay_ms": 0
+  }
+]

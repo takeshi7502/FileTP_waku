@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Quai SlimeLonEnkanomiya 1",
+    "x": -593.745,
+    "y": 186.08,
+    "z": 537.765,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SlimeLonEnkanomiya 2",
+    "x": -478.192,
+    "y": 205.752,
+    "z": 1439.137,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SlimeLonEnkanomiya 3",
+    "x": -439.076,
+    "y": 190.8,
+    "z": 1518.235,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SlimeLonEnkanomiya 4",
+    "x": -95.682,
+    "y": 197.6,
+    "z": 1504.954,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SlimeLonEnkanomiya 5",
+    "x": 87.513,
+    "y": 200.438,
+    "z": 1321.41,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SlimeLonEnkanomiya 6",
+    "x": 753.968,
+    "y": 220.732,
+    "z": 519.903,
+    "delay_ms": 0
+  }
+]

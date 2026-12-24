@@ -1,0 +1,170 @@
+[
+  {
+    "name": "Mob RuinGuardEnkanomiya 1",
+    "x": 240.44,
+    "y": 207.533,
+    "z": -336.766,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 2",
+    "x": -253.983,
+    "y": 204.851,
+    "z": 122.932,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 3",
+    "x": -275.259,
+    "y": 207.328,
+    "z": 124.412,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 4",
+    "x": -261.443,
+    "y": 208.921,
+    "z": 131.959,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 5",
+    "x": -120.7,
+    "y": 164.968,
+    "z": 221.081,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 6",
+    "x": -189.123,
+    "y": 221.593,
+    "z": 214.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 7",
+    "x": -137.062,
+    "y": 228.797,
+    "z": 267.076,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 8",
+    "x": -146.818,
+    "y": 193.364,
+    "z": 361.094,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 9",
+    "x": -161.016,
+    "y": 205.808,
+    "z": 421.357,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 10",
+    "x": -138.088,
+    "y": 244.386,
+    "z": 362.738,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 11",
+    "x": 304.827,
+    "y": 326.345,
+    "z": 325.24,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 12",
+    "x": 194.277,
+    "y": 289.925,
+    "z": 358.422,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 13",
+    "x": 244.242,
+    "y": 277.115,
+    "z": 393.494,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 14",
+    "x": 544.353,
+    "y": 204.4,
+    "z": 617.481,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 15",
+    "x": 500.032,
+    "y": 190.1,
+    "z": 761.635,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 16",
+    "x": 474.922,
+    "y": 190.381,
+    "z": 757.102,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 17",
+    "x": 466.622,
+    "y": 196.537,
+    "z": 822.056,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 18",
+    "x": 437.057,
+    "y": 135.419,
+    "z": 1001.849,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 19",
+    "x": 322.211,
+    "y": 157.798,
+    "z": 977.938,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 20",
+    "x": 113.585,
+    "y": 206.373,
+    "z": 1220.128,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 21",
+    "x": 112.36,
+    "y": 202.991,
+    "z": 1241.666,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 22",
+    "x": -12.788,
+    "y": 217.58,
+    "z": 1393.359,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 23",
+    "x": -12.272,
+    "y": 197.778,
+    "z": 1452.61,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob RuinGuardEnkanomiya 24",
+    "x": -158.798,
+    "y": 197.149,
+    "z": 1457.769,
+    "delay_ms": 0
+  }
+]

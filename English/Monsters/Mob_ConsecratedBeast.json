@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Mob ConsecratedBeast 1",
+    "x": -1883.686,
+    "y": 49.077,
+    "z": 5530.566,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ConsecratedBeast 2",
+    "x": -1166.178,
+    "y": 98.508,
+    "z": 5053.284,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ConsecratedBeast 3",
+    "x": -997.843,
+    "y": -152.277,
+    "z": 5001.479,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ConsecratedBeast 4",
+    "x": -845.97,
+    "y": -148.894,
+    "z": 4947.54,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ConsecratedBeast 5",
+    "x": -791.375,
+    "y": -267.7,
+    "z": 6024.937,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ConsecratedBeast 6",
+    "x": -113.837,
+    "y": 281.95,
+    "z": 5771.651,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ConsecratedBeast 7",
+    "x": -191.206,
+    "y": -39.502,
+    "z": 4799.218,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ConsecratedBeast 8",
+    "x": -106.089,
+    "y": 331.074,
+    "z": 4250.517,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ConsecratedBeast 9",
+    "x": -248.314,
+    "y": 231.627,
+    "z": 4368.743,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ConsecratedBeast 10",
+    "x": -642.865,
+    "y": 165.082,
+    "z": 4202.729,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ConsecratedBeast 11",
+    "x": -761.212,
+    "y": -126.014,
+    "z": 4440.078,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ConsecratedBeast 12",
+    "x": -801.881,
+    "y": -86.844,
+    "z": 4469.094,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ConsecratedBeast 13",
+    "x": -836.941,
+    "y": -12.501,
+    "z": 4698.501,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob ConsecratedBeast 14",
+    "x": -1086.26,
+    "y": 29.257,
+    "z": 4456.431,
+    "delay_ms": 0
+  }
+]

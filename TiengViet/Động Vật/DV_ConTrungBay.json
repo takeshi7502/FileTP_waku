@@ -1,0 +1,128 @@
+[
+  {
+    "name": "DV ConTrungBay 1",
+    "x": -109.233,
+    "y": 264.014,
+    "z": 4315.225,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ConTrungBay 2",
+    "x": -685.444,
+    "y": -122.915,
+    "z": 4448.688,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ConTrungBay 3",
+    "x": -769.258,
+    "y": -125.143,
+    "z": 4451.072,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ConTrungBay 4",
+    "x": -711.463,
+    "y": -122.713,
+    "z": 4463.613,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ConTrungBay 5",
+    "x": -692.282,
+    "y": -122.723,
+    "z": 4468.667,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ConTrungBay 6",
+    "x": -924.64,
+    "y": 54.704,
+    "z": 4679.923,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ConTrungBay 7",
+    "x": -379.286,
+    "y": -212.076,
+    "z": 5406.911,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ConTrungBay 8",
+    "x": -290.726,
+    "y": -152.967,
+    "z": 5474.57,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ConTrungBay 9",
+    "x": -333.162,
+    "y": -31.219,
+    "z": 5532.085,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ConTrungBay 10",
+    "x": -382.293,
+    "y": 112.214,
+    "z": 5755.625,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ConTrungBay 11",
+    "x": -775.719,
+    "y": -216.392,
+    "z": 5854.129,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ConTrungBay 12",
+    "x": -823.421,
+    "y": -240.692,
+    "z": 5839.661,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ConTrungBay 13",
+    "x": -905.984,
+    "y": -132.057,
+    "z": 4893.73,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ConTrungBay 14",
+    "x": -990.526,
+    "y": -139.617,
+    "z": 4932.309,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ConTrungBay 15",
+    "x": -1439.998,
+    "y": 62.545,
+    "z": 5121.691,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ConTrungBay 16",
+    "x": -1229.826,
+    "y": -25.18,
+    "z": 5447.414,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ConTrungBay 17",
+    "x": -1408.937,
+    "y": -28.929,
+    "z": 5544.134,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ConTrungBay 18",
+    "x": -1540.917,
+    "y": 30.778,
+    "z": 5566.576,
+    "delay_ms": 0
+  }
+]

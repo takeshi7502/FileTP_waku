@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Snez FrostPeakTeleportWaypoint 1",
+    "x": 8323.339,
+    "y": 370.047,
+    "z": 6654.486,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakTeleportWaypoint 2",
+    "x": 8522.295,
+    "y": 324.797,
+    "z": 6798.992,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakTeleportWaypoint 3",
+    "x": 8726.996,
+    "y": 247.254,
+    "z": 6941.67,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakTeleportWaypoint 4",
+    "x": 8387.606,
+    "y": 312.133,
+    "z": 6893.043,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakTeleportWaypoint 5",
+    "x": 8138.592,
+    "y": 467.47,
+    "z": 6720.117,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakTeleportWaypoint 6",
+    "x": 7767.248,
+    "y": 200.32,
+    "z": 6646.253,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakTeleportWaypoint 7",
+    "x": 7965.021,
+    "y": 1184.256,
+    "z": 6232.669,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakTeleportWaypoint 8",
+    "x": 8186.622,
+    "y": 651.316,
+    "z": 6106.311,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakTeleportWaypoint 9",
+    "x": 8255.481,
+    "y": 505.594,
+    "z": 6115.79,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakTeleportWaypoint 10",
+    "x": 8236.015,
+    "y": 511.433,
+    "z": 6177.079,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakTeleportWaypoint 11",
+    "x": 8242.903,
+    "y": 531.152,
+    "z": 6214.102,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakTeleportWaypoint 12",
+    "x": 8323.17,
+    "y": 525.147,
+    "z": 6220.138,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakTeleportWaypoint 13",
+    "x": 8339.649,
+    "y": 487.569,
+    "z": 6252.813,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakTeleportWaypoint 14",
+    "x": 8379.867,
+    "y": 496.772,
+    "z": 6326.046,
+    "delay_ms": 0
+  },
+  {
+    "name": "Snez FrostPeakTeleportWaypoint 15",
+    "x": 8670.741,
+    "y": 245.455,
+    "z": 6083.417,
+    "delay_ms": 0
+  }
+]

@@ -1,0 +1,3943 @@
+[
+  {
+    "name": "NL QuaMamXoi 1",
+    "x": 354.766,
+    "y": 313.748,
+    "z": 1861.573,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 2",
+    "x": 248.516,
+    "y": 324.364,
+    "z": 1856.726,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 3",
+    "x": 199.006,
+    "y": 383.649,
+    "z": 1952.886,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 4",
+    "x": 96.069,
+    "y": 378.974,
+    "z": 2147.447,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 5",
+    "x": 38.651,
+    "y": 383.707,
+    "z": 2141.399,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 6",
+    "x": -34.882,
+    "y": 348.924,
+    "z": 2159.109,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 7",
+    "x": -208.724,
+    "y": 302.448,
+    "z": 1960.22,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 8",
+    "x": -462.068,
+    "y": 299.567,
+    "z": 1998.814,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 9",
+    "x": -545.858,
+    "y": 272.239,
+    "z": 1902.174,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 10",
+    "x": -448.062,
+    "y": 236.244,
+    "z": 1818.959,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 11",
+    "x": -483.414,
+    "y": 187.554,
+    "z": 1753.294,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 12",
+    "x": -536.527,
+    "y": 187.684,
+    "z": 1737.389,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 13",
+    "x": -348.05,
+    "y": 255.698,
+    "z": 1736.811,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 14",
+    "x": -140.435,
+    "y": 309.268,
+    "z": 1747.507,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 15",
+    "x": -19.917,
+    "y": 290.932,
+    "z": 1791.218,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 16",
+    "x": 57.317,
+    "y": 291.142,
+    "z": 1765.794,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 17",
+    "x": 114.478,
+    "y": 258.696,
+    "z": 1617.327,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 18",
+    "x": 267.075,
+    "y": 239.192,
+    "z": 1619.691,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 19",
+    "x": 275.459,
+    "y": 198.346,
+    "z": 1318.9,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 20",
+    "x": -55.761,
+    "y": 280.654,
+    "z": 1442.367,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 21",
+    "x": -331.852,
+    "y": 317.36,
+    "z": 1556.482,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 22",
+    "x": -443.364,
+    "y": 291.185,
+    "z": 1594.959,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 23",
+    "x": -440.821,
+    "y": 284.464,
+    "z": 1619.207,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 24",
+    "x": -322.881,
+    "y": 316.628,
+    "z": 1645.207,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 25",
+    "x": -242.075,
+    "y": 345.598,
+    "z": 1581.1,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 26",
+    "x": -220.351,
+    "y": 327.127,
+    "z": 1535.862,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 27",
+    "x": -240.581,
+    "y": 299.793,
+    "z": 1453.11,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 28",
+    "x": -277.601,
+    "y": 293.949,
+    "z": 1346.98,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 29",
+    "x": -323.936,
+    "y": 321.663,
+    "z": 1382.748,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 30",
+    "x": -500.239,
+    "y": 304.78,
+    "z": 1401.937,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 31",
+    "x": -400.541,
+    "y": 187.709,
+    "z": 1197.241,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 32",
+    "x": -470.411,
+    "y": 183.826,
+    "z": 1214.818,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 33",
+    "x": -565.128,
+    "y": 183.634,
+    "z": 1215.038,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 34",
+    "x": -645.627,
+    "y": 212.033,
+    "z": 1248.815,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 35",
+    "x": -828.332,
+    "y": 158.106,
+    "z": 1290.507,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 36",
+    "x": -923.417,
+    "y": 157.264,
+    "z": 1344.748,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 37",
+    "x": -880.718,
+    "y": 256.735,
+    "z": 1487.36,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 38",
+    "x": -790.195,
+    "y": 194.821,
+    "z": 1571.714,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 39",
+    "x": -861.598,
+    "y": 160.43,
+    "z": 1654.807,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 40",
+    "x": -993.068,
+    "y": 237.589,
+    "z": 1733.594,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 41",
+    "x": -935.74,
+    "y": 218.822,
+    "z": 1916.697,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 42",
+    "x": -937.975,
+    "y": 209.987,
+    "z": 2333.096,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 43",
+    "x": -992.373,
+    "y": 236.082,
+    "z": 2363.687,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 44",
+    "x": -986.627,
+    "y": 231.206,
+    "z": 2410.613,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 45",
+    "x": -934.985,
+    "y": 209.211,
+    "z": 2564.727,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 46",
+    "x": -1056.757,
+    "y": 239.034,
+    "z": 2659.054,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 47",
+    "x": -1054.519,
+    "y": 235.8,
+    "z": 2549.999,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 48",
+    "x": -1102.509,
+    "y": 265.047,
+    "z": 2501.382,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 49",
+    "x": -1165.159,
+    "y": 247.683,
+    "z": 2566.361,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 50",
+    "x": -1264.735,
+    "y": 289.131,
+    "z": 2472.156,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 51",
+    "x": -1290.379,
+    "y": 261.728,
+    "z": 2494.161,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 52",
+    "x": -1335.106,
+    "y": 251.599,
+    "z": 2538.628,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 53",
+    "x": -1410.387,
+    "y": 275.843,
+    "z": 2567.521,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 54",
+    "x": -1538.374,
+    "y": 208.635,
+    "z": 2472.017,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 55",
+    "x": -1408.921,
+    "y": 207.316,
+    "z": 2665.75,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 56",
+    "x": -1297.239,
+    "y": 241.665,
+    "z": 2631.462,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 57",
+    "x": -1258.682,
+    "y": 202.701,
+    "z": 2660.441,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 58",
+    "x": -1400.891,
+    "y": 221.09,
+    "z": 2748.071,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 59",
+    "x": -1348.947,
+    "y": 297.73,
+    "z": 2904.913,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 60",
+    "x": -1640.362,
+    "y": 221.157,
+    "z": 2733.214,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 61",
+    "x": -1688.041,
+    "y": 238.081,
+    "z": 2692.156,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 62",
+    "x": -1789.976,
+    "y": 301.724,
+    "z": 2782.618,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 63",
+    "x": -1823.007,
+    "y": 187.597,
+    "z": 3030.459,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 64",
+    "x": -1807.263,
+    "y": 188.052,
+    "z": 3037.416,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 65",
+    "x": -1556.688,
+    "y": 247.932,
+    "z": 2962.336,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 66",
+    "x": -1478.359,
+    "y": 242.197,
+    "z": 2924.963,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 67",
+    "x": -1331.571,
+    "y": 260.072,
+    "z": 2949.644,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 68",
+    "x": -1328.479,
+    "y": 243.809,
+    "z": 2999.868,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 69",
+    "x": -875.424,
+    "y": 211.477,
+    "z": 2975.067,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 70",
+    "x": -618.991,
+    "y": 227.031,
+    "z": 2906.488,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 71",
+    "x": -125.966,
+    "y": 242.922,
+    "z": 2742.847,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 72",
+    "x": -16.203,
+    "y": 205.407,
+    "z": 2598.648,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 73",
+    "x": 25.48,
+    "y": 164.879,
+    "z": 2591.258,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 74",
+    "x": 91.351,
+    "y": 232.72,
+    "z": 2512.228,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 75",
+    "x": 99.877,
+    "y": 248.015,
+    "z": 2485.227,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 76",
+    "x": 46.069,
+    "y": 246.153,
+    "z": 2416.268,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 77",
+    "x": -447.305,
+    "y": 244.032,
+    "z": 2615.772,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 78",
+    "x": -243.698,
+    "y": 195.96,
+    "z": 2484.875,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 79",
+    "x": -309.051,
+    "y": 149.073,
+    "z": 2421.767,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 80",
+    "x": -531.614,
+    "y": 219.52,
+    "z": 2339.785,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 81",
+    "x": -777.392,
+    "y": 243.985,
+    "z": 2031.88,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 82",
+    "x": -618.719,
+    "y": 269.213,
+    "z": 2052.206,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 83",
+    "x": -638.666,
+    "y": 236.203,
+    "z": 1982.195,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 84",
+    "x": -638.404,
+    "y": 144.932,
+    "z": 1872.078,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 85",
+    "x": -714.353,
+    "y": 124.505,
+    "z": 2009.121,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 86",
+    "x": -848.154,
+    "y": 228.886,
+    "z": 1900.273,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 87",
+    "x": -879.494,
+    "y": 189.42,
+    "z": 1747.229,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 88",
+    "x": -886.356,
+    "y": 160.803,
+    "z": 1707.147,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 89",
+    "x": -844.708,
+    "y": 122.95,
+    "z": 1718.583,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 90",
+    "x": -661.02,
+    "y": 157.844,
+    "z": 1669.521,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 91",
+    "x": -570.245,
+    "y": 180.186,
+    "z": 1637.092,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 92",
+    "x": -628.839,
+    "y": 155.577,
+    "z": 1607.644,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 93",
+    "x": -717.338,
+    "y": 159.824,
+    "z": 1576.211,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 94",
+    "x": -714.354,
+    "y": 185.928,
+    "z": 1521.32,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 95",
+    "x": -572.501,
+    "y": 205.63,
+    "z": 1511.499,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 96",
+    "x": -742.285,
+    "y": 205.649,
+    "z": 1153.225,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 97",
+    "x": -732.448,
+    "y": 206.724,
+    "z": 1141.686,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 98",
+    "x": -840.41,
+    "y": 176.166,
+    "z": 1068.429,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 99",
+    "x": -845.693,
+    "y": 204.159,
+    "z": 1030.437,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 100",
+    "x": -875.227,
+    "y": 211.261,
+    "z": 1013.951,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 101",
+    "x": -911.702,
+    "y": 182.784,
+    "z": 935.792,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 102",
+    "x": -865.574,
+    "y": 212.859,
+    "z": 969.851,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 103",
+    "x": -665.615,
+    "y": 222.532,
+    "z": 981.041,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 104",
+    "x": -567.936,
+    "y": 239.973,
+    "z": 909.58,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 105",
+    "x": -608.586,
+    "y": 314.062,
+    "z": 813.444,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 106",
+    "x": -511.251,
+    "y": 282.378,
+    "z": 689.698,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 107",
+    "x": -450.078,
+    "y": 338.943,
+    "z": 540.239,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 108",
+    "x": -525.286,
+    "y": 395.755,
+    "z": 627.474,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 109",
+    "x": -583.155,
+    "y": 344.042,
+    "z": 616.64,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 110",
+    "x": -605.793,
+    "y": 316.485,
+    "z": 628.816,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 111",
+    "x": -660.525,
+    "y": 304.843,
+    "z": 634.744,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 112",
+    "x": -843.925,
+    "y": 211.975,
+    "z": 682.075,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 113",
+    "x": -827.663,
+    "y": 174.483,
+    "z": 872.447,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 114",
+    "x": -681.397,
+    "y": 218.777,
+    "z": 840.581,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 115",
+    "x": -721.888,
+    "y": 202.543,
+    "z": 802.715,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 116",
+    "x": -723.285,
+    "y": 171.254,
+    "z": 868.164,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 117",
+    "x": -717.676,
+    "y": 166.671,
+    "z": 1059.176,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 118",
+    "x": -650.298,
+    "y": 186.981,
+    "z": 1049.293,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 119",
+    "x": -488.423,
+    "y": 187.2,
+    "z": 1078.142,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 120",
+    "x": -360.89,
+    "y": 233.191,
+    "z": 1116.319,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 121",
+    "x": -335.145,
+    "y": 275.685,
+    "z": 1026.41,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 122",
+    "x": -285.581,
+    "y": 246.728,
+    "z": 1024.9,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 123",
+    "x": -285.791,
+    "y": 212.314,
+    "z": 1125.974,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 124",
+    "x": -198.764,
+    "y": 202.915,
+    "z": 1114.528,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 125",
+    "x": -186.829,
+    "y": 218.395,
+    "z": 1084.017,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 126",
+    "x": -115.232,
+    "y": 189.125,
+    "z": 973.036,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 127",
+    "x": -86.563,
+    "y": 201.068,
+    "z": 949.808,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 128",
+    "x": -112.05,
+    "y": 229.427,
+    "z": 1053.687,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 129",
+    "x": 18.969,
+    "y": 241.818,
+    "z": 1149.368,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 130",
+    "x": 19.26,
+    "y": 204.787,
+    "z": 1255.718,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 131",
+    "x": 36.877,
+    "y": 198.967,
+    "z": 1266.457,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 132",
+    "x": 59.347,
+    "y": 211.319,
+    "z": 1222.011,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 133",
+    "x": 170.293,
+    "y": 210.538,
+    "z": 1193.428,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 134",
+    "x": 312.97,
+    "y": 237.719,
+    "z": 1083.866,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 135",
+    "x": 221.626,
+    "y": 235.192,
+    "z": 929.092,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 136",
+    "x": 231.136,
+    "y": 237.775,
+    "z": 847.868,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 137",
+    "x": 88.251,
+    "y": 261.571,
+    "z": 1000.607,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 138",
+    "x": 18.986,
+    "y": 249.372,
+    "z": 833.941,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 139",
+    "x": -144.808,
+    "y": 199.219,
+    "z": 816.321,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 140",
+    "x": -207.697,
+    "y": 184.278,
+    "z": 855.701,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 141",
+    "x": -286.978,
+    "y": 187.087,
+    "z": 889.11,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 142",
+    "x": -334.914,
+    "y": 230.796,
+    "z": 912.34,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 143",
+    "x": -354.866,
+    "y": 206.986,
+    "z": 846.002,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 144",
+    "x": -357.524,
+    "y": 224.919,
+    "z": 814.391,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 145",
+    "x": -449.312,
+    "y": 208.159,
+    "z": 883.589,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 146",
+    "x": -433.277,
+    "y": 235.027,
+    "z": 770.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 147",
+    "x": -360.013,
+    "y": 241.704,
+    "z": 770.239,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 148",
+    "x": -242.617,
+    "y": 221.293,
+    "z": 748.292,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 149",
+    "x": -261.35,
+    "y": 266.487,
+    "z": 720.109,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 150",
+    "x": -323.26,
+    "y": 351.515,
+    "z": 578.206,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 151",
+    "x": -287.99,
+    "y": 367.61,
+    "z": 507.398,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 152",
+    "x": -220.775,
+    "y": 404.854,
+    "z": 523.421,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 153",
+    "x": -215.959,
+    "y": 375.548,
+    "z": 397.99,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 154",
+    "x": -121.178,
+    "y": 287.536,
+    "z": 293.117,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 155",
+    "x": -87.235,
+    "y": 278.745,
+    "z": 243.029,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 156",
+    "x": -21.179,
+    "y": 280.034,
+    "z": 230.871,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 157",
+    "x": 257.645,
+    "y": 237.288,
+    "z": 507.882,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 158",
+    "x": 4.64,
+    "y": 210.826,
+    "z": 550.233,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 159",
+    "x": 82.247,
+    "y": 257.837,
+    "z": 326.286,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 160",
+    "x": 125.252,
+    "y": 253.474,
+    "z": 211.17,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 161",
+    "x": 130.279,
+    "y": 247.639,
+    "z": 178.177,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 162",
+    "x": 82.633,
+    "y": 252.746,
+    "z": 131.767,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 163",
+    "x": 6.514,
+    "y": 270.616,
+    "z": 57.702,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 164",
+    "x": -114.588,
+    "y": 254.117,
+    "z": -41.941,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 165",
+    "x": -325.852,
+    "y": 204.59,
+    "z": -733.605,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 166",
+    "x": -295.869,
+    "y": 245.444,
+    "z": -955.553,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 167",
+    "x": -151.925,
+    "y": 202.796,
+    "z": -541.025,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 168",
+    "x": 239.378,
+    "y": 205.933,
+    "z": 24.909,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 169",
+    "x": 173.543,
+    "y": 235.552,
+    "z": 149.892,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 170",
+    "x": 231.192,
+    "y": 229.696,
+    "z": 212.801,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 171",
+    "x": 325.824,
+    "y": 220.321,
+    "z": 174.159,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 172",
+    "x": 381.054,
+    "y": 203.186,
+    "z": 125.033,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 173",
+    "x": 375.388,
+    "y": 216.301,
+    "z": 292.11,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 174",
+    "x": 379.769,
+    "y": 216.083,
+    "z": 338.911,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 175",
+    "x": 436.627,
+    "y": 212.252,
+    "z": 331.654,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 176",
+    "x": 552.619,
+    "y": 204.292,
+    "z": 150.124,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 177",
+    "x": 663.225,
+    "y": 203.423,
+    "z": -5.548,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 178",
+    "x": 682.228,
+    "y": 204.862,
+    "z": 150.214,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 179",
+    "x": 682.302,
+    "y": 204.996,
+    "z": 206.721,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 180",
+    "x": 746.454,
+    "y": 206.523,
+    "z": 262.589,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 181",
+    "x": 657.736,
+    "y": 203.847,
+    "z": 284.521,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 182",
+    "x": 546.143,
+    "y": 199.131,
+    "z": 209.651,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 183",
+    "x": 516.525,
+    "y": 197.763,
+    "z": 259.126,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 184",
+    "x": 463.515,
+    "y": 212.979,
+    "z": 381.161,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 185",
+    "x": 577.989,
+    "y": 207.279,
+    "z": 422.663,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 186",
+    "x": 511.768,
+    "y": 213.789,
+    "z": 446.467,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 187",
+    "x": 556.23,
+    "y": 203.536,
+    "z": 515.641,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 188",
+    "x": 482.656,
+    "y": 203.172,
+    "z": 526.359,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 189",
+    "x": 399.94,
+    "y": 211.782,
+    "z": 675.753,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 190",
+    "x": 625.134,
+    "y": 203.668,
+    "z": 525.634,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 191",
+    "x": 681.763,
+    "y": 212.336,
+    "z": 639.11,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 192",
+    "x": 738.259,
+    "y": 213.873,
+    "z": 649.357,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 193",
+    "x": 824.567,
+    "y": 212.738,
+    "z": 613.116,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 194",
+    "x": 891.08,
+    "y": 242.799,
+    "z": 736.739,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 195",
+    "x": 621.547,
+    "y": 213.141,
+    "z": 929.878,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 196",
+    "x": 709.794,
+    "y": 217.07,
+    "z": 894.017,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 197",
+    "x": 681.335,
+    "y": 247.167,
+    "z": 933.698,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 198",
+    "x": 655.231,
+    "y": 185.374,
+    "z": 1124.712,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 199",
+    "x": 719.996,
+    "y": 223.662,
+    "z": 1313.064,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 200",
+    "x": 1028.347,
+    "y": 302.474,
+    "z": 1294.877,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 201",
+    "x": 1156.943,
+    "y": 292.61,
+    "z": 1363.18,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 202",
+    "x": 1133.31,
+    "y": 224.294,
+    "z": 1007.367,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 203",
+    "x": 945.061,
+    "y": 231.066,
+    "z": 873.692,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 204",
+    "x": 1104.86,
+    "y": 227.896,
+    "z": 873.208,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 205",
+    "x": 1101.139,
+    "y": 206.668,
+    "z": 811.659,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 206",
+    "x": 1179.747,
+    "y": 211.335,
+    "z": 913.798,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 207",
+    "x": 1175.48,
+    "y": 215.671,
+    "z": 952.613,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 208",
+    "x": 1284.462,
+    "y": 248.337,
+    "z": 1156.885,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 209",
+    "x": 1350.703,
+    "y": 217.76,
+    "z": 1110.681,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 210",
+    "x": 1519.83,
+    "y": 232.571,
+    "z": 1254.304,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 211",
+    "x": 1557.591,
+    "y": 230.65,
+    "z": 1395.438,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 212",
+    "x": 1575.985,
+    "y": 207.988,
+    "z": 1162.937,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 213",
+    "x": 1605.834,
+    "y": 202.992,
+    "z": 1138.43,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 214",
+    "x": 1487.08,
+    "y": 203.76,
+    "z": 800.599,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 215",
+    "x": 1682.791,
+    "y": 231.084,
+    "z": 749.096,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 216",
+    "x": 1666.733,
+    "y": 214.751,
+    "z": 692.325,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 217",
+    "x": 1737.426,
+    "y": 235.201,
+    "z": 666.766,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 218",
+    "x": 1759.917,
+    "y": 233.087,
+    "z": 671.554,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 219",
+    "x": 1786.376,
+    "y": 224.566,
+    "z": 677.187,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 220",
+    "x": 1797.621,
+    "y": 225.352,
+    "z": 660.936,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 221",
+    "x": 1931.037,
+    "y": 227.589,
+    "z": 662.476,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 222",
+    "x": 1960.537,
+    "y": 245.422,
+    "z": 609.085,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 223",
+    "x": 1744.971,
+    "y": 249.128,
+    "z": 569.719,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 224",
+    "x": 1645.216,
+    "y": 287.574,
+    "z": 601.354,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 225",
+    "x": 1586.209,
+    "y": 320.665,
+    "z": 617.9,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 226",
+    "x": 1435.182,
+    "y": 208.54,
+    "z": 679.102,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 227",
+    "x": 1476.503,
+    "y": 224.209,
+    "z": 583.578,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 228",
+    "x": 1480.742,
+    "y": 221.038,
+    "z": 548.029,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 229",
+    "x": 1676.789,
+    "y": 287.343,
+    "z": 370.297,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 230",
+    "x": 1698.782,
+    "y": 284.056,
+    "z": 319.904,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 231",
+    "x": 1605.95,
+    "y": 289.375,
+    "z": 364.362,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 232",
+    "x": 1478.468,
+    "y": 202.697,
+    "z": 299.839,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 233",
+    "x": 1462.053,
+    "y": 202.65,
+    "z": 324.599,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 234",
+    "x": 1458.047,
+    "y": 202.573,
+    "z": 346.989,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 235",
+    "x": 1392.167,
+    "y": 203.894,
+    "z": 406.872,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 236",
+    "x": 1395.153,
+    "y": 211.986,
+    "z": 462.302,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 237",
+    "x": 1353.076,
+    "y": 204.296,
+    "z": 565.259,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 238",
+    "x": 1330.976,
+    "y": 207.059,
+    "z": 476.079,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 239",
+    "x": 1261.703,
+    "y": 202.593,
+    "z": 332.261,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 240",
+    "x": 1327.16,
+    "y": 202.455,
+    "z": 257.647,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 241",
+    "x": 1284.501,
+    "y": 202.983,
+    "z": 212.161,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 242",
+    "x": 1447.146,
+    "y": 230.873,
+    "z": 113.366,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 243",
+    "x": 1458.603,
+    "y": 233.541,
+    "z": 124.934,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 244",
+    "x": 1700.576,
+    "y": 212.068,
+    "z": 156.081,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 245",
+    "x": 1724.275,
+    "y": 208.309,
+    "z": 82.213,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 246",
+    "x": 1769.353,
+    "y": 204.725,
+    "z": 7.974,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 247",
+    "x": 2196.459,
+    "y": 212.002,
+    "z": -506.499,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 248",
+    "x": 2302.719,
+    "y": 256.351,
+    "z": -386.366,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 249",
+    "x": 2277.355,
+    "y": 272.828,
+    "z": -317.118,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 250",
+    "x": 2273.269,
+    "y": 271.711,
+    "z": -255.759,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 251",
+    "x": 2319.664,
+    "y": 283.782,
+    "z": -280.168,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 252",
+    "x": 2403.882,
+    "y": 293.149,
+    "z": -359.099,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 253",
+    "x": 2554.523,
+    "y": 206.438,
+    "z": -471.088,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 254",
+    "x": 2647.126,
+    "y": 214.127,
+    "z": -498.147,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 255",
+    "x": 2703.252,
+    "y": 243.768,
+    "z": -457.909,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 256",
+    "x": 2519.825,
+    "y": 259.168,
+    "z": -293.207,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 257",
+    "x": 2410.817,
+    "y": 297.02,
+    "z": -208.386,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 258",
+    "x": 2618.165,
+    "y": 214.077,
+    "z": 257.957,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 259",
+    "x": 2601.385,
+    "y": 208.687,
+    "z": 291.545,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 260",
+    "x": 2005.096,
+    "y": 210.442,
+    "z": -84.551,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 261",
+    "x": 1743.461,
+    "y": 268.899,
+    "z": -81.845,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 262",
+    "x": 1627.434,
+    "y": 268.466,
+    "z": -51.757,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 263",
+    "x": 1665.321,
+    "y": 227.622,
+    "z": 20.242,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 264",
+    "x": 1635.116,
+    "y": 256.184,
+    "z": 4.977,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 265",
+    "x": 1611.849,
+    "y": 267.275,
+    "z": -21.648,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 266",
+    "x": 1591.629,
+    "y": 263.153,
+    "z": -52.183,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 267",
+    "x": 1568.556,
+    "y": 251.367,
+    "z": -72.794,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 268",
+    "x": 1513.01,
+    "y": 272.048,
+    "z": -92.884,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 269",
+    "x": 1481.013,
+    "y": 253.237,
+    "z": -175.87,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 270",
+    "x": 1469.178,
+    "y": 211.605,
+    "z": 5.468,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 271",
+    "x": 1089.687,
+    "y": 208.124,
+    "z": -31.266,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 272",
+    "x": 983.76,
+    "y": 225.8,
+    "z": -54.453,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 273",
+    "x": 898.896,
+    "y": 213.825,
+    "z": -25.891,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 274",
+    "x": 871.566,
+    "y": 207.367,
+    "z": -15.458,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 275",
+    "x": 798.134,
+    "y": 264.993,
+    "z": -135.725,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 276",
+    "x": 748.795,
+    "y": 228.907,
+    "z": -207.899,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 277",
+    "x": 660.0,
+    "y": 264.985,
+    "z": -187.951,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 278",
+    "x": 579.089,
+    "y": 259.397,
+    "z": -108.691,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 279",
+    "x": 394.175,
+    "y": 204.493,
+    "z": -81.607,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 280",
+    "x": 553.872,
+    "y": 203.211,
+    "z": -202.767,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 281",
+    "x": 632.419,
+    "y": 310.503,
+    "z": -237.608,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 282",
+    "x": 644.924,
+    "y": 316.703,
+    "z": -280.05,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 283",
+    "x": 565.346,
+    "y": 213.639,
+    "z": -381.719,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 284",
+    "x": 580.458,
+    "y": 215.41,
+    "z": -424.993,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 285",
+    "x": 703.534,
+    "y": 267.603,
+    "z": -460.217,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 286",
+    "x": 793.222,
+    "y": 253.018,
+    "z": -299.215,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 287",
+    "x": 885.048,
+    "y": 278.845,
+    "z": -271.326,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 288",
+    "x": 880.268,
+    "y": 273.894,
+    "z": -201.645,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 289",
+    "x": 1136.869,
+    "y": 247.389,
+    "z": -314.589,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 290",
+    "x": 1509.046,
+    "y": 249.655,
+    "z": -223.607,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 291",
+    "x": 1594.922,
+    "y": 243.445,
+    "z": -111.22,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 292",
+    "x": 1629.256,
+    "y": 242.556,
+    "z": -168.874,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 293",
+    "x": 1676.277,
+    "y": 203.917,
+    "z": -347.412,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 294",
+    "x": 1659.515,
+    "y": 205.535,
+    "z": -419.647,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 295",
+    "x": 1605.394,
+    "y": 203.677,
+    "z": -428.438,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 296",
+    "x": 1869.925,
+    "y": 248.379,
+    "z": -517.159,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 297",
+    "x": 1915.428,
+    "y": 248.44,
+    "z": -621.83,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 298",
+    "x": 1977.361,
+    "y": 227.512,
+    "z": -674.841,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 299",
+    "x": 2060.373,
+    "y": 237.928,
+    "z": -623.788,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 300",
+    "x": 1936.395,
+    "y": 216.073,
+    "z": -619.241,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 301",
+    "x": 1797.599,
+    "y": 247.693,
+    "z": -603.011,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 302",
+    "x": 1711.635,
+    "y": 259.507,
+    "z": -728.399,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 303",
+    "x": 1738.398,
+    "y": 248.172,
+    "z": -715.826,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 304",
+    "x": 1757.604,
+    "y": 247.102,
+    "z": -761.869,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 305",
+    "x": 1812.425,
+    "y": 241.233,
+    "z": -758.183,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 306",
+    "x": 1880.709,
+    "y": 239.396,
+    "z": -768.049,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 307",
+    "x": 1849.804,
+    "y": 238.81,
+    "z": -886.19,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 308",
+    "x": 2015.594,
+    "y": 212.643,
+    "z": -943.424,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 309",
+    "x": 2125.161,
+    "y": 211.317,
+    "z": -1070.218,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 310",
+    "x": 1992.347,
+    "y": 196.235,
+    "z": -1196.628,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 311",
+    "x": 2079.207,
+    "y": 206.864,
+    "z": -1256.421,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 312",
+    "x": 2223.769,
+    "y": 205.641,
+    "z": -1086.148,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 313",
+    "x": 2287.103,
+    "y": 210.355,
+    "z": -1094.733,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 314",
+    "x": 2495.708,
+    "y": 205.76,
+    "z": -1187.786,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 315",
+    "x": 2542.392,
+    "y": 206.488,
+    "z": -1201.439,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 316",
+    "x": 2473.573,
+    "y": 215.294,
+    "z": -1283.81,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 317",
+    "x": 2306.897,
+    "y": 251.574,
+    "z": -1275.393,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 318",
+    "x": 2258.033,
+    "y": 239.436,
+    "z": -1228.485,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 319",
+    "x": 2238.508,
+    "y": 238.733,
+    "z": -1348.297,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 320",
+    "x": 2317.469,
+    "y": 248.625,
+    "z": -1360.798,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 321",
+    "x": 2266.391,
+    "y": 242.549,
+    "z": -1393.153,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 322",
+    "x": 2302.823,
+    "y": 275.993,
+    "z": -1603.363,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 323",
+    "x": 2371.012,
+    "y": 298.23,
+    "z": -1624.442,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 324",
+    "x": 2346.613,
+    "y": 279.777,
+    "z": -1557.037,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 325",
+    "x": 2384.816,
+    "y": 265.341,
+    "z": -1473.121,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 326",
+    "x": 2434.894,
+    "y": 269.635,
+    "z": -1508.061,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 327",
+    "x": 2513.698,
+    "y": 223.033,
+    "z": -1409.009,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 328",
+    "x": 2518.751,
+    "y": 214.891,
+    "z": -1363.681,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 329",
+    "x": 2608.194,
+    "y": 220.168,
+    "z": -1473.559,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 330",
+    "x": 2652.372,
+    "y": 230.655,
+    "z": -1420.611,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 331",
+    "x": 2653.524,
+    "y": 250.02,
+    "z": -1259.247,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 332",
+    "x": 2778.768,
+    "y": 266.373,
+    "z": -1400.477,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 333",
+    "x": 2713.692,
+    "y": 276.398,
+    "z": -1541.47,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 334",
+    "x": 2732.873,
+    "y": 282.615,
+    "z": -1598.48,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 335",
+    "x": 2775.332,
+    "y": 294.444,
+    "z": -1596.919,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 336",
+    "x": 2897.392,
+    "y": 253.395,
+    "z": -1672.046,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 337",
+    "x": 2938.681,
+    "y": 226.056,
+    "z": -1740.768,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 338",
+    "x": 2899.639,
+    "y": 236.562,
+    "z": -1784.208,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 339",
+    "x": 2841.424,
+    "y": 264.508,
+    "z": -1875.13,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 340",
+    "x": 2279.48,
+    "y": 288.334,
+    "z": -1728.333,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 341",
+    "x": 2247.267,
+    "y": 272.292,
+    "z": -1748.123,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 342",
+    "x": 2084.33,
+    "y": 227.741,
+    "z": -1681.604,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 343",
+    "x": 2216.318,
+    "y": 247.04,
+    "z": -1533.491,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 344",
+    "x": 2106.982,
+    "y": 230.264,
+    "z": -1431.713,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 345",
+    "x": 2077.339,
+    "y": 233.071,
+    "z": -1510.023,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 346",
+    "x": 1936.911,
+    "y": 203.237,
+    "z": -1467.357,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 347",
+    "x": 1934.217,
+    "y": 203.527,
+    "z": -1491.859,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 348",
+    "x": 2004.533,
+    "y": 223.142,
+    "z": -1581.419,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 349",
+    "x": 1666.387,
+    "y": 246.948,
+    "z": -1334.585,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 350",
+    "x": 1488.41,
+    "y": 241.644,
+    "z": -1400.299,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 351",
+    "x": 1455.668,
+    "y": 309.854,
+    "z": -1222.6,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 352",
+    "x": 1387.857,
+    "y": 273.719,
+    "z": -1196.158,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 353",
+    "x": 1351.144,
+    "y": 309.778,
+    "z": -1257.573,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 354",
+    "x": 1283.533,
+    "y": 290.17,
+    "z": -1384.488,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 355",
+    "x": 1171.469,
+    "y": 316.788,
+    "z": -1377.852,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 356",
+    "x": 1135.58,
+    "y": 313.344,
+    "z": -1410.513,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 357",
+    "x": 1333.194,
+    "y": 248.925,
+    "z": -1501.76,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 358",
+    "x": 1401.975,
+    "y": 269.477,
+    "z": -1699.899,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 359",
+    "x": 1329.552,
+    "y": 277.644,
+    "z": -1736.349,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 360",
+    "x": 1433.634,
+    "y": 281.588,
+    "z": -1819.63,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 361",
+    "x": 1423.236,
+    "y": 304.847,
+    "z": -1866.231,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 362",
+    "x": 1478.292,
+    "y": 332.207,
+    "z": -2045.376,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 363",
+    "x": 1581.771,
+    "y": 338.371,
+    "z": -2057.159,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 364",
+    "x": -2444.541,
+    "y": 252.004,
+    "z": -3905.431,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 365",
+    "x": -2421.655,
+    "y": 224.34,
+    "z": -4154.417,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 366",
+    "x": -2677.812,
+    "y": 208.093,
+    "z": -4091.565,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 367",
+    "x": -2580.85,
+    "y": 219.658,
+    "z": -4154.958,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 368",
+    "x": -2625.366,
+    "y": 214.662,
+    "z": -4274.857,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 369",
+    "x": -2640.1,
+    "y": 250.675,
+    "z": -4370.419,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 370",
+    "x": -2450.8,
+    "y": 414.102,
+    "z": -4390.189,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 371",
+    "x": -2395.994,
+    "y": 209.377,
+    "z": -4467.888,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 372",
+    "x": -2446.601,
+    "y": 315.609,
+    "z": -4467.052,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 373",
+    "x": -2509.707,
+    "y": 264.204,
+    "z": -4569.769,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 374",
+    "x": -2535.978,
+    "y": 278.818,
+    "z": -4559.911,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 375",
+    "x": -2365.385,
+    "y": 202.337,
+    "z": -4771.503,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 376",
+    "x": -2527.993,
+    "y": 202.152,
+    "z": -4649.865,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 377",
+    "x": -2591.353,
+    "y": 271.093,
+    "z": -4596.021,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 378",
+    "x": -2640.043,
+    "y": 259.566,
+    "z": -4520.815,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 379",
+    "x": -2765.16,
+    "y": 220.25,
+    "z": -4544.947,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 380",
+    "x": -2823.821,
+    "y": 232.362,
+    "z": -4492.135,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 381",
+    "x": -2701.009,
+    "y": 238.699,
+    "z": -4342.464,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 382",
+    "x": -2808.743,
+    "y": 227.925,
+    "z": -4417.334,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 383",
+    "x": -2834.028,
+    "y": 204.577,
+    "z": -4282.289,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 384",
+    "x": -2703.923,
+    "y": 217.088,
+    "z": -4213.289,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 385",
+    "x": -2760.568,
+    "y": 209.038,
+    "z": -4068.714,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 386",
+    "x": -2825.556,
+    "y": 209.404,
+    "z": -4186.42,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 387",
+    "x": -2901.688,
+    "y": 203.611,
+    "z": -4106.796,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 388",
+    "x": -2947.462,
+    "y": 209.016,
+    "z": -4170.208,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 389",
+    "x": -3111.519,
+    "y": 216.492,
+    "z": -4272.729,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 390",
+    "x": -3077.953,
+    "y": 220.241,
+    "z": -4342.584,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 391",
+    "x": -3146.785,
+    "y": 217.707,
+    "z": -4320.224,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 392",
+    "x": -3168.591,
+    "y": 248.324,
+    "z": -4429.939,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 393",
+    "x": -3298.886,
+    "y": 202.663,
+    "z": -4463.139,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 394",
+    "x": -3359.979,
+    "y": 203.543,
+    "z": -4285.686,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 395",
+    "x": -3414.977,
+    "y": 220.229,
+    "z": -4500.771,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 396",
+    "x": -3407.16,
+    "y": 296.641,
+    "z": -4551.063,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 397",
+    "x": -3318.567,
+    "y": 280.718,
+    "z": -4613.617,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 398",
+    "x": -3496.421,
+    "y": 207.663,
+    "z": -4627.042,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 399",
+    "x": -3409.547,
+    "y": 205.399,
+    "z": -4645.896,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 400",
+    "x": -3286.776,
+    "y": 202.35,
+    "z": -4702.583,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 401",
+    "x": -3175.037,
+    "y": 203.098,
+    "z": -4706.191,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 402",
+    "x": -3188.594,
+    "y": 202.599,
+    "z": -4558.717,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 403",
+    "x": -3008.668,
+    "y": 237.816,
+    "z": -4458.981,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 404",
+    "x": -3013.662,
+    "y": 215.736,
+    "z": -4319.247,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 405",
+    "x": -2979.25,
+    "y": 204.09,
+    "z": -4021.575,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 406",
+    "x": -3226.378,
+    "y": 208.863,
+    "z": -3952.589,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 407",
+    "x": -3217.837,
+    "y": 202.401,
+    "z": -3909.477,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 408",
+    "x": -3363.79,
+    "y": 202.793,
+    "z": -3723.427,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 409",
+    "x": -3355.075,
+    "y": 202.776,
+    "z": -3686.022,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 410",
+    "x": -3303.232,
+    "y": 207.134,
+    "z": -3581.329,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 411",
+    "x": -3332.144,
+    "y": 203.741,
+    "z": -3519.913,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 412",
+    "x": -3270.207,
+    "y": 210.702,
+    "z": -3576.59,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 413",
+    "x": -3174.951,
+    "y": 206.322,
+    "z": -3524.746,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 414",
+    "x": -3124.834,
+    "y": 203.54,
+    "z": -3462.897,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 415",
+    "x": -3227.24,
+    "y": 227.352,
+    "z": -3460.313,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 416",
+    "x": -3243.98,
+    "y": 209.185,
+    "z": -3379.951,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 417",
+    "x": -3140.343,
+    "y": 202.167,
+    "z": -3396.934,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 418",
+    "x": -3089.4,
+    "y": 202.362,
+    "z": -3253.218,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 419",
+    "x": -3142.975,
+    "y": 203.427,
+    "z": -3240.964,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 420",
+    "x": -3319.951,
+    "y": 203.137,
+    "z": -3270.726,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 421",
+    "x": -3460.738,
+    "y": 203.761,
+    "z": -3093.402,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 422",
+    "x": -3443.077,
+    "y": 203.647,
+    "z": -3061.332,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 423",
+    "x": -3554.012,
+    "y": 207.074,
+    "z": -3047.405,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 424",
+    "x": -3477.26,
+    "y": 208.669,
+    "z": -3341.088,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 425",
+    "x": -3348.811,
+    "y": 207.723,
+    "z": -3413.229,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 426",
+    "x": -3391.873,
+    "y": 203.857,
+    "z": -3442.837,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 427",
+    "x": -3520.475,
+    "y": 203.231,
+    "z": -3421.242,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 428",
+    "x": -3738.222,
+    "y": 203.952,
+    "z": -3465.223,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 429",
+    "x": -3613.0,
+    "y": 202.8,
+    "z": -3301.868,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 430",
+    "x": -3568.893,
+    "y": 247.804,
+    "z": -3225.144,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 431",
+    "x": -3630.646,
+    "y": 275.766,
+    "z": -3130.248,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 432",
+    "x": -3663.479,
+    "y": 286.939,
+    "z": -3066.251,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 433",
+    "x": -3654.159,
+    "y": 218.185,
+    "z": -2980.698,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 434",
+    "x": -3785.442,
+    "y": 307.581,
+    "z": -3054.353,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 435",
+    "x": -3793.901,
+    "y": 322.116,
+    "z": -3078.355,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 436",
+    "x": -3832.126,
+    "y": 339.998,
+    "z": -3139.697,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 437",
+    "x": -3812.762,
+    "y": 204.352,
+    "z": -3157.858,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 438",
+    "x": -3843.664,
+    "y": 244.772,
+    "z": -3216.661,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 439",
+    "x": -3909.26,
+    "y": 202.978,
+    "z": -3311.125,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 440",
+    "x": -4307.736,
+    "y": 204.55,
+    "z": -3694.601,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 441",
+    "x": -4346.955,
+    "y": 210.584,
+    "z": -3738.478,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 442",
+    "x": -4400.238,
+    "y": 212.892,
+    "z": -3755.346,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 443",
+    "x": -4386.513,
+    "y": 204.847,
+    "z": -3971.64,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 444",
+    "x": -4781.864,
+    "y": 204.72,
+    "z": -4627.305,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 445",
+    "x": -4757.618,
+    "y": 207.347,
+    "z": -4670.688,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 446",
+    "x": -4942.583,
+    "y": 204.275,
+    "z": -4610.168,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 447",
+    "x": -4911.695,
+    "y": 203.573,
+    "z": -4730.064,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 448",
+    "x": -4864.399,
+    "y": 203.042,
+    "z": -4805.864,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 449",
+    "x": -4802.388,
+    "y": 206.658,
+    "z": -4740.035,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 450",
+    "x": -4756.876,
+    "y": 207.343,
+    "z": -4670.328,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 451",
+    "x": -4286.965,
+    "y": 205.144,
+    "z": -4492.958,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 452",
+    "x": -4335.604,
+    "y": 203.747,
+    "z": -4349.817,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 453",
+    "x": -4237.801,
+    "y": 209.102,
+    "z": -4274.234,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 454",
+    "x": -4185.423,
+    "y": 203.107,
+    "z": -4285.709,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 455",
+    "x": -4302.205,
+    "y": 203.362,
+    "z": -3956.481,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 456",
+    "x": -4239.154,
+    "y": 203.726,
+    "z": -3905.426,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 457",
+    "x": -4299.674,
+    "y": 218.931,
+    "z": -3849.278,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 458",
+    "x": -4313.595,
+    "y": 203.244,
+    "z": -3819.12,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 459",
+    "x": -4249.784,
+    "y": 203.518,
+    "z": -3839.981,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 460",
+    "x": -4085.014,
+    "y": 203.248,
+    "z": -3151.669,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 461",
+    "x": -3983.069,
+    "y": 225.155,
+    "z": -3126.494,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 462",
+    "x": -3904.314,
+    "y": 250.324,
+    "z": -3009.371,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 463",
+    "x": -3943.986,
+    "y": 203.306,
+    "z": -2915.322,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 464",
+    "x": -3904.985,
+    "y": 208.45,
+    "z": -2898.107,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 465",
+    "x": -3748.186,
+    "y": 203.159,
+    "z": -2877.951,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 466",
+    "x": -3806.615,
+    "y": 211.374,
+    "z": -2761.3,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 467",
+    "x": -3796.33,
+    "y": 216.209,
+    "z": -2582.64,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 468",
+    "x": -3900.598,
+    "y": 247.977,
+    "z": -2529.563,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 469",
+    "x": -3992.542,
+    "y": 210.512,
+    "z": -2538.42,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 470",
+    "x": -4093.39,
+    "y": 219.423,
+    "z": -2463.0,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 471",
+    "x": -4973.413,
+    "y": 202.133,
+    "z": -2531.094,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 472",
+    "x": -6046.943,
+    "y": 203.118,
+    "z": -3224.311,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 473",
+    "x": -6263.084,
+    "y": 202.679,
+    "z": -3187.784,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 474",
+    "x": -6301.143,
+    "y": 201.82,
+    "z": -3125.475,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 475",
+    "x": -6278.202,
+    "y": 206.999,
+    "z": -3051.282,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 476",
+    "x": -6285.623,
+    "y": 222.834,
+    "z": -2907.5,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 477",
+    "x": -6205.909,
+    "y": 230.42,
+    "z": -2950.75,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 478",
+    "x": -6202.518,
+    "y": 225.086,
+    "z": -2904.705,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 479",
+    "x": -6165.754,
+    "y": 219.655,
+    "z": -2895.38,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 480",
+    "x": -6036.355,
+    "y": 208.022,
+    "z": -2903.93,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 481",
+    "x": -6092.974,
+    "y": 207.564,
+    "z": -2822.703,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 482",
+    "x": -6169.068,
+    "y": 206.356,
+    "z": -2802.61,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 483",
+    "x": -6225.296,
+    "y": 244.386,
+    "z": -2752.46,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 484",
+    "x": -6221.19,
+    "y": 248.251,
+    "z": -2719.207,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 485",
+    "x": -6452.564,
+    "y": 215.189,
+    "z": -2705.563,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 486",
+    "x": -6618.872,
+    "y": 201.692,
+    "z": -2648.953,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 487",
+    "x": -6694.331,
+    "y": 204.93,
+    "z": -2694.642,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 488",
+    "x": -6731.952,
+    "y": 205.867,
+    "z": -2733.974,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 489",
+    "x": -6745.295,
+    "y": 203.174,
+    "z": -2665.537,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 490",
+    "x": -6749.062,
+    "y": 203.065,
+    "z": -2615.38,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 491",
+    "x": -6697.944,
+    "y": 228.714,
+    "z": -2598.48,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 492",
+    "x": -6681.293,
+    "y": 218.408,
+    "z": -2562.452,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 493",
+    "x": -6654.364,
+    "y": 206.233,
+    "z": -2613.2,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 494",
+    "x": -6611.665,
+    "y": 203.108,
+    "z": -2606.43,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 495",
+    "x": -6461.27,
+    "y": 238.978,
+    "z": -2632.487,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 496",
+    "x": -6460.798,
+    "y": 248.242,
+    "z": -2546.305,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 497",
+    "x": -6398.044,
+    "y": 250.645,
+    "z": -2535.5,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 498",
+    "x": -6408.918,
+    "y": 254.93,
+    "z": -2494.664,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 499",
+    "x": -6410.944,
+    "y": 204.277,
+    "z": -2395.734,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 500",
+    "x": -6371.027,
+    "y": 206.288,
+    "z": -2381.948,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 501",
+    "x": -6324.152,
+    "y": 204.178,
+    "z": -2413.432,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 502",
+    "x": -6342.184,
+    "y": 264.86,
+    "z": -2475.019,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 503",
+    "x": -6331.678,
+    "y": 257.349,
+    "z": -2571.096,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 504",
+    "x": -6270.09,
+    "y": 250.505,
+    "z": -2575.133,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 505",
+    "x": -6113.796,
+    "y": 202.307,
+    "z": -2618.145,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 506",
+    "x": -6177.72,
+    "y": 203.94,
+    "z": -2427.209,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 507",
+    "x": -6110.249,
+    "y": 206.022,
+    "z": -2483.215,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 508",
+    "x": -6047.672,
+    "y": 203.466,
+    "z": -2483.196,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 509",
+    "x": -6070.967,
+    "y": 204.103,
+    "z": -2539.191,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 510",
+    "x": -5815.358,
+    "y": 206.136,
+    "z": -2680.065,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 511",
+    "x": -4141.277,
+    "y": 203.37,
+    "z": -2358.106,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 512",
+    "x": -4084.479,
+    "y": 255.529,
+    "z": -2321.531,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 513",
+    "x": -4048.947,
+    "y": 214.975,
+    "z": -2194.138,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 514",
+    "x": -3984.78,
+    "y": 269.143,
+    "z": -2279.834,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 515",
+    "x": -3970.032,
+    "y": 256.158,
+    "z": -2383.354,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 516",
+    "x": -3790.042,
+    "y": 279.646,
+    "z": -2415.275,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 517",
+    "x": -3704.141,
+    "y": 238.737,
+    "z": -2484.1,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 518",
+    "x": -3670.268,
+    "y": 202.781,
+    "z": -2520.164,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 519",
+    "x": -3559.144,
+    "y": 204.685,
+    "z": -2809.573,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 520",
+    "x": -3548.065,
+    "y": 202.506,
+    "z": -2734.312,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 521",
+    "x": -3441.649,
+    "y": 202.515,
+    "z": -2770.11,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 522",
+    "x": -3473.927,
+    "y": 203.856,
+    "z": -2652.482,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 523",
+    "x": -3510.14,
+    "y": 202.901,
+    "z": -2562.029,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 524",
+    "x": -3497.326,
+    "y": 203.448,
+    "z": -2427.427,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 525",
+    "x": -3659.99,
+    "y": 239.551,
+    "z": -2372.265,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 526",
+    "x": -3721.408,
+    "y": 254.736,
+    "z": -2337.773,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 527",
+    "x": -3748.653,
+    "y": 237.837,
+    "z": -2274.525,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 528",
+    "x": -3885.861,
+    "y": 273.914,
+    "z": -2332.097,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 529",
+    "x": -3852.794,
+    "y": 250.165,
+    "z": -2223.416,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 530",
+    "x": -3894.148,
+    "y": 246.742,
+    "z": -2228.044,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 531",
+    "x": -3937.106,
+    "y": 202.941,
+    "z": -2055.92,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 532",
+    "x": -3836.003,
+    "y": 202.891,
+    "z": -2080.966,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 533",
+    "x": -3746.692,
+    "y": 227.423,
+    "z": -2100.377,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 534",
+    "x": -3679.914,
+    "y": 228.316,
+    "z": -2034.294,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 535",
+    "x": -3654.708,
+    "y": 229.281,
+    "z": -2033.177,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 536",
+    "x": -3648.404,
+    "y": 236.729,
+    "z": -2050.876,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 537",
+    "x": -3631.216,
+    "y": 250.072,
+    "z": -2163.264,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 538",
+    "x": -3596.88,
+    "y": 253.095,
+    "z": -2179.628,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 539",
+    "x": -3532.306,
+    "y": 227.547,
+    "z": -2198.516,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 540",
+    "x": -3548.014,
+    "y": 231.743,
+    "z": -2292.402,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 541",
+    "x": -3486.731,
+    "y": 203.051,
+    "z": -2248.101,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 542",
+    "x": -3492.995,
+    "y": 213.738,
+    "z": -2144.656,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 543",
+    "x": -3611.451,
+    "y": 211.994,
+    "z": -1951.314,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 544",
+    "x": -3814.178,
+    "y": 210.069,
+    "z": -1802.996,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 545",
+    "x": -3655.094,
+    "y": 203.161,
+    "z": -1611.916,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 546",
+    "x": -3545.454,
+    "y": 204.725,
+    "z": -1204.254,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 547",
+    "x": -3560.063,
+    "y": 202.146,
+    "z": -1112.922,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 548",
+    "x": -3690.135,
+    "y": 205.97,
+    "z": -979.56,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 549",
+    "x": -3602.259,
+    "y": 204.931,
+    "z": -897.342,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 550",
+    "x": -3589.478,
+    "y": 217.286,
+    "z": -615.633,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 551",
+    "x": -3592.351,
+    "y": 213.557,
+    "z": -561.327,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 552",
+    "x": -3803.312,
+    "y": 239.432,
+    "z": -590.008,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 553",
+    "x": -3778.632,
+    "y": 123.666,
+    "z": -624.05,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 554",
+    "x": -3886.848,
+    "y": 256.517,
+    "z": -512.764,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 555",
+    "x": -3908.633,
+    "y": 214.66,
+    "z": -585.052,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 556",
+    "x": -3987.626,
+    "y": 221.061,
+    "z": -650.84,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 557",
+    "x": -4040.203,
+    "y": 217.729,
+    "z": -640.587,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 558",
+    "x": -4016.408,
+    "y": 196.774,
+    "z": -784.542,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 559",
+    "x": -4032.285,
+    "y": 205.86,
+    "z": -942.305,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 560",
+    "x": -3970.449,
+    "y": 180.863,
+    "z": -1010.687,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 561",
+    "x": -3967.217,
+    "y": 130.363,
+    "z": -1013.885,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 562",
+    "x": -3931.049,
+    "y": 179.863,
+    "z": -1033.563,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMamXoi 563",
+    "x": -3820.578,
+    "y": 202.956,
+    "z": -1042.255,
+    "delay_ms": 0
+  }
+]

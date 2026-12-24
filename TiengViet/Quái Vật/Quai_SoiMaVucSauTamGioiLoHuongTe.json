@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Quai SoiMaVucSauTamGioiLoHuongTe 1",
+    "x": 181.012,
+    "y": 193.76,
+    "z": -309.746,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauTamGioiLoHuongTe 2",
+    "x": -124.028,
+    "y": 170.639,
+    "z": 100.695,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauTamGioiLoHuongTe 3",
+    "x": 692.556,
+    "y": 243.628,
+    "z": 589.977,
+    "delay_ms": 0
+  }
+]

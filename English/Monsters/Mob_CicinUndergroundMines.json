@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Mob CicinUndergroundMines 1",
+    "x": 261.434,
+    "y": 168.23,
+    "z": 806.475,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob CicinUndergroundMines 2",
+    "x": 717.758,
+    "y": 388.331,
+    "z": 651.745,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob CicinUndergroundMines 3",
+    "x": 829.358,
+    "y": 704.2,
+    "z": 438.767,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob CicinUndergroundMines 4",
+    "x": 1121.927,
+    "y": 714.0,
+    "z": 370.413,
+    "delay_ms": 0
+  }
+]

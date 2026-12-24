@@ -1,0 +1,44 @@
+[
+  {
+    "name": "DV LuonBienEnkanomiya 1",
+    "x": -69.51,
+    "y": 197.6,
+    "z": 1627.425,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV LuonBienEnkanomiya 2",
+    "x": 455.645,
+    "y": 142.23,
+    "z": -154.977,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV LuonBienEnkanomiya 3",
+    "x": 289.975,
+    "y": 277.02,
+    "z": 425.297,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV LuonBienEnkanomiya 4",
+    "x": 533.886,
+    "y": 193.3,
+    "z": 664.003,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV LuonBienEnkanomiya 5",
+    "x": 1341.587,
+    "y": 180.011,
+    "z": 830.676,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV LuonBienEnkanomiya 6",
+    "x": 1271.385,
+    "y": 236.5,
+    "z": -758.234,
+    "delay_ms": 0
+  }
+]

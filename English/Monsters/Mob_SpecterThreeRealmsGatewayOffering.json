@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Mob SpecterThreeRealmsGatewayOffering 1",
+    "x": 519.844,
+    "y": 132.425,
+    "z": -283.978,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SpecterThreeRealmsGatewayOffering 2",
+    "x": -238.061,
+    "y": 218.734,
+    "z": 193.746,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SpecterThreeRealmsGatewayOffering 3",
+    "x": -259.728,
+    "y": 243.51,
+    "z": 375.434,
+    "delay_ms": 0
+  }
+]

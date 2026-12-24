@@ -1,0 +1,23 @@
+[
+  {
+    "name": "SN KhieuChienThoiGian 1",
+    "x": -2226.77,
+    "y": 159.278,
+    "z": -1084.292,
+    "delay_ms": 0
+  },
+  {
+    "name": "SN KhieuChienThoiGian 2",
+    "x": -673.066,
+    "y": 177.019,
+    "z": -1680.739,
+    "delay_ms": 0
+  },
+  {
+    "name": "SN KhieuChienThoiGian 3",
+    "x": -653.463,
+    "y": 118.409,
+    "z": -1512.84,
+    "delay_ms": 0
+  }
+]

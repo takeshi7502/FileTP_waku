@@ -1,0 +1,359 @@
+[
+  {
+    "name": "Sobe MoraChest 1",
+    "x": 1333.397,
+    "y": 605.811,
+    "z": 4744.005,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 2",
+    "x": 1278.707,
+    "y": 602.151,
+    "z": 4714.555,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 3",
+    "x": 1615.843,
+    "y": 558.722,
+    "z": 4529.037,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 4",
+    "x": 1637.436,
+    "y": 605.222,
+    "z": 4495.812,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 5",
+    "x": 1626.011,
+    "y": 617.074,
+    "z": 4511.009,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 6",
+    "x": 1643.549,
+    "y": 605.223,
+    "z": 4447.188,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 7",
+    "x": 1531.615,
+    "y": 554.416,
+    "z": 4321.604,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 8",
+    "x": 1566.699,
+    "y": 565.742,
+    "z": 4300.308,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 9",
+    "x": 1716.913,
+    "y": 559.234,
+    "z": 4585.743,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 10",
+    "x": 1757.923,
+    "y": 563.945,
+    "z": 4648.292,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 11",
+    "x": 1668.058,
+    "y": 585.685,
+    "z": 4657.917,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 12",
+    "x": 1561.366,
+    "y": 603.578,
+    "z": 4606.009,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 13",
+    "x": 1626.181,
+    "y": 642.035,
+    "z": 4619.952,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 14",
+    "x": 1619.541,
+    "y": 625.201,
+    "z": 4600.495,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 15",
+    "x": 1672.741,
+    "y": 615.362,
+    "z": 4530.587,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 16",
+    "x": 1696.746,
+    "y": 654.02,
+    "z": 4596.547,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 17",
+    "x": 1762.16,
+    "y": 661.131,
+    "z": 4589.379,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 18",
+    "x": 1732.835,
+    "y": 662.556,
+    "z": 4595.241,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 19",
+    "x": 1440.173,
+    "y": 229.024,
+    "z": 3918.804,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 20",
+    "x": 1452.211,
+    "y": 188.199,
+    "z": 3922.552,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 21",
+    "x": 1468.565,
+    "y": 173.916,
+    "z": 3944.211,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 22",
+    "x": 1451.509,
+    "y": 93.523,
+    "z": 3973.215,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 23",
+    "x": 1517.161,
+    "y": 133.744,
+    "z": 3881.549,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 24",
+    "x": 1455.054,
+    "y": 205.542,
+    "z": 4035.214,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 25",
+    "x": 1474.599,
+    "y": 187.297,
+    "z": 4002.69,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 26",
+    "x": 1595.008,
+    "y": 200.684,
+    "z": 3987.191,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 27",
+    "x": 1617.204,
+    "y": 195.902,
+    "z": 3892.965,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 28",
+    "x": 1671.36,
+    "y": 206.823,
+    "z": 3904.353,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 29",
+    "x": 1666.151,
+    "y": 220.819,
+    "z": 3861.902,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 30",
+    "x": 1635.012,
+    "y": 237.245,
+    "z": 3708.156,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 31",
+    "x": 1384.534,
+    "y": 164.91,
+    "z": 4052.776,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 32",
+    "x": 1375.739,
+    "y": 171.497,
+    "z": 4030.838,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 33",
+    "x": 1351.016,
+    "y": 282.821,
+    "z": 3931.147,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 34",
+    "x": 1350.692,
+    "y": 244.624,
+    "z": 3921.768,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 35",
+    "x": 1362.437,
+    "y": 304.862,
+    "z": 3872.771,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 36",
+    "x": 1345.324,
+    "y": 267.179,
+    "z": 3864.95,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 37",
+    "x": 1380.781,
+    "y": 174.396,
+    "z": 3795.287,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 38",
+    "x": 1293.881,
+    "y": 238.886,
+    "z": 3829.651,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 39",
+    "x": 1343.48,
+    "y": 229.824,
+    "z": 3847.952,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 40",
+    "x": 1308.865,
+    "y": 256.409,
+    "z": 3899.415,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 41",
+    "x": 1346.517,
+    "y": 294.341,
+    "z": 3889.373,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 42",
+    "x": 1283.101,
+    "y": 137.519,
+    "z": 3978.648,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 43",
+    "x": 1377.841,
+    "y": 160.937,
+    "z": 3659.866,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 44",
+    "x": 1394.205,
+    "y": 236.445,
+    "z": 3897.613,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 45",
+    "x": 1429.325,
+    "y": 231.17,
+    "z": 3880.421,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 46",
+    "x": 1422.239,
+    "y": 196.615,
+    "z": 3878.193,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 47",
+    "x": 1454.627,
+    "y": 346.368,
+    "z": 3430.739,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 48",
+    "x": 1450.675,
+    "y": 357.923,
+    "z": 3448.124,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 49",
+    "x": 1382.086,
+    "y": 907.409,
+    "z": 4904.149,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 50",
+    "x": 1447.346,
+    "y": 655.496,
+    "z": 4675.331,
+    "delay_ms": 0
+  },
+  {
+    "name": "Sobe MoraChest 51",
+    "x": 1445.142,
+    "y": 647.53,
+    "z": 4637.621,
+    "delay_ms": 0
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Mob HilichurlShooterUndergroundMines 1",
+    "x": 705.632,
+    "y": 399.973,
+    "z": 744.9,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterUndergroundMines 2",
+    "x": 377.073,
+    "y": 158.421,
+    "z": 1060.827,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob HilichurlShooterUndergroundMines 3",
+    "x": 357.995,
+    "y": 160.433,
+    "z": 1074.26,
+    "delay_ms": 0
+  }
+]

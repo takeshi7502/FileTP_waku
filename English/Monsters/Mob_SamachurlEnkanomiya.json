@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Mob SamachurlEnkanomiya 1",
+    "x": 475.115,
+    "y": 171.761,
+    "z": 877.479,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlEnkanomiya 2",
+    "x": 555.626,
+    "y": 203.649,
+    "z": 476.622,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlEnkanomiya 3",
+    "x": 401.8,
+    "y": 309.132,
+    "z": 272.457,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlEnkanomiya 4",
+    "x": 377.083,
+    "y": 334.588,
+    "z": 268.656,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlEnkanomiya 5",
+    "x": 343.445,
+    "y": 335.952,
+    "z": 178.37,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlEnkanomiya 6",
+    "x": 322.122,
+    "y": 134.425,
+    "z": -267.446,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlEnkanomiya 7",
+    "x": 367.044,
+    "y": 165.398,
+    "z": -201.808,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlEnkanomiya 8",
+    "x": 364.303,
+    "y": 195.969,
+    "z": 62.259,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlEnkanomiya 9",
+    "x": 227.121,
+    "y": 337.979,
+    "z": 260.082,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlEnkanomiya 10",
+    "x": 149.284,
+    "y": 306.991,
+    "z": 301.531,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlEnkanomiya 11",
+    "x": 159.158,
+    "y": 264.939,
+    "z": 408.51,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlEnkanomiya 12",
+    "x": -113.204,
+    "y": 241.378,
+    "z": 158.155,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlEnkanomiya 13",
+    "x": -141.032,
+    "y": 234.475,
+    "z": 309.155,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlEnkanomiya 14",
+    "x": -482.052,
+    "y": 224.316,
+    "z": 529.272,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SamachurlEnkanomiya 15",
+    "x": -564.438,
+    "y": 218.167,
+    "z": 550.809,
+    "delay_ms": 0
+  }
+]

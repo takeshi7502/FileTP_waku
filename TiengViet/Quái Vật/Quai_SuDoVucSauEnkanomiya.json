@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Quai SuDoVucSauEnkanomiya 1",
+    "x": 294.523,
+    "y": 302.605,
+    "z": 348.688,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SuDoVucSauEnkanomiya 2",
+    "x": -144.471,
+    "y": 253.729,
+    "z": 503.039,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SuDoVucSauEnkanomiya 3",
+    "x": -226.56,
+    "y": 246.522,
+    "z": 150.747,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SuDoVucSauEnkanomiya 4",
+    "x": -482.87,
+    "y": 218.121,
+    "z": 375.318,
+    "delay_ms": 0
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Mob StonehideLawachurlEnkanomiya 1",
+    "x": 667.284,
+    "y": 264.13,
+    "z": 635.211,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob StonehideLawachurlEnkanomiya 2",
+    "x": 609.147,
+    "y": 195.124,
+    "z": 280.006,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob StonehideLawachurlEnkanomiya 3",
+    "x": 315.635,
+    "y": 136.727,
+    "z": -278.019,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob StonehideLawachurlEnkanomiya 4",
+    "x": -328.066,
+    "y": 264.857,
+    "z": 385.724,
+    "delay_ms": 0
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "TDTT GiaiDoKhoTranh2 1",
+    "x": 447.831,
+    "y": 77.223,
+    "z": -390.401,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT GiaiDoKhoTranh2 2",
+    "x": 448.463,
+    "y": 77.485,
+    "z": -416.143,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT GiaiDoKhoTranh2 3",
+    "x": 452.088,
+    "y": 77.302,
+    "z": -404.793,
+    "delay_ms": 0
+  },
+  {
+    "name": "TDTT GiaiDoKhoTranh2 4",
+    "x": 449.212,
+    "y": 77.486,
+    "z": -415.543,
+    "delay_ms": 0
+  }
+]

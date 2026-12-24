@@ -1,0 +1,1339 @@
+[
+  {
+    "name": "NL QuaNhatLac 1",
+    "x": 977.671,
+    "y": 217.809,
+    "z": -12.377,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 2",
+    "x": 875.785,
+    "y": 277.743,
+    "z": -161.807,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 3",
+    "x": 861.744,
+    "y": 278.904,
+    "z": -218.662,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 4",
+    "x": 760.751,
+    "y": 259.517,
+    "z": -348.344,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 5",
+    "x": 783.96,
+    "y": 241.488,
+    "z": -245.852,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 6",
+    "x": 699.244,
+    "y": 272.628,
+    "z": -114.337,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 7",
+    "x": 547.709,
+    "y": 206.611,
+    "z": 173.307,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 8",
+    "x": 385.633,
+    "y": 204.761,
+    "z": -63.353,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 9",
+    "x": 317.646,
+    "y": 217.021,
+    "z": 120.814,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 10",
+    "x": 245.096,
+    "y": 213.535,
+    "z": 76.985,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 11",
+    "x": 107.493,
+    "y": 248.507,
+    "z": 131.864,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 12",
+    "x": -75.233,
+    "y": 270.571,
+    "z": 17.435,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 13",
+    "x": -2.719,
+    "y": 274.808,
+    "z": 110.372,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 14",
+    "x": -260.044,
+    "y": 248.19,
+    "z": 42.863,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 15",
+    "x": -267.583,
+    "y": 207.334,
+    "z": 147.597,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 16",
+    "x": -237.554,
+    "y": 267.898,
+    "z": 201.187,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 17",
+    "x": 26.396,
+    "y": 277.613,
+    "z": 314.605,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 18",
+    "x": 60.51,
+    "y": 265.031,
+    "z": 369.608,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 19",
+    "x": 108.843,
+    "y": 243.359,
+    "z": 267.751,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 20",
+    "x": 409.909,
+    "y": 204.952,
+    "z": 277.261,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 21",
+    "x": 406.092,
+    "y": 210.661,
+    "z": 293.611,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 22",
+    "x": 422.047,
+    "y": 213.451,
+    "z": 390.615,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 23",
+    "x": 542.058,
+    "y": 204.097,
+    "z": 298.869,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 24",
+    "x": 676.652,
+    "y": 212.007,
+    "z": 372.507,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 25",
+    "x": 565.367,
+    "y": 210.759,
+    "z": 499.635,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 26",
+    "x": 17.612,
+    "y": 229.813,
+    "z": 643.654,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 27",
+    "x": 9.408,
+    "y": 259.36,
+    "z": 764.942,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 28",
+    "x": -275.226,
+    "y": 221.093,
+    "z": 781.14,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 29",
+    "x": -360.619,
+    "y": 221.904,
+    "z": 1097.259,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 30",
+    "x": -487.342,
+    "y": 223.141,
+    "z": 1040.954,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 31",
+    "x": -627.918,
+    "y": 232.721,
+    "z": 941.612,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 32",
+    "x": -601.275,
+    "y": 253.53,
+    "z": 765.264,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 33",
+    "x": -657.218,
+    "y": 213.159,
+    "z": 900.367,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 34",
+    "x": -890.348,
+    "y": 189.51,
+    "z": 826.403,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 35",
+    "x": -889.38,
+    "y": 213.927,
+    "z": 990.657,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 36",
+    "x": -766.832,
+    "y": 214.674,
+    "z": 1335.64,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 37",
+    "x": -1059.354,
+    "y": 216.213,
+    "z": 2249.284,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 38",
+    "x": -1077.479,
+    "y": 217.061,
+    "z": 2267.639,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 39",
+    "x": -1077.753,
+    "y": 224.323,
+    "z": 2298.879,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 40",
+    "x": -990.102,
+    "y": 235.688,
+    "z": 2363.294,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 41",
+    "x": -1069.236,
+    "y": 203.295,
+    "z": 2640.814,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 42",
+    "x": -1237.908,
+    "y": 179.434,
+    "z": 2956.238,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 43",
+    "x": -1337.211,
+    "y": 181.377,
+    "z": 3098.289,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 44",
+    "x": -1081.502,
+    "y": 277.043,
+    "z": 3099.076,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 45",
+    "x": -954.03,
+    "y": 252.952,
+    "z": 3020.032,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 46",
+    "x": -884.891,
+    "y": 230.527,
+    "z": 3048.281,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 47",
+    "x": -765.52,
+    "y": 249.143,
+    "z": 3466.823,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 48",
+    "x": -618.337,
+    "y": 172.534,
+    "z": 3551.892,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 49",
+    "x": -583.24,
+    "y": 168.27,
+    "z": 3548.105,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 50",
+    "x": -1174.003,
+    "y": 216.946,
+    "z": 3782.131,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 51",
+    "x": -1242.509,
+    "y": 228.901,
+    "z": 3971.643,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 52",
+    "x": -1040.407,
+    "y": 343.815,
+    "z": 3968.137,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 53",
+    "x": -1096.908,
+    "y": 341.822,
+    "z": 4012.548,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 54",
+    "x": -1043.67,
+    "y": 348.935,
+    "z": 4008.427,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 55",
+    "x": -354.866,
+    "y": 272.605,
+    "z": 3979.559,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 56",
+    "x": -360.979,
+    "y": 261.976,
+    "z": 3954.446,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 57",
+    "x": -369.214,
+    "y": 258.957,
+    "z": 3935.845,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 58",
+    "x": -53.644,
+    "y": 194.718,
+    "z": 3436.111,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 59",
+    "x": 158.169,
+    "y": 258.515,
+    "z": 2868.532,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 60",
+    "x": 205.89,
+    "y": 302.533,
+    "z": 2535.155,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 61",
+    "x": 96.687,
+    "y": 264.971,
+    "z": 2458.05,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 62",
+    "x": -514.33,
+    "y": 203.12,
+    "z": 3006.985,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 63",
+    "x": -759.122,
+    "y": 214.73,
+    "z": 2794.721,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 64",
+    "x": -739.299,
+    "y": 209.667,
+    "z": 2738.276,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 65",
+    "x": -851.36,
+    "y": 206.034,
+    "z": 2618.489,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 66",
+    "x": -568.923,
+    "y": 181.438,
+    "z": 2567.556,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 67",
+    "x": -878.521,
+    "y": 195.125,
+    "z": 2209.363,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 68",
+    "x": -208.166,
+    "y": 209.064,
+    "z": 2472.437,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 69",
+    "x": -406.494,
+    "y": 284.884,
+    "z": 2169.921,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 70",
+    "x": -7.778,
+    "y": 406.114,
+    "z": 2058.955,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 71",
+    "x": -471.191,
+    "y": 240.395,
+    "z": 1273.39,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 72",
+    "x": -389.865,
+    "y": 339.953,
+    "z": 1341.509,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 73",
+    "x": -369.234,
+    "y": 343.982,
+    "z": 1348.88,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 74",
+    "x": -252.792,
+    "y": 345.839,
+    "z": 1576.662,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 75",
+    "x": -172.014,
+    "y": 300.595,
+    "z": 1532.105,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 76",
+    "x": 116.452,
+    "y": 234.515,
+    "z": 872.493,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 77",
+    "x": 365.219,
+    "y": 221.339,
+    "z": 1044.579,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 78",
+    "x": 381.915,
+    "y": 230.823,
+    "z": 1040.45,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 79",
+    "x": 536.319,
+    "y": 175.263,
+    "z": 1187.877,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 80",
+    "x": 698.419,
+    "y": 220.352,
+    "z": 1339.791,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 81",
+    "x": 1133.443,
+    "y": 229.558,
+    "z": 1084.029,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 82",
+    "x": 1114.781,
+    "y": 208.813,
+    "z": 833.947,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 83",
+    "x": 964.111,
+    "y": 226.842,
+    "z": 816.333,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 84",
+    "x": 799.764,
+    "y": 213.734,
+    "z": 602.045,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 85",
+    "x": 851.575,
+    "y": 215.938,
+    "z": 594.943,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 86",
+    "x": 1033.65,
+    "y": 208.633,
+    "z": 397.232,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 87",
+    "x": 1100.255,
+    "y": 205.411,
+    "z": 358.054,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 88",
+    "x": 934.97,
+    "y": 214.584,
+    "z": 338.938,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 89",
+    "x": 966.413,
+    "y": 212.204,
+    "z": 199.78,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 90",
+    "x": 1119.58,
+    "y": 205.657,
+    "z": 300.069,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 91",
+    "x": 1261.452,
+    "y": 202.584,
+    "z": 266.824,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 92",
+    "x": 1252.957,
+    "y": 202.084,
+    "z": 220.66,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 93",
+    "x": 1240.47,
+    "y": 203.84,
+    "z": 47.887,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 94",
+    "x": 1471.34,
+    "y": 239.726,
+    "z": 117.761,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 95",
+    "x": 1559.709,
+    "y": 220.534,
+    "z": 260.84,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 96",
+    "x": 1508.9,
+    "y": 205.834,
+    "z": 318.915,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 97",
+    "x": 1362.452,
+    "y": 207.315,
+    "z": 454.416,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 98",
+    "x": 1430.604,
+    "y": 217.482,
+    "z": 643.084,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 99",
+    "x": 1511.908,
+    "y": 242.223,
+    "z": 734.641,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 100",
+    "x": 1699.429,
+    "y": 237.357,
+    "z": 810.441,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 101",
+    "x": 1748.438,
+    "y": 244.507,
+    "z": 810.434,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 102",
+    "x": 1568.446,
+    "y": 245.103,
+    "z": 502.397,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 103",
+    "x": 1765.56,
+    "y": 295.079,
+    "z": 419.387,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 104",
+    "x": 1514.458,
+    "y": 241.311,
+    "z": 46.443,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 105",
+    "x": 1529.56,
+    "y": 236.492,
+    "z": 46.62,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 106",
+    "x": 1685.86,
+    "y": 281.166,
+    "z": -6.822,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 107",
+    "x": 1692.638,
+    "y": 258.44,
+    "z": -101.242,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 108",
+    "x": 1607.271,
+    "y": 246.935,
+    "z": -100.45,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 109",
+    "x": 1617.608,
+    "y": 246.149,
+    "z": -133.142,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 110",
+    "x": 1511.7,
+    "y": 269.506,
+    "z": -24.498,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 111",
+    "x": 1261.057,
+    "y": 204.865,
+    "z": -104.012,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 112",
+    "x": 1505.466,
+    "y": 263.833,
+    "z": -133.551,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 113",
+    "x": 1572.795,
+    "y": 236.585,
+    "z": -183.196,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 114",
+    "x": 1777.922,
+    "y": 211.232,
+    "z": -301.607,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 115",
+    "x": 1900.733,
+    "y": 238.032,
+    "z": -316.891,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 116",
+    "x": 1907.089,
+    "y": 250.215,
+    "z": -379.384,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 117",
+    "x": 2007.169,
+    "y": 263.635,
+    "z": -362.941,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 118",
+    "x": 2421.944,
+    "y": 299.036,
+    "z": -200.777,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 119",
+    "x": 2289.346,
+    "y": 260.992,
+    "z": -368.111,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 120",
+    "x": 2099.862,
+    "y": 229.514,
+    "z": -521.716,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 121",
+    "x": 2130.904,
+    "y": 224.115,
+    "z": -617.374,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 122",
+    "x": 2089.01,
+    "y": 232.085,
+    "z": -633.532,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 123",
+    "x": 2024.36,
+    "y": 217.352,
+    "z": -766.512,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 124",
+    "x": 2025.277,
+    "y": 207.644,
+    "z": -851.21,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 125",
+    "x": 1836.565,
+    "y": 249.915,
+    "z": -731.747,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 126",
+    "x": 1653.576,
+    "y": 268.285,
+    "z": -840.704,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 127",
+    "x": 1608.814,
+    "y": 288.26,
+    "z": -1087.595,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 128",
+    "x": 1784.207,
+    "y": 238.459,
+    "z": -1119.745,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 129",
+    "x": 1908.255,
+    "y": 230.604,
+    "z": -1092.25,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 130",
+    "x": 2134.195,
+    "y": 209.697,
+    "z": -1040.159,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 131",
+    "x": 2203.917,
+    "y": 213.024,
+    "z": -1048.405,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 132",
+    "x": 2172.014,
+    "y": 223.166,
+    "z": -1159.612,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 133",
+    "x": 2520.512,
+    "y": 209.058,
+    "z": -1157.194,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 134",
+    "x": 2474.212,
+    "y": 202.004,
+    "z": -1179.838,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 135",
+    "x": 2413.979,
+    "y": 212.062,
+    "z": -1238.105,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 136",
+    "x": 2420.472,
+    "y": 209.636,
+    "z": -1252.641,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 137",
+    "x": 2581.385,
+    "y": 221.129,
+    "z": -1230.483,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 138",
+    "x": 2587.167,
+    "y": 220.449,
+    "z": -1263.678,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 139",
+    "x": 2635.559,
+    "y": 240.437,
+    "z": -1194.054,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 140",
+    "x": 2770.911,
+    "y": 278.499,
+    "z": -1156.765,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 141",
+    "x": 2784.237,
+    "y": 264.382,
+    "z": -1296.691,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 142",
+    "x": 2787.317,
+    "y": 299.167,
+    "z": -1613.971,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 143",
+    "x": 2596.796,
+    "y": 232.578,
+    "z": -1552.452,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 144",
+    "x": 2517.542,
+    "y": 272.076,
+    "z": -1472.93,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 145",
+    "x": 2556.16,
+    "y": 221.243,
+    "z": -1448.441,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 146",
+    "x": 2541.461,
+    "y": 218.448,
+    "z": -1403.24,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 147",
+    "x": 2456.772,
+    "y": 224.175,
+    "z": -1369.054,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 148",
+    "x": 2401.45,
+    "y": 225.071,
+    "z": -1320.848,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 149",
+    "x": 2273.159,
+    "y": 245.496,
+    "z": -1367.975,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 150",
+    "x": 2165.604,
+    "y": 217.154,
+    "z": -1437.766,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 151",
+    "x": 1759.061,
+    "y": 258.803,
+    "z": -1244.413,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 152",
+    "x": 1742.937,
+    "y": 259.075,
+    "z": -1253.138,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 153",
+    "x": 1756.567,
+    "y": 214.763,
+    "z": -1285.298,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 154",
+    "x": 1637.499,
+    "y": 251.137,
+    "z": -1295.895,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 155",
+    "x": 1658.97,
+    "y": 255.698,
+    "z": -1313.764,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 156",
+    "x": 1653.585,
+    "y": 258.371,
+    "z": -1372.694,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 157",
+    "x": 1617.914,
+    "y": 249.17,
+    "z": -1569.471,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 158",
+    "x": 1624.879,
+    "y": 249.681,
+    "z": -1595.625,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 159",
+    "x": 1512.646,
+    "y": 247.05,
+    "z": -1574.59,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 160",
+    "x": 1491.442,
+    "y": 253.255,
+    "z": -1569.26,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 161",
+    "x": 1456.3,
+    "y": 244.157,
+    "z": -1577.195,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 162",
+    "x": 1448.354,
+    "y": 245.447,
+    "z": -1520.485,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 163",
+    "x": 1435.162,
+    "y": 244.036,
+    "z": -1482.538,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 164",
+    "x": 1393.553,
+    "y": 241.528,
+    "z": -1458.791,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 165",
+    "x": 1292.719,
+    "y": 260.19,
+    "z": -1469.56,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 166",
+    "x": 1241.127,
+    "y": 259.946,
+    "z": -1410.749,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 167",
+    "x": 1202.544,
+    "y": 258.83,
+    "z": -1482.542,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 168",
+    "x": 1243.166,
+    "y": 262.925,
+    "z": -1551.605,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 169",
+    "x": 1298.395,
+    "y": 259.144,
+    "z": -1514.602,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 170",
+    "x": 1325.016,
+    "y": 251.384,
+    "z": -1511.536,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 171",
+    "x": 1335.147,
+    "y": 245.437,
+    "z": -1543.821,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 172",
+    "x": 1383.842,
+    "y": 273.555,
+    "z": -1647.109,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 173",
+    "x": 1406.547,
+    "y": 241.734,
+    "z": -1606.897,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 174",
+    "x": 1490.992,
+    "y": 249.31,
+    "z": -1622.364,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 175",
+    "x": 1588.947,
+    "y": 252.595,
+    "z": -1664.868,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 176",
+    "x": 1469.816,
+    "y": 267.442,
+    "z": -1717.072,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 177",
+    "x": 1442.171,
+    "y": 275.413,
+    "z": -1741.73,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 178",
+    "x": 1419.616,
+    "y": 289.107,
+    "z": -1815.227,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 179",
+    "x": 1502.86,
+    "y": 311.596,
+    "z": -1934.341,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 180",
+    "x": 1565.142,
+    "y": 336.388,
+    "z": -2052.302,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 181",
+    "x": 1490.501,
+    "y": 332.994,
+    "z": -1999.69,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 182",
+    "x": 1442.349,
+    "y": 311.21,
+    "z": -1931.387,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 183",
+    "x": 1422.14,
+    "y": 322.645,
+    "z": -1974.545,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 184",
+    "x": 1440.475,
+    "y": 335.452,
+    "z": -2118.507,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 185",
+    "x": 1347.076,
+    "y": 334.794,
+    "z": -2032.133,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 186",
+    "x": 1345.641,
+    "y": 306.143,
+    "z": -1892.364,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 187",
+    "x": 1329.702,
+    "y": 284.634,
+    "z": -1791.684,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 188",
+    "x": 1320.164,
+    "y": 285.371,
+    "z": -1778.882,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 189",
+    "x": 1225.277,
+    "y": 271.49,
+    "z": -1716.641,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 190",
+    "x": 1215.847,
+    "y": 267.572,
+    "z": -1668.847,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaNhatLac 191",
+    "x": -3132.85,
+    "y": 204.67,
+    "z": -3457.108,
+    "delay_ms": 0
+  }
+]

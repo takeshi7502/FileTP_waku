@@ -1,0 +1,303 @@
+[
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 1",
+    "x": 1212.908203,
+    "y": 446.564636,
+    "z": 5990.100586,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 2",
+    "x": 1551.94043,
+    "y": 280.305969,
+    "z": 5329.244629,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 3",
+    "x": 1665.129395,
+    "y": 483.146973,
+    "z": 5002.219238,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 4",
+    "x": 2633.950684,
+    "y": 461.669861,
+    "z": 4748.147949,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 5",
+    "x": 3598.299316,
+    "y": 507.156952,
+    "z": 4632.23584,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 6",
+    "x": 2182.783203,
+    "y": 480.894501,
+    "z": 4631.305176,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 7",
+    "x": 2251.366943,
+    "y": 539.633362,
+    "z": 4870.224609,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 8",
+    "x": 2426.129883,
+    "y": 476.234192,
+    "z": 4688.383301,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 9",
+    "x": 2279.310791,
+    "y": 443.816101,
+    "z": 4401.184082,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 10",
+    "x": 2235.18335,
+    "y": 368.164612,
+    "z": 4417.166016,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 11",
+    "x": 2425.920166,
+    "y": 243.647446,
+    "z": 4898.976074,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 12",
+    "x": 2509.470947,
+    "y": 250.029327,
+    "z": 4795.134277,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 13",
+    "x": 2547.369629,
+    "y": 467.13678,
+    "z": 5111.647949,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 14",
+    "x": 2766.157959,
+    "y": 652.614258,
+    "z": 4958.609375,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 15",
+    "x": 2994.388672,
+    "y": 528.94519,
+    "z": 5115.016113,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 16",
+    "x": 2957.01123,
+    "y": 456.033783,
+    "z": 4698.535645,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 17",
+    "x": 2567.847168,
+    "y": 411.079834,
+    "z": 4525.843262,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 18",
+    "x": 2801.048096,
+    "y": 370.511414,
+    "z": 4487.102539,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 19",
+    "x": 2704.10498,
+    "y": 406.363342,
+    "z": 4259.137207,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 20",
+    "x": 2602.3396,
+    "y": 508.330048,
+    "z": 4146.70459,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 21",
+    "x": 3145.849609,
+    "y": 421.993195,
+    "z": 4775.413574,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 22",
+    "x": 3092.05127,
+    "y": 373.41156,
+    "z": 4396.862305,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 23",
+    "x": 3284.372314,
+    "y": 417.143494,
+    "z": 4581.612305,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 24",
+    "x": 3353.303467,
+    "y": 389.663055,
+    "z": 4802.123047,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 25",
+    "x": 3480.904297,
+    "y": 453.082428,
+    "z": 4746.529297,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 26",
+    "x": 3467.35791,
+    "y": 455.483185,
+    "z": 4649.82666,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 27",
+    "x": 3564.621338,
+    "y": 295.431488,
+    "z": 4939.901855,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 28",
+    "x": 3630.088867,
+    "y": 475.403473,
+    "z": 4826.380859,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 29",
+    "x": 3457.139404,
+    "y": 292.054535,
+    "z": 4515.429199,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 30",
+    "x": 3440.762939,
+    "y": 449.88147,
+    "z": 4456.716309,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 31",
+    "x": 3630.402344,
+    "y": 446.758789,
+    "z": 4514.178711,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 32",
+    "x": 3601.911621,
+    "y": 421.544525,
+    "z": 4328.020508,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 33",
+    "x": 3802.760986,
+    "y": 407.79776,
+    "z": 4191.450684,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 34",
+    "x": 3965.651611,
+    "y": 382.489502,
+    "z": 4322.047852,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 35",
+    "x": 3434.899902,
+    "y": 401.214874,
+    "z": 4012.877686,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 36",
+    "x": 3235.312988,
+    "y": 414.892639,
+    "z": 3965.719971,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 37",
+    "x": 3526.924072,
+    "y": 470.368103,
+    "z": 3597.235107,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 38",
+    "x": 3788.962402,
+    "y": 491.846069,
+    "z": 3785.976563,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 39",
+    "x": 3914.152588,
+    "y": 504.705078,
+    "z": 4860.27002,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 40",
+    "x": 4022.429688,
+    "y": 454.220215,
+    "z": 4601.486328,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 41",
+    "x": 1791.637451,
+    "y": 440.806183,
+    "z": 4906.984375,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 42",
+    "x": 2728.211426,
+    "y": 440.157715,
+    "z": 4644.818848,
+    "delay_ms": 0
+  },
+  {
+    "name": "TP WaypointAndStatueOfTheSeven 43",
+    "x": 3002.908447,
+    "y": 439.959045,
+    "z": 4367.655273,
+    "delay_ms": 0
+  }
+]

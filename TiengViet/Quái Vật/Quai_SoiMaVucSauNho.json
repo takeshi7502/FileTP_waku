@@ -1,0 +1,163 @@
+[
+  {
+    "name": "Quai SoiMaVucSauNho 1",
+    "x": -6739.039,
+    "y": 201.748,
+    "z": -2556.398,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 2",
+    "x": -6745.19,
+    "y": 205.775,
+    "z": -2687.623,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 3",
+    "x": -6460.724,
+    "y": 203.694,
+    "z": -2786.275,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 4",
+    "x": -6295.235,
+    "y": 250.42,
+    "z": -2788.377,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 5",
+    "x": -6319.72,
+    "y": 208.1,
+    "z": -2692.617,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 6",
+    "x": -6229.257,
+    "y": 230.735,
+    "z": -2508.064,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 7",
+    "x": -6178.313,
+    "y": 224.859,
+    "z": -2455.196,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 8",
+    "x": -6170.213,
+    "y": 201.363,
+    "z": -2426.133,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 9",
+    "x": -6004.685,
+    "y": 204.761,
+    "z": -2479.015,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 10",
+    "x": -6020.029,
+    "y": 184.494,
+    "z": -2867.157,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 11",
+    "x": -6014.917,
+    "y": 201.624,
+    "z": -3245.823,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 12",
+    "x": -5912.244,
+    "y": 173.657,
+    "z": -2600.383,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 13",
+    "x": -5777.128,
+    "y": 201.875,
+    "z": -2515.633,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 14",
+    "x": -5795.869,
+    "y": 201.79,
+    "z": -2481.636,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 15",
+    "x": -4954.54,
+    "y": 201.541,
+    "z": -2521.323,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 16",
+    "x": -688.808,
+    "y": 136.256,
+    "z": 3899.876,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 17",
+    "x": -440.686,
+    "y": 223.101,
+    "z": 3742.985,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 18",
+    "x": -414.671,
+    "y": 217.241,
+    "z": 3742.989,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 19",
+    "x": -425.726,
+    "y": 214.801,
+    "z": 3766.019,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 20",
+    "x": -387.293,
+    "y": 122.78,
+    "z": 3921.202,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 21",
+    "x": -382.491,
+    "y": 127.309,
+    "z": 3948.882,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 22",
+    "x": -2475.281,
+    "y": -13.398,
+    "z": 5511.158,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quai SoiMaVucSauNho 23",
+    "x": -2569.121,
+    "y": -13.408,
+    "z": 5618.238,
+    "delay_ms": 0
+  }
+]

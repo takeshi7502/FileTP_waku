@@ -1,0 +1,1675 @@
+[
+  {
+    "name": "NL NhuHoaLietDiem 1",
+    "x": -3778.749,
+    "y": 247.132,
+    "z": -2452.907,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 2",
+    "x": -3852.424,
+    "y": 214.715,
+    "z": -2102.417,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 3",
+    "x": -4086.63,
+    "y": 203.121,
+    "z": -1141.194,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 4",
+    "x": -3563.631,
+    "y": 204.647,
+    "z": -728.146,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 5",
+    "x": -286.495,
+    "y": 247.085,
+    "z": -992.988,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 6",
+    "x": -289.768,
+    "y": 201.917,
+    "z": -874.752,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 7",
+    "x": -94.904,
+    "y": 202.988,
+    "z": -883.713,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 8",
+    "x": 556.428,
+    "y": 209.138,
+    "z": -391.505,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 9",
+    "x": 585.847,
+    "y": 258.938,
+    "z": -311.292,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 10",
+    "x": 661.719,
+    "y": 288.043,
+    "z": -389.62,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 11",
+    "x": 723.817,
+    "y": 251.369,
+    "z": -332.589,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 12",
+    "x": 715.087,
+    "y": 225.068,
+    "z": -156.885,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 13",
+    "x": 979.899,
+    "y": 256.036,
+    "z": -292.989,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 14",
+    "x": 1013.368,
+    "y": 257.495,
+    "z": -189.584,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 15",
+    "x": 945.24,
+    "y": 218.656,
+    "z": -6.245,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 16",
+    "x": 1069.581,
+    "y": 206.864,
+    "z": 3.088,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 17",
+    "x": 1268.624,
+    "y": 201.692,
+    "z": 279.575,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 18",
+    "x": 1018.118,
+    "y": 202.213,
+    "z": 411.047,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 19",
+    "x": 1198.251,
+    "y": 201.352,
+    "z": 489.686,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 20",
+    "x": 775.927,
+    "y": 211.467,
+    "z": 613.984,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 21",
+    "x": 635.094,
+    "y": 214.95,
+    "z": 488.784,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 22",
+    "x": 537.285,
+    "y": 209.278,
+    "z": 461.366,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 23",
+    "x": 509.313,
+    "y": 207.399,
+    "z": 322.673,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 24",
+    "x": 681.186,
+    "y": 204.424,
+    "z": 268.178,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 25",
+    "x": 670.601,
+    "y": 206.017,
+    "z": 171.265,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 26",
+    "x": 410.552,
+    "y": 204.062,
+    "z": 184.739,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 27",
+    "x": 359.429,
+    "y": 220.747,
+    "z": 191.327,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 28",
+    "x": 211.868,
+    "y": 239.352,
+    "z": 127.031,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 29",
+    "x": 102.318,
+    "y": 257.51,
+    "z": 183.706,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 30",
+    "x": 158.086,
+    "y": 244.396,
+    "z": 221.856,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 31",
+    "x": -140.57,
+    "y": 286.212,
+    "z": 67.455,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 32",
+    "x": -267.005,
+    "y": 238.929,
+    "z": 79.698,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 33",
+    "x": 19.041,
+    "y": 270.756,
+    "z": 347.095,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 34",
+    "x": -92.297,
+    "y": 290.749,
+    "z": 595.542,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 35",
+    "x": -84.743,
+    "y": 336.266,
+    "z": 741.035,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 36",
+    "x": 21.206,
+    "y": 236.858,
+    "z": 818.245,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 37",
+    "x": 66.393,
+    "y": 213.068,
+    "z": 473.249,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 38",
+    "x": 364.7,
+    "y": 226.643,
+    "z": 395.159,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 39",
+    "x": 432.576,
+    "y": 216.48,
+    "z": 417.225,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 40",
+    "x": 539.151,
+    "y": 210.171,
+    "z": 471.721,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 41",
+    "x": 571.457,
+    "y": 203.073,
+    "z": 545.498,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 42",
+    "x": 508.668,
+    "y": 204.116,
+    "z": 617.29,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 43",
+    "x": 477.349,
+    "y": 208.915,
+    "z": 628.834,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 44",
+    "x": 452.251,
+    "y": 191.472,
+    "z": 801.84,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 45",
+    "x": 457.102,
+    "y": 200.127,
+    "z": 868.616,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 46",
+    "x": 802.781,
+    "y": 265.561,
+    "z": 1066.04,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 47",
+    "x": 759.564,
+    "y": 197.738,
+    "z": 1081.223,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 48",
+    "x": 640.35,
+    "y": 188.179,
+    "z": 1184.68,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 49",
+    "x": 464.81,
+    "y": 219.365,
+    "z": 939.055,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 50",
+    "x": 346.545,
+    "y": 186.491,
+    "z": 825.302,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 51",
+    "x": 232.414,
+    "y": 210.694,
+    "z": 912.815,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 52",
+    "x": 200.95,
+    "y": 207.529,
+    "z": 857.331,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 53",
+    "x": 176.969,
+    "y": 204.403,
+    "z": 839.821,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 54",
+    "x": 225.042,
+    "y": 209.814,
+    "z": 908.439,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 55",
+    "x": 229.445,
+    "y": 208.547,
+    "z": 942.474,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 56",
+    "x": 91.351,
+    "y": 260.132,
+    "z": 959.51,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 57",
+    "x": -454.203,
+    "y": 328.584,
+    "z": 1384.431,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 58",
+    "x": -578.716,
+    "y": 250.852,
+    "z": 1475.804,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 59",
+    "x": -711.819,
+    "y": 259.904,
+    "z": 1444.893,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 60",
+    "x": -761.117,
+    "y": 213.039,
+    "z": 1338.152,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 61",
+    "x": -955.308,
+    "y": 199.254,
+    "z": 901.296,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 62",
+    "x": -433.602,
+    "y": 244.134,
+    "z": 974.483,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 63",
+    "x": -280.884,
+    "y": 221.194,
+    "z": 770.99,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 64",
+    "x": -226.336,
+    "y": 181.898,
+    "z": 896.995,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 65",
+    "x": 190.086,
+    "y": 215.898,
+    "z": 1130.411,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 66",
+    "x": 740.525,
+    "y": 229.588,
+    "z": 1347.532,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 67",
+    "x": 605.015,
+    "y": 238.379,
+    "z": 1603.138,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 68",
+    "x": 469.648,
+    "y": 331.218,
+    "z": 1490.71,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 69",
+    "x": 403.178,
+    "y": 282.626,
+    "z": 1610.338,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 70",
+    "x": 384.063,
+    "y": 280.734,
+    "z": 1596.802,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 71",
+    "x": 370.046,
+    "y": 238.957,
+    "z": 1747.348,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 72",
+    "x": 49.378,
+    "y": 327.666,
+    "z": 1850.866,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 73",
+    "x": -42.291,
+    "y": 310.14,
+    "z": 1898.216,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 74",
+    "x": -574.7,
+    "y": 347.067,
+    "z": 2170.272,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 75",
+    "x": -604.37,
+    "y": 198.592,
+    "z": 2567.5,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 76",
+    "x": -734.826,
+    "y": 164.768,
+    "z": 2635.33,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 77",
+    "x": -876.354,
+    "y": 207.998,
+    "z": 2688.556,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 78",
+    "x": -1011.389,
+    "y": 222.33,
+    "z": 2745.897,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 79",
+    "x": -1373.718,
+    "y": 330.155,
+    "z": 2089.6,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 80",
+    "x": -1391.023,
+    "y": 337.99,
+    "z": 2084.274,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 81",
+    "x": -1405.193,
+    "y": 336.731,
+    "z": 2099.486,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 82",
+    "x": -1916.362,
+    "y": 14.183,
+    "z": 3182.416,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 83",
+    "x": -1919.044,
+    "y": 13.541,
+    "z": 3202.05,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 84",
+    "x": -1938.968,
+    "y": 364.783,
+    "z": 3470.005,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 85",
+    "x": -1174.157,
+    "y": 223.13,
+    "z": 3027.507,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 86",
+    "x": -686.003,
+    "y": 257.512,
+    "z": 3058.184,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 87",
+    "x": -563.132,
+    "y": 230.357,
+    "z": 3172.586,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 88",
+    "x": -666.393,
+    "y": 135.836,
+    "z": 3757.262,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 89",
+    "x": -647.843,
+    "y": 129.92,
+    "z": 3778.31,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 90",
+    "x": -560.291,
+    "y": 33.039,
+    "z": 3756.148,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 91",
+    "x": -598.723,
+    "y": 40.45,
+    "z": 3904.029,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 92",
+    "x": -584.853,
+    "y": 43.554,
+    "z": 3916.976,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 93",
+    "x": -692.736,
+    "y": 138.711,
+    "z": 4044.328,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 94",
+    "x": -683.381,
+    "y": 144.918,
+    "z": 4206.486,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 95",
+    "x": -717.496,
+    "y": 133.058,
+    "z": 4227.571,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 96",
+    "x": -735.022,
+    "y": 130.118,
+    "z": 4218.249,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 97",
+    "x": -1280.409,
+    "y": 231.014,
+    "z": 4310.348,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 98",
+    "x": -1267.741,
+    "y": 227.934,
+    "z": 4325.835,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 99",
+    "x": -1039.761,
+    "y": 16.541,
+    "z": 4737.829,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 100",
+    "x": -984.796,
+    "y": 6.702,
+    "z": 4831.3,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 101",
+    "x": -1362.828,
+    "y": 93.013,
+    "z": 4688.224,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 102",
+    "x": -1362.874,
+    "y": 91.409,
+    "z": 4708.082,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 103",
+    "x": -1543.265,
+    "y": 85.434,
+    "z": 4935.575,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 104",
+    "x": -1499.558,
+    "y": 80.706,
+    "z": 4987.937,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 105",
+    "x": -1489.858,
+    "y": 79.801,
+    "z": 5007.242,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 106",
+    "x": -1420.808,
+    "y": 55.035,
+    "z": 5329.024,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 107",
+    "x": -1402.773,
+    "y": 54.91,
+    "z": 5367.187,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 108",
+    "x": -1418.62,
+    "y": 57.508,
+    "z": 5371.428,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 109",
+    "x": -1476.535,
+    "y": -9.46,
+    "z": 5323.2,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 110",
+    "x": -102.563,
+    "y": 10.122,
+    "z": 5037.935,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 111",
+    "x": -213.493,
+    "y": 165.673,
+    "z": 5569.012,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 112",
+    "x": -107.678,
+    "y": 282.49,
+    "z": 5769.469,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 113",
+    "x": -515.291,
+    "y": 51.581,
+    "z": 5727.504,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 114",
+    "x": -1804.427,
+    "y": 152.893,
+    "z": 5649.438,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 115",
+    "x": -1817.105,
+    "y": 153.942,
+    "z": 5665.796,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 116",
+    "x": -1837.319,
+    "y": 154.004,
+    "z": 5664.428,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 117",
+    "x": -1840.724,
+    "y": 151.796,
+    "z": 5647.006,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 118",
+    "x": -1879.458,
+    "y": 149.899,
+    "z": 5534.335,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 119",
+    "x": -1950.965,
+    "y": 148.669,
+    "z": 5734.041,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 120",
+    "x": -2140.985,
+    "y": -53.176,
+    "z": 5826.99,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 121",
+    "x": -2155.094,
+    "y": -40.297,
+    "z": 5940.061,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 122",
+    "x": -2627.235,
+    "y": 3.257,
+    "z": 5914.473,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 123",
+    "x": -2589.023,
+    "y": 4.3,
+    "z": 5869.791,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 124",
+    "x": -2604.048,
+    "y": 21.477,
+    "z": 5349.925,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 125",
+    "x": -2711.047,
+    "y": 153.389,
+    "z": 5082.904,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 126",
+    "x": -3167.143,
+    "y": 328.226,
+    "z": 4801.974,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 127",
+    "x": -3084.675,
+    "y": 330.717,
+    "z": 4746.165,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 128",
+    "x": -3024.304,
+    "y": 325.39,
+    "z": 4665.276,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 129",
+    "x": -3054.915,
+    "y": 328.01,
+    "z": 4638.479,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 130",
+    "x": -2999.666,
+    "y": 317.793,
+    "z": 4653.508,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 131",
+    "x": -3001.99,
+    "y": 321.924,
+    "z": 4603.966,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 132",
+    "x": -2914.758,
+    "y": 288.754,
+    "z": 4615.991,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 133",
+    "x": -3228.659,
+    "y": 292.885,
+    "z": 4410.861,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 134",
+    "x": -2730.863,
+    "y": 220.341,
+    "z": 4280.218,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 135",
+    "x": -2753.057,
+    "y": 192.122,
+    "z": 4563.927,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 136",
+    "x": -2739.101,
+    "y": 192.714,
+    "z": 4571.205,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 137",
+    "x": -2684.414,
+    "y": 200.607,
+    "z": 4626.82,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 138",
+    "x": -2646.714,
+    "y": 225.941,
+    "z": 4797.374,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 139",
+    "x": -2581.795,
+    "y": 210.832,
+    "z": 4727.518,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 140",
+    "x": -2521.631,
+    "y": 192.77,
+    "z": 4581.638,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 141",
+    "x": -2200.354,
+    "y": 225.863,
+    "z": 4528.436,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 142",
+    "x": -2169.729,
+    "y": 139.062,
+    "z": 4954.622,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 143",
+    "x": -2097.782,
+    "y": 150.803,
+    "z": 4878.264,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 144",
+    "x": -1791.219,
+    "y": 99.188,
+    "z": 4897.491,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 145",
+    "x": -2129.53,
+    "y": 43.309,
+    "z": 4495.298,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 146",
+    "x": -2134.178,
+    "y": 47.108,
+    "z": 4480.653,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 147",
+    "x": -1700.582,
+    "y": 261.08,
+    "z": 4411.043,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 148",
+    "x": -1748.33,
+    "y": 343.491,
+    "z": 4175.729,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 149",
+    "x": -1754.012,
+    "y": 280.424,
+    "z": 4015.851,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 150",
+    "x": -1575.814,
+    "y": 276.802,
+    "z": 4052.156,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 151",
+    "x": -1375.0,
+    "y": 247.305,
+    "z": 4078.252,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 152",
+    "x": -1059.78,
+    "y": 340.551,
+    "z": 3980.559,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 153",
+    "x": -465.673,
+    "y": 230.198,
+    "z": 3973.586,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 154",
+    "x": -459.235,
+    "y": 216.686,
+    "z": 3881.509,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 155",
+    "x": -428.578,
+    "y": 226.072,
+    "z": 3891.195,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 156",
+    "x": -106.615,
+    "y": 322.358,
+    "z": 4243.499,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 157",
+    "x": -79.567,
+    "y": 56.023,
+    "z": 3884.774,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 158",
+    "x": -86.946,
+    "y": 201.811,
+    "z": 3021.449,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 159",
+    "x": -142.139,
+    "y": 235.091,
+    "z": 2926.459,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 160",
+    "x": 58.47,
+    "y": 366.961,
+    "z": 2156.288,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 161",
+    "x": 260.322,
+    "y": 354.777,
+    "z": 1908.795,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 162",
+    "x": 270.725,
+    "y": 351.794,
+    "z": 1923.547,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 163",
+    "x": 463.624,
+    "y": 298.794,
+    "z": 2099.786,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 164",
+    "x": 806.685,
+    "y": 337.114,
+    "z": 1853.375,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 165",
+    "x": 813.726,
+    "y": 325.286,
+    "z": 1535.027,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 166",
+    "x": 858.858,
+    "y": 348.344,
+    "z": 1492.158,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 167",
+    "x": 776.771,
+    "y": 286.569,
+    "z": 1388.596,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 168",
+    "x": 874.439,
+    "y": 223.804,
+    "z": 1218.755,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 169",
+    "x": 970.417,
+    "y": 308.722,
+    "z": 1204.976,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 170",
+    "x": 1199.509,
+    "y": 255.74,
+    "z": 1234.02,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 171",
+    "x": 1506.714,
+    "y": 209.424,
+    "z": 1116.37,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 172",
+    "x": 1516.839,
+    "y": 206.69,
+    "z": 1104.124,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 173",
+    "x": 2534.099,
+    "y": 227.609,
+    "z": 492.057,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 174",
+    "x": 2427.32,
+    "y": 223.545,
+    "z": 414.165,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 175",
+    "x": 2420.023,
+    "y": 226.638,
+    "z": 327.213,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 176",
+    "x": 2453.496,
+    "y": 224.776,
+    "z": 298.081,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 177",
+    "x": 2454.563,
+    "y": 220.437,
+    "z": 233.711,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 178",
+    "x": 2593.167,
+    "y": 207.356,
+    "z": 300.377,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 179",
+    "x": 2644.929,
+    "y": 207.825,
+    "z": 320.276,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 180",
+    "x": 2754.527,
+    "y": 210.909,
+    "z": 282.557,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 181",
+    "x": 2900.377,
+    "y": 226.243,
+    "z": 338.731,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 182",
+    "x": 2858.095,
+    "y": 209.946,
+    "z": 174.634,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 183",
+    "x": 2817.919,
+    "y": 207.825,
+    "z": 2.006,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 184",
+    "x": 2558.189,
+    "y": 209.044,
+    "z": -65.082,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 185",
+    "x": 2679.36,
+    "y": 210.216,
+    "z": -135.183,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 186",
+    "x": 2643.439,
+    "y": 207.45,
+    "z": -523.929,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 187",
+    "x": 2057.756,
+    "y": 210.154,
+    "z": -716.185,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 188",
+    "x": 2031.812,
+    "y": 231.979,
+    "z": -675.941,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 189",
+    "x": 2056.676,
+    "y": 244.743,
+    "z": -613.678,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 190",
+    "x": 2213.636,
+    "y": 245.764,
+    "z": -411.374,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 191",
+    "x": 2231.26,
+    "y": 269.048,
+    "z": -287.019,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 192",
+    "x": 2111.923,
+    "y": 241.611,
+    "z": -443.499,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 193",
+    "x": 1958.847,
+    "y": 247.041,
+    "z": -357.728,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 194",
+    "x": 2328.134,
+    "y": 262.875,
+    "z": -73.287,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 195",
+    "x": 2334.305,
+    "y": 235.439,
+    "z": -54.743,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 196",
+    "x": 2183.258,
+    "y": 253.657,
+    "z": -57.089,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 197",
+    "x": 2061.318,
+    "y": 206.391,
+    "z": -35.522,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 198",
+    "x": 1781.91,
+    "y": 273.59,
+    "z": -74.088,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 199",
+    "x": 1687.273,
+    "y": 281.866,
+    "z": -33.804,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 200",
+    "x": 1624.862,
+    "y": 267.548,
+    "z": -8.196,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 201",
+    "x": 1757.498,
+    "y": 210.911,
+    "z": 45.812,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 202",
+    "x": 1633.749,
+    "y": 206.931,
+    "z": 126.961,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 203",
+    "x": 1598.205,
+    "y": 251.923,
+    "z": 261.874,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 204",
+    "x": 1618.522,
+    "y": 314.413,
+    "z": 408.646,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 205",
+    "x": 1587.903,
+    "y": 301.602,
+    "z": 185.471,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 206",
+    "x": 1564.161,
+    "y": 242.752,
+    "z": 175.555,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 207",
+    "x": 1408.284,
+    "y": 218.503,
+    "z": 100.008,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 208",
+    "x": 1452.495,
+    "y": 222.101,
+    "z": 75.447,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 209",
+    "x": 1482.806,
+    "y": 255.801,
+    "z": -140.05,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 210",
+    "x": 1519.865,
+    "y": 255.978,
+    "z": -164.589,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 211",
+    "x": 1531.226,
+    "y": 272.447,
+    "z": -84.447,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 212",
+    "x": 1668.296,
+    "y": 251.038,
+    "z": -133.028,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 213",
+    "x": 1796.945,
+    "y": 247.457,
+    "z": -523.638,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 214",
+    "x": 1821.554,
+    "y": 243.481,
+    "z": -515.933,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 215",
+    "x": 1824.941,
+    "y": 244.031,
+    "z": -534.702,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 216",
+    "x": 1752.653,
+    "y": 241.74,
+    "z": -626.024,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 217",
+    "x": 1697.853,
+    "y": 257.339,
+    "z": -675.419,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 218",
+    "x": 2208.996,
+    "y": 235.707,
+    "z": -1299.108,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 219",
+    "x": 2679.681,
+    "y": 233.574,
+    "z": -1099.355,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 220",
+    "x": 2669.733,
+    "y": 287.047,
+    "z": -1421.495,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 221",
+    "x": 2749.351,
+    "y": 284.711,
+    "z": -1548.492,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 222",
+    "x": 2906.718,
+    "y": 263.983,
+    "z": -1593.72,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 223",
+    "x": 2927.021,
+    "y": 235.504,
+    "z": -1698.923,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 224",
+    "x": 2151.107,
+    "y": 236.018,
+    "z": -1654.959,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 225",
+    "x": 2068.553,
+    "y": 225.387,
+    "z": -1588.623,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 226",
+    "x": 1688.573,
+    "y": 219.74,
+    "z": -1491.635,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 227",
+    "x": 1613.128,
+    "y": 247.626,
+    "z": -1607.411,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 228",
+    "x": 1655.413,
+    "y": 249.024,
+    "z": -1330.533,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 229",
+    "x": 1665.618,
+    "y": 254.01,
+    "z": -1315.706,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 230",
+    "x": 1712.25,
+    "y": 263.958,
+    "z": -1291.043,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 231",
+    "x": 1525.058,
+    "y": 292.553,
+    "z": -1227.314,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 232",
+    "x": 1458.327,
+    "y": 291.288,
+    "z": -1310.439,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 233",
+    "x": 1483.221,
+    "y": 263.216,
+    "z": -1360.919,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 234",
+    "x": 1204.0,
+    "y": 300.519,
+    "z": -1397.575,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 235",
+    "x": 1214.167,
+    "y": 268.046,
+    "z": -1699.963,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 236",
+    "x": 1449.077,
+    "y": 312.778,
+    "z": -1945.099,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 237",
+    "x": 1476.137,
+    "y": 308.069,
+    "z": -1925.914,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 238",
+    "x": 1499.827,
+    "y": 310.98,
+    "z": -1950.437,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL NhuHoaLietDiem 239",
+    "x": 1490.847,
+    "y": 331.872,
+    "z": -1991.252,
+    "delay_ms": 0
+  }
+]

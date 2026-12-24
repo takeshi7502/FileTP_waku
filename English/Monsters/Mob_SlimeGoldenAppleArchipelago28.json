@@ -1,0 +1,331 @@
+[
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 1",
+    "x": -434.061,
+    "y": 114.761,
+    "z": -692.826,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 2",
+    "x": -337.547,
+    "y": 123.188,
+    "z": -726.168,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 3",
+    "x": -368.88,
+    "y": 123.316,
+    "z": -692.644,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 4",
+    "x": -350.07,
+    "y": 191.543,
+    "z": -628.665,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 5",
+    "x": -298.619,
+    "y": 135.098,
+    "z": -664.769,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 6",
+    "x": -280.208,
+    "y": 121.136,
+    "z": -691.57,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 7",
+    "x": -287.673,
+    "y": 121.221,
+    "z": -625.925,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 8",
+    "x": -342.088,
+    "y": 121.354,
+    "z": -554.788,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 9",
+    "x": -424.971,
+    "y": 120.964,
+    "z": -641.487,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 10",
+    "x": -448.369,
+    "y": 121.115,
+    "z": -601.675,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 11",
+    "x": -435.291,
+    "y": 121.099,
+    "z": -543.135,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 12",
+    "x": -404.432,
+    "y": 124.898,
+    "z": -354.139,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 13",
+    "x": -743.017,
+    "y": 121.0,
+    "z": -196.757,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 14",
+    "x": -734.284,
+    "y": 123.06,
+    "z": -180.978,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 15",
+    "x": -682.897,
+    "y": 129.935,
+    "z": -199.409,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 16",
+    "x": -684.312,
+    "y": 150.098,
+    "z": -158.846,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 17",
+    "x": -689.413,
+    "y": 173.167,
+    "z": -137.425,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 18",
+    "x": -694.793,
+    "y": 124.187,
+    "z": -69.649,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 19",
+    "x": -652.709,
+    "y": 121.0,
+    "z": -70.356,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 20",
+    "x": -668.894,
+    "y": 197.06,
+    "z": -15.549,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 21",
+    "x": -672.594,
+    "y": 203.167,
+    "z": 3.473,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 22",
+    "x": -689.096,
+    "y": 193.861,
+    "z": 21.379,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 23",
+    "x": -690.956,
+    "y": 195.717,
+    "z": 53.579,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 24",
+    "x": -670.912,
+    "y": 121.203,
+    "z": 52.321,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 25",
+    "x": -722.74,
+    "y": 121.0,
+    "z": 52.307,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 26",
+    "x": -793.036,
+    "y": 121.595,
+    "z": 145.707,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 27",
+    "x": -273.517,
+    "y": 121.007,
+    "z": 486.911,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 28",
+    "x": 142.126,
+    "y": 126.35,
+    "z": 287.951,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 29",
+    "x": 272.174,
+    "y": 121.476,
+    "z": 346.996,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 30",
+    "x": 366.235,
+    "y": 147.412,
+    "z": 423.474,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 31",
+    "x": 334.975,
+    "y": 212.336,
+    "z": 199.043,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 32",
+    "x": 349.461,
+    "y": 121.265,
+    "z": 214.229,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 33",
+    "x": 295.369,
+    "y": 122.746,
+    "z": 164.496,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 34",
+    "x": 180.253,
+    "y": 121.574,
+    "z": 131.495,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 35",
+    "x": -219.013,
+    "y": 123.173,
+    "z": -42.16,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 36",
+    "x": -171.26,
+    "y": 127.19,
+    "z": -345.622,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 37",
+    "x": -143.83,
+    "y": 127.14,
+    "z": -369.309,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 38",
+    "x": 81.833,
+    "y": 122.254,
+    "z": -124.915,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 39",
+    "x": 490.77,
+    "y": 121.0,
+    "z": -28.518,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 40",
+    "x": 517.685,
+    "y": 121.0,
+    "z": -161.043,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 41",
+    "x": 391.382,
+    "y": 121.0,
+    "z": -366.721,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 42",
+    "x": 482.156,
+    "y": 129.022,
+    "z": -435.52,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 43",
+    "x": 553.197,
+    "y": 124.521,
+    "z": -487.697,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 44",
+    "x": 414.827,
+    "y": 121.631,
+    "z": -538.709,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 45",
+    "x": -63.058,
+    "y": 127.665,
+    "z": -656.536,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 46",
+    "x": -56.315,
+    "y": 122.652,
+    "z": -814.773,
+    "delay_ms": 0
+  },
+  {
+    "name": "Mob SlimeGoldenAppleArchipelago28 47",
+    "x": -140.423,
+    "y": 123.2,
+    "z": -927.448,
+    "delay_ms": 0
+  }
+]

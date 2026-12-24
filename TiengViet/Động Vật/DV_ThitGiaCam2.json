@@ -1,0 +1,2928 @@
+[
+  {
+    "name": "DV ThitGiaCam2 1",
+    "x": -2037.563,
+    "y": 178.351,
+    "z": 5148.356,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 2",
+    "x": -1976.061,
+    "y": 135.462,
+    "z": 5183.075,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 3",
+    "x": -1986.869,
+    "y": 134.719,
+    "z": 5154.127,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 4",
+    "x": -1744.291,
+    "y": 116.285,
+    "z": 5085.909,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 5",
+    "x": -1737.619,
+    "y": 115.848,
+    "z": 5067.868,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 6",
+    "x": -1993.732,
+    "y": 168.428,
+    "z": 4844.571,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 7",
+    "x": -1921.195,
+    "y": 286.604,
+    "z": 4538.614,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 8",
+    "x": -2654.391,
+    "y": 96.72,
+    "z": 4601.153,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 9",
+    "x": -2837.933,
+    "y": 19.974,
+    "z": 4520.74,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 10",
+    "x": -2485.49,
+    "y": 254.348,
+    "z": 4179.374,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 11",
+    "x": -2526.547,
+    "y": 260.267,
+    "z": 4137.251,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 12",
+    "x": -2295.787,
+    "y": 337.829,
+    "z": 4018.578,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 13",
+    "x": -974.933,
+    "y": 52.016,
+    "z": 4651.038,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 14",
+    "x": -291.185,
+    "y": 201.256,
+    "z": 3577.606,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 15",
+    "x": -327.933,
+    "y": 229.92,
+    "z": 3564.073,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 16",
+    "x": -453.973,
+    "y": 157.98,
+    "z": 3603.28,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 17",
+    "x": -476.819,
+    "y": 159.089,
+    "z": 3634.914,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 18",
+    "x": -498.499,
+    "y": 157.955,
+    "z": 3585.731,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 19",
+    "x": -835.218,
+    "y": 201.265,
+    "z": 3028.615,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 20",
+    "x": -848.193,
+    "y": 201.95,
+    "z": 3014.542,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 21",
+    "x": -849.536,
+    "y": 201.0,
+    "z": 2985.874,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 22",
+    "x": -1035.434,
+    "y": 298.801,
+    "z": 2968.877,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 23",
+    "x": -758.84,
+    "y": 201.051,
+    "z": 2914.819,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 24",
+    "x": -747.021,
+    "y": 203.263,
+    "z": 2879.883,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 25",
+    "x": -699.36,
+    "y": 201.0,
+    "z": 2875.79,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 26",
+    "x": -638.508,
+    "y": 201.077,
+    "z": 2798.88,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 27",
+    "x": -590.972,
+    "y": 201.039,
+    "z": 2779.158,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 28",
+    "x": -208.343,
+    "y": 201.523,
+    "z": 2745.381,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 29",
+    "x": 76.711,
+    "y": 247.5,
+    "z": 2837.29,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 30",
+    "x": 91.92,
+    "y": 249.653,
+    "z": 2839.918,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 31",
+    "x": 86.843,
+    "y": 249.078,
+    "z": 2879.566,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 32",
+    "x": 42.98,
+    "y": 248.513,
+    "z": 2938.529,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 33",
+    "x": 89.941,
+    "y": 248.319,
+    "z": 2943.297,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 34",
+    "x": 105.362,
+    "y": 249.194,
+    "z": 2855.639,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 35",
+    "x": 114.848,
+    "y": 250.006,
+    "z": 2834.839,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 36",
+    "x": 87.155,
+    "y": 248.199,
+    "z": 2798.456,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 37",
+    "x": 101.829,
+    "y": 250.619,
+    "z": 2768.808,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 38",
+    "x": 58.594,
+    "y": 163.895,
+    "z": 2701.221,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 39",
+    "x": 91.42,
+    "y": 163.787,
+    "z": 2687.206,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 40",
+    "x": -200.928,
+    "y": 201.011,
+    "z": 2640.582,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 41",
+    "x": -307.744,
+    "y": 133.061,
+    "z": 2480.198,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 42",
+    "x": -504.524,
+    "y": 135.331,
+    "z": 2504.769,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 43",
+    "x": -648.864,
+    "y": 133.747,
+    "z": 2580.376,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 44",
+    "x": -679.897,
+    "y": 133.623,
+    "z": 2612.185,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 45",
+    "x": -679.073,
+    "y": 132.891,
+    "z": 2559.641,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 46",
+    "x": -857.863,
+    "y": 133.0,
+    "z": 2460.996,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 47",
+    "x": -862.133,
+    "y": 161.907,
+    "z": 2351.823,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 48",
+    "x": -848.597,
+    "y": 160.0,
+    "z": 2264.926,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 49",
+    "x": -1415.673,
+    "y": 278.205,
+    "z": 2573.036,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 50",
+    "x": -1420.555,
+    "y": 274.664,
+    "z": 2556.547,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 51",
+    "x": -1582.353,
+    "y": 522.189,
+    "z": 2183.196,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 52",
+    "x": -718.823,
+    "y": 377.749,
+    "z": 2074.009,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 53",
+    "x": -717.532,
+    "y": 379.415,
+    "z": 2054.708,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 54",
+    "x": -690.303,
+    "y": 270.0,
+    "z": 2042.127,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 55",
+    "x": -777.568,
+    "y": 225.31,
+    "z": 2022.669,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 56",
+    "x": -736.162,
+    "y": 145.919,
+    "z": 1936.591,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 57",
+    "x": -775.142,
+    "y": 143.015,
+    "z": 1900.55,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 58",
+    "x": -806.01,
+    "y": 217.548,
+    "z": 1900.709,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 59",
+    "x": -874.994,
+    "y": 151.159,
+    "z": 1820.95,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 60",
+    "x": -755.167,
+    "y": 109.296,
+    "z": 1813.806,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 61",
+    "x": -791.65,
+    "y": 197.069,
+    "z": 1765.404,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 62",
+    "x": -799.386,
+    "y": 195.333,
+    "z": 1649.478,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 63",
+    "x": -791.255,
+    "y": 194.81,
+    "z": 1569.085,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 64",
+    "x": -713.218,
+    "y": 185.125,
+    "z": 1520.445,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 65",
+    "x": -709.205,
+    "y": 193.344,
+    "z": 1506.783,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 66",
+    "x": -681.52,
+    "y": 214.885,
+    "z": 1445.555,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 67",
+    "x": -576.023,
+    "y": 279.748,
+    "z": 1442.745,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 68",
+    "x": -569.408,
+    "y": 225.091,
+    "z": 1042.213,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 69",
+    "x": -553.654,
+    "y": 225.739,
+    "z": 1043.573,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 70",
+    "x": -445.391,
+    "y": 241.784,
+    "z": 1022.894,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 71",
+    "x": -389.074,
+    "y": 340.441,
+    "z": 1339.047,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 72",
+    "x": -152.587,
+    "y": 281.229,
+    "z": 1400.858,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 73",
+    "x": -486.802,
+    "y": 214.784,
+    "z": 1609.699,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 74",
+    "x": -467.032,
+    "y": 269.379,
+    "z": 1965.432,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 75",
+    "x": -434.031,
+    "y": 278.987,
+    "z": 1965.343,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 76",
+    "x": -18.621,
+    "y": 309.819,
+    "z": 1865.612,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 77",
+    "x": -18.731,
+    "y": 298.267,
+    "z": 1704.827,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 78",
+    "x": -70.354,
+    "y": 318.692,
+    "z": 1576.042,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 79",
+    "x": -58.088,
+    "y": 315.021,
+    "z": 1593.357,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 80",
+    "x": 71.048,
+    "y": 274.655,
+    "z": 1675.535,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 81",
+    "x": 114.159,
+    "y": 257.362,
+    "z": 1641.903,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 82",
+    "x": 216.215,
+    "y": 286.398,
+    "z": 1594.792,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 83",
+    "x": 181.757,
+    "y": 237.683,
+    "z": 1046.996,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 84",
+    "x": 273.448,
+    "y": 186.419,
+    "z": 1355.966,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 85",
+    "x": 275.644,
+    "y": 188.949,
+    "z": 1415.973,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 86",
+    "x": 286.197,
+    "y": 186.449,
+    "z": 1434.107,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 87",
+    "x": 294.998,
+    "y": 198.926,
+    "z": 1507.325,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 88",
+    "x": 314.494,
+    "y": 231.93,
+    "z": 1652.032,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 89",
+    "x": 378.016,
+    "y": 231.7,
+    "z": 1685.124,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 90",
+    "x": 409.109,
+    "y": 231.7,
+    "z": 1709.083,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 91",
+    "x": 482.642,
+    "y": 299.607,
+    "z": 1968.366,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 92",
+    "x": 138.299,
+    "y": 421.488,
+    "z": 1992.14,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 93",
+    "x": 118.184,
+    "y": 433.847,
+    "z": 2039.656,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 94",
+    "x": 59.667,
+    "y": 454.56,
+    "z": 2072.801,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 95",
+    "x": 146.921,
+    "y": 274.034,
+    "z": 2264.89,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 96",
+    "x": 208.21,
+    "y": 330.307,
+    "z": 2373.485,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 97",
+    "x": 287.67,
+    "y": 274.925,
+    "z": 2294.444,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 98",
+    "x": 421.687,
+    "y": 249.139,
+    "z": 2240.282,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 99",
+    "x": 497.052,
+    "y": 308.601,
+    "z": 2017.218,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 100",
+    "x": 490.951,
+    "y": 305.776,
+    "z": 1942.132,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 101",
+    "x": 543.476,
+    "y": 232.96,
+    "z": 1725.802,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 102",
+    "x": 557.399,
+    "y": 276.782,
+    "z": 1741.342,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 103",
+    "x": 682.881,
+    "y": 292.043,
+    "z": 1714.219,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 104",
+    "x": 676.187,
+    "y": 412.0,
+    "z": 1860.213,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 105",
+    "x": 661.614,
+    "y": 416.663,
+    "z": 1880.091,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 106",
+    "x": 769.828,
+    "y": 363.85,
+    "z": 1898.616,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 107",
+    "x": 759.978,
+    "y": 307.495,
+    "z": 1744.508,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 108",
+    "x": 870.923,
+    "y": 234.219,
+    "z": 1819.628,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 109",
+    "x": 875.607,
+    "y": 231.7,
+    "z": 1796.458,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 110",
+    "x": 888.323,
+    "y": 233.519,
+    "z": 1805.76,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 111",
+    "x": 900.708,
+    "y": 232.791,
+    "z": 1816.246,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 112",
+    "x": 888.93,
+    "y": 240.858,
+    "z": 1795.916,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 113",
+    "x": 876.9,
+    "y": 231.7,
+    "z": 1759.962,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 114",
+    "x": 915.613,
+    "y": 232.387,
+    "z": 1702.816,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 115",
+    "x": 951.275,
+    "y": 232.266,
+    "z": 1697.425,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 116",
+    "x": 955.115,
+    "y": 352.671,
+    "z": 1742.793,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 117",
+    "x": 771.725,
+    "y": 320.367,
+    "z": 1526.6,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 118",
+    "x": 632.445,
+    "y": 188.784,
+    "z": 1208.18,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 119",
+    "x": 707.632,
+    "y": 167.906,
+    "z": 1158.806,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 120",
+    "x": 645.944,
+    "y": 223.139,
+    "z": 968.203,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 121",
+    "x": 719.495,
+    "y": 237.959,
+    "z": 908.279,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 122",
+    "x": 774.367,
+    "y": 262.526,
+    "z": 973.399,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 123",
+    "x": 757.259,
+    "y": 251.406,
+    "z": 1042.523,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 124",
+    "x": 759.291,
+    "y": 253.966,
+    "z": 1066.972,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 125",
+    "x": 919.645,
+    "y": 397.813,
+    "z": 1356.483,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 126",
+    "x": 1156.695,
+    "y": 291.118,
+    "z": 1361.923,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 127",
+    "x": 1192.08,
+    "y": 290.978,
+    "z": 1296.799,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 128",
+    "x": 1202.38,
+    "y": 297.917,
+    "z": 1285.91,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 129",
+    "x": 1267.124,
+    "y": 307.174,
+    "z": 1406.5,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 130",
+    "x": 1247.914,
+    "y": 289.126,
+    "z": 1348.257,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 131",
+    "x": 1458.185,
+    "y": 230.215,
+    "z": 1409.644,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 132",
+    "x": 1490.049,
+    "y": 242.137,
+    "z": 1441.373,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 133",
+    "x": 1490.45,
+    "y": 279.18,
+    "z": 1454.234,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 134",
+    "x": 1557.197,
+    "y": 228.779,
+    "z": 1393.403,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 135",
+    "x": 1519.108,
+    "y": 230.826,
+    "z": 1251.927,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 136",
+    "x": 1579.876,
+    "y": 225.402,
+    "z": 1215.826,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 137",
+    "x": 1444.949,
+    "y": 221.378,
+    "z": 1148.923,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 138",
+    "x": 1493.487,
+    "y": 214.789,
+    "z": 1103.444,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 139",
+    "x": 1566.874,
+    "y": 201.28,
+    "z": 1095.782,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 140",
+    "x": 1543.781,
+    "y": 201.233,
+    "z": 1073.852,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 141",
+    "x": 1181.144,
+    "y": 210.512,
+    "z": 913.196,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 142",
+    "x": 1185.066,
+    "y": 208.069,
+    "z": 874.37,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 143",
+    "x": 1144.691,
+    "y": 217.757,
+    "z": 870.294,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 144",
+    "x": 911.554,
+    "y": 227.938,
+    "z": 924.366,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 145",
+    "x": 943.525,
+    "y": 229.86,
+    "z": 873.959,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 146",
+    "x": 1038.575,
+    "y": 201.116,
+    "z": 691.904,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 147",
+    "x": 1001.217,
+    "y": 201.526,
+    "z": 643.922,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 148",
+    "x": 1163.908,
+    "y": 216.461,
+    "z": 556.397,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 149",
+    "x": 718.854,
+    "y": 269.735,
+    "z": 743.451,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 150",
+    "x": 712.291,
+    "y": 223.562,
+    "z": 687.149,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 151",
+    "x": 621.484,
+    "y": 201.65,
+    "z": 542.858,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 152",
+    "x": 408.114,
+    "y": 212.952,
+    "z": 692.64,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 153",
+    "x": 246.529,
+    "y": 201.957,
+    "z": 703.956,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 154",
+    "x": 173.26,
+    "y": 202.969,
+    "z": 703.174,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 155",
+    "x": 123.884,
+    "y": 205.957,
+    "z": 692.22,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 156",
+    "x": 202.442,
+    "y": 201.675,
+    "z": 791.23,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 157",
+    "x": 235.156,
+    "y": 236.038,
+    "z": 853.966,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 158",
+    "x": 132.3,
+    "y": 266.203,
+    "z": 952.094,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 159",
+    "x": 96.442,
+    "y": 252.998,
+    "z": 896.866,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 160",
+    "x": -1.129,
+    "y": 237.215,
+    "z": 687.79,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 161",
+    "x": 88.986,
+    "y": 208.337,
+    "z": 661.13,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 162",
+    "x": 29.908,
+    "y": 203.557,
+    "z": 519.308,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 163",
+    "x": -215.982,
+    "y": 276.226,
+    "z": 227.588,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 164",
+    "x": -255.265,
+    "y": 261.549,
+    "z": 295.789,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 165",
+    "x": -320.665,
+    "y": 214.809,
+    "z": 246.795,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 166",
+    "x": -340.776,
+    "y": 214.769,
+    "z": 239.057,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 167",
+    "x": -274.993,
+    "y": 202.881,
+    "z": 144.969,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 168",
+    "x": -234.801,
+    "y": 287.056,
+    "z": 80.883,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 169",
+    "x": 138.538,
+    "y": 207.008,
+    "z": 428.42,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 170",
+    "x": 277.732,
+    "y": 203.242,
+    "z": 545.759,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 171",
+    "x": 434.534,
+    "y": 212.638,
+    "z": 314.434,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 172",
+    "x": 279.885,
+    "y": 206.115,
+    "z": 41.449,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 173",
+    "x": 215.511,
+    "y": 204.765,
+    "z": -53.986,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 174",
+    "x": 424.902,
+    "y": 202.24,
+    "z": -149.008,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 175",
+    "x": 522.727,
+    "y": 202.778,
+    "z": -60.852,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 176",
+    "x": 571.023,
+    "y": 210.623,
+    "z": -88.076,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 177",
+    "x": 502.097,
+    "y": 200.946,
+    "z": -219.089,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 178",
+    "x": 488.781,
+    "y": 201.222,
+    "z": -267.021,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 179",
+    "x": 424.003,
+    "y": 203.527,
+    "z": -257.587,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 180",
+    "x": -14.864,
+    "y": 203.773,
+    "z": -122.534,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 181",
+    "x": -122.666,
+    "y": 257.194,
+    "z": -178.155,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 182",
+    "x": -102.312,
+    "y": 260.328,
+    "z": -191.976,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 183",
+    "x": -107.848,
+    "y": 258.664,
+    "z": -221.547,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 184",
+    "x": -262.486,
+    "y": 204.697,
+    "z": -842.509,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 185",
+    "x": -295.3,
+    "y": 201.744,
+    "z": -825.532,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 186",
+    "x": -294.688,
+    "y": 201.055,
+    "z": -860.388,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 187",
+    "x": -287.346,
+    "y": 246.5,
+    "z": -913.11,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 188",
+    "x": -249.389,
+    "y": 278.655,
+    "z": -997.46,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 189",
+    "x": -238.256,
+    "y": 261.822,
+    "z": -956.487,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 190",
+    "x": -231.229,
+    "y": 201.392,
+    "z": -927.074,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 191",
+    "x": -172.843,
+    "y": 201.0,
+    "z": -958.703,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 192",
+    "x": -179.077,
+    "y": 206.801,
+    "z": -928.565,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 193",
+    "x": -52.759,
+    "y": 203.317,
+    "z": -932.359,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 194",
+    "x": -35.296,
+    "y": 201.0,
+    "z": -885.517,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 195",
+    "x": 488.408,
+    "y": 209.205,
+    "z": -425.574,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 196",
+    "x": 588.422,
+    "y": 255.83,
+    "z": -348.828,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 197",
+    "x": 574.768,
+    "y": 252.711,
+    "z": -282.629,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 198",
+    "x": 625.209,
+    "y": 331.482,
+    "z": -251.658,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 199",
+    "x": 591.619,
+    "y": 261.501,
+    "z": -158.827,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 200",
+    "x": 583.539,
+    "y": 206.548,
+    "z": -71.491,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 201",
+    "x": 501.499,
+    "y": 198.49,
+    "z": 235.441,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 202",
+    "x": 534.128,
+    "y": 215.57,
+    "z": 408.424,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 203",
+    "x": 608.027,
+    "y": 208.98,
+    "z": 411.07,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 204",
+    "x": 606.017,
+    "y": 202.589,
+    "z": 428.602,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 205",
+    "x": 1114.616,
+    "y": 202.214,
+    "z": 246.701,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 206",
+    "x": 1255.621,
+    "y": 202.932,
+    "z": 394.015,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 207",
+    "x": 1294.417,
+    "y": 201.066,
+    "z": 331.232,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 208",
+    "x": 1303.483,
+    "y": 202.577,
+    "z": 287.72,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 209",
+    "x": 1642.644,
+    "y": 240.097,
+    "z": 754.826,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 210",
+    "x": 1792.214,
+    "y": 213.44,
+    "z": 623.335,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 211",
+    "x": 1936.595,
+    "y": 244.497,
+    "z": 617.414,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 212",
+    "x": 1802.611,
+    "y": 234.052,
+    "z": 551.31,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 213",
+    "x": 1718.395,
+    "y": 258.593,
+    "z": 236.843,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 214",
+    "x": 1727.839,
+    "y": 203.778,
+    "z": 129.581,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 215",
+    "x": 1727.503,
+    "y": 213.764,
+    "z": 95.744,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 216",
+    "x": 1558.54,
+    "y": 234.4,
+    "z": -138.495,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 217",
+    "x": 1427.689,
+    "y": 216.005,
+    "z": 30.783,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 218",
+    "x": 1199.952,
+    "y": 201.567,
+    "z": -162.213,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 219",
+    "x": 1351.723,
+    "y": 414.241,
+    "z": -889.707,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 220",
+    "x": 1262.95,
+    "y": 381.103,
+    "z": -840.238,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 221",
+    "x": 833.262,
+    "y": 405.569,
+    "z": -615.371,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 222",
+    "x": 832.329,
+    "y": 331.114,
+    "z": -647.842,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 223",
+    "x": 641.978,
+    "y": 203.323,
+    "z": -713.689,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 224",
+    "x": 658.709,
+    "y": 205.947,
+    "z": -741.814,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 225",
+    "x": 601.222,
+    "y": 203.58,
+    "z": -769.777,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 226",
+    "x": 747.915,
+    "y": 202.83,
+    "z": -1031.477,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 227",
+    "x": 697.815,
+    "y": 201.598,
+    "z": -1018.385,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 228",
+    "x": 734.749,
+    "y": 201.565,
+    "z": -1062.35,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 229",
+    "x": 615.625,
+    "y": 200.784,
+    "z": -1095.047,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 230",
+    "x": 579.848,
+    "y": 201.599,
+    "z": -1133.156,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 231",
+    "x": 544.17,
+    "y": 201.877,
+    "z": -1158.12,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 232",
+    "x": 585.654,
+    "y": 201.8,
+    "z": -1206.09,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 233",
+    "x": 744.581,
+    "y": 200.774,
+    "z": -1262.248,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 234",
+    "x": 795.162,
+    "y": 201.158,
+    "z": -1297.354,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 235",
+    "x": 1238.598,
+    "y": 321.233,
+    "z": -1241.768,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 236",
+    "x": 1392.09,
+    "y": 322.333,
+    "z": -1194.145,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 237",
+    "x": 1383.056,
+    "y": 321.874,
+    "z": -1338.694,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 238",
+    "x": 1486.322,
+    "y": 286.733,
+    "z": -1341.908,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 239",
+    "x": 1539.277,
+    "y": 300.799,
+    "z": -1101.933,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 240",
+    "x": 1810.146,
+    "y": 255.587,
+    "z": -962.816,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 241",
+    "x": 1860.231,
+    "y": 269.535,
+    "z": -936.301,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 242",
+    "x": 1861.781,
+    "y": 252.284,
+    "z": -914.086,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 243",
+    "x": 1771.924,
+    "y": 272.2,
+    "z": -845.337,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 244",
+    "x": 1619.522,
+    "y": 268.345,
+    "z": -756.462,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 245",
+    "x": 1711.913,
+    "y": 274.387,
+    "z": -707.028,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 246",
+    "x": 1761.867,
+    "y": 267.287,
+    "z": -685.172,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 247",
+    "x": 2031.415,
+    "y": 262.937,
+    "z": -367.767,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 248",
+    "x": 2246.416,
+    "y": 238.67,
+    "z": -495.355,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 249",
+    "x": 2623.091,
+    "y": 282.114,
+    "z": -365.819,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 250",
+    "x": 2705.684,
+    "y": 248.173,
+    "z": -425.138,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 251",
+    "x": 1998.744,
+    "y": 219.574,
+    "z": -801.554,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 252",
+    "x": 1928.389,
+    "y": 256.916,
+    "z": -844.979,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 253",
+    "x": 1978.362,
+    "y": 246.518,
+    "z": -1025.085,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 254",
+    "x": 1881.652,
+    "y": 224.577,
+    "z": -1100.408,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 255",
+    "x": 1869.965,
+    "y": 214.723,
+    "z": -1169.529,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 256",
+    "x": 1825.924,
+    "y": 206.624,
+    "z": -1221.108,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 257",
+    "x": 1915.296,
+    "y": 196.437,
+    "z": -1207.701,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 258",
+    "x": 1994.13,
+    "y": 217.607,
+    "z": -1100.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 259",
+    "x": 2112.472,
+    "y": 236.775,
+    "z": -1169.578,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 260",
+    "x": 2337.292,
+    "y": 225.492,
+    "z": -1061.976,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 261",
+    "x": 2397.101,
+    "y": 280.202,
+    "z": -1229.564,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 262",
+    "x": 2609.169,
+    "y": 224.016,
+    "z": -1258.832,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 263",
+    "x": 2799.292,
+    "y": 257.2,
+    "z": -1324.831,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 264",
+    "x": 2824.566,
+    "y": 308.158,
+    "z": -1607.163,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 265",
+    "x": 2866.044,
+    "y": 272.602,
+    "z": -1641.67,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 266",
+    "x": 2968.713,
+    "y": 241.417,
+    "z": -1722.231,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 267",
+    "x": 2831.087,
+    "y": 266.089,
+    "z": -1883.916,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 268",
+    "x": 2621.419,
+    "y": 266.771,
+    "z": -1589.012,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 269",
+    "x": 2710.098,
+    "y": 262.742,
+    "z": -1367.565,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 270",
+    "x": 2652.159,
+    "y": 267.721,
+    "z": -1335.036,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 271",
+    "x": 2537.746,
+    "y": 212.828,
+    "z": -1358.307,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 272",
+    "x": 2530.435,
+    "y": 212.783,
+    "z": -1323.457,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 273",
+    "x": 2416.597,
+    "y": 258.926,
+    "z": -1333.956,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 274",
+    "x": 2267.135,
+    "y": 261.196,
+    "z": -1447.277,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 275",
+    "x": 2094.089,
+    "y": 207.808,
+    "z": -1220.649,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 276",
+    "x": 2037.057,
+    "y": 200.04,
+    "z": -1212.552,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 277",
+    "x": 2053.573,
+    "y": 230.182,
+    "z": -1213.728,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 278",
+    "x": 1971.502,
+    "y": 196.669,
+    "z": -1270.532,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 279",
+    "x": 1937.365,
+    "y": 219.689,
+    "z": -1346.704,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 280",
+    "x": 1931.04,
+    "y": 221.549,
+    "z": -1363.763,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 281",
+    "x": 2007.973,
+    "y": 241.54,
+    "z": -1425.773,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 282",
+    "x": 1970.54,
+    "y": 232.175,
+    "z": -1574.569,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 283",
+    "x": 1936.101,
+    "y": 247.506,
+    "z": -1594.285,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 284",
+    "x": 1907.007,
+    "y": 196.137,
+    "z": -1574.822,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 285",
+    "x": 1886.699,
+    "y": 225.601,
+    "z": -1475.46,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 286",
+    "x": 1807.322,
+    "y": 195.946,
+    "z": -1408.928,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 287",
+    "x": 1739.264,
+    "y": 215.157,
+    "z": -1408.646,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 288",
+    "x": 1728.328,
+    "y": 215.335,
+    "z": -1340.904,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 289",
+    "x": 1684.471,
+    "y": 265.987,
+    "z": -1336.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 290",
+    "x": 1674.283,
+    "y": 245.449,
+    "z": -1361.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 291",
+    "x": 1663.206,
+    "y": 257.507,
+    "z": -1362.662,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 292",
+    "x": 1653.234,
+    "y": 275.039,
+    "z": -1440.777,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 293",
+    "x": 1687.341,
+    "y": 255.984,
+    "z": -1437.327,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 294",
+    "x": 1725.756,
+    "y": 198.944,
+    "z": -1599.774,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 295",
+    "x": 1382.731,
+    "y": 234.799,
+    "z": -1516.286,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 296",
+    "x": 1380.301,
+    "y": 274.928,
+    "z": -1694.309,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 297",
+    "x": 1407.933,
+    "y": 295.109,
+    "z": -1758.533,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 298",
+    "x": 1500.612,
+    "y": 362.629,
+    "z": -2070.411,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 299",
+    "x": 1586.082,
+    "y": 358.437,
+    "z": -2066.443,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 300",
+    "x": -1754.428,
+    "y": 226.879,
+    "z": -4120.9,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 301",
+    "x": -1767.815,
+    "y": 227.594,
+    "z": -4112.794,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 302",
+    "x": -2231.857,
+    "y": 201.794,
+    "z": -4234.46,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 303",
+    "x": -2489.262,
+    "y": 330.04,
+    "z": -4511.517,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 304",
+    "x": -2596.625,
+    "y": 428.947,
+    "z": -4456.421,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 305",
+    "x": -2426.007,
+    "y": 341.072,
+    "z": -4376.079,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 306",
+    "x": -2434.904,
+    "y": 348.215,
+    "z": -4363.736,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 307",
+    "x": -2412.606,
+    "y": 203.993,
+    "z": -4119.259,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 308",
+    "x": -2423.207,
+    "y": 258.81,
+    "z": -3917.279,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 309",
+    "x": -2602.553,
+    "y": 201.698,
+    "z": -3943.136,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 310",
+    "x": -2615.624,
+    "y": 201.0,
+    "z": -3915.092,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 311",
+    "x": -2742.358,
+    "y": 217.389,
+    "z": -4186.806,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 312",
+    "x": -2785.079,
+    "y": 223.117,
+    "z": -4291.354,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 313",
+    "x": -3339.89,
+    "y": 206.875,
+    "z": -4264.925,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 314",
+    "x": -3371.809,
+    "y": 201.229,
+    "z": -4287.227,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 315",
+    "x": -3402.661,
+    "y": 201.683,
+    "z": -4242.471,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 316",
+    "x": -3237.932,
+    "y": 201.741,
+    "z": -3919.624,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 317",
+    "x": -3302.396,
+    "y": 202.488,
+    "z": -3674.611,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 318",
+    "x": -3362.389,
+    "y": 201.009,
+    "z": -3580.092,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 319",
+    "x": -3086.745,
+    "y": 202.015,
+    "z": -3152.987,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 320",
+    "x": -3406.903,
+    "y": 202.91,
+    "z": -3415.379,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 321",
+    "x": -3474.962,
+    "y": 203.058,
+    "z": -3442.036,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 322",
+    "x": -3545.706,
+    "y": 201.082,
+    "z": -3341.641,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 323",
+    "x": -3664.574,
+    "y": 201.0,
+    "z": -3362.659,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 324",
+    "x": -3762.043,
+    "y": 202.5,
+    "z": -3419.29,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 325",
+    "x": -3765.069,
+    "y": 201.096,
+    "z": -3294.028,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 326",
+    "x": -3964.626,
+    "y": 201.237,
+    "z": -3284.583,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 327",
+    "x": -3784.293,
+    "y": 201.094,
+    "z": -2933.512,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 328",
+    "x": -3996.175,
+    "y": 201.038,
+    "z": -2982.778,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 329",
+    "x": -4143.786,
+    "y": 206.451,
+    "z": -2947.75,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 330",
+    "x": -4265.259,
+    "y": 202.793,
+    "z": -3641.607,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 331",
+    "x": -4548.452,
+    "y": 201.235,
+    "z": -3865.095,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 332",
+    "x": -4563.52,
+    "y": 201.19,
+    "z": -3856.633,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 333",
+    "x": -4438.997,
+    "y": 218.327,
+    "z": -4000.91,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 334",
+    "x": -4469.808,
+    "y": 204.966,
+    "z": -4074.837,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 335",
+    "x": -4520.295,
+    "y": 202.093,
+    "z": -4011.877,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 336",
+    "x": -4641.878,
+    "y": 201.204,
+    "z": -3967.963,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 337",
+    "x": -4656.33,
+    "y": 201.315,
+    "z": -4067.516,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 338",
+    "x": -4503.27,
+    "y": 202.271,
+    "z": -4239.183,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 339",
+    "x": -4310.519,
+    "y": 218.171,
+    "z": -4297.335,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 340",
+    "x": -4428.793,
+    "y": 203.499,
+    "z": -4513.125,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 341",
+    "x": -4793.234,
+    "y": 209.646,
+    "z": -4437.17,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 342",
+    "x": -4810.503,
+    "y": 221.91,
+    "z": -4393.122,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 343",
+    "x": -5081.698,
+    "y": 212.898,
+    "z": -4176.009,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 344",
+    "x": -4941.066,
+    "y": 208.431,
+    "z": -3955.806,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 345",
+    "x": -4964.618,
+    "y": 203.615,
+    "z": -3942.887,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 346",
+    "x": -4926.823,
+    "y": 201.572,
+    "z": -3853.958,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 347",
+    "x": -4882.188,
+    "y": 201.306,
+    "z": -3822.633,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 348",
+    "x": -4901.58,
+    "y": 202.041,
+    "z": -3795.288,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 349",
+    "x": -4742.739,
+    "y": 238.386,
+    "z": -3721.523,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 350",
+    "x": -4692.819,
+    "y": 209.531,
+    "z": -3586.283,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 351",
+    "x": -4691.886,
+    "y": 201.166,
+    "z": -3533.886,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 352",
+    "x": -6214.259,
+    "y": 201.95,
+    "z": -3054.398,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 353",
+    "x": -6196.112,
+    "y": 201.575,
+    "z": -3036.336,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 354",
+    "x": -6163.674,
+    "y": 205.536,
+    "z": -3015.824,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 355",
+    "x": -6152.056,
+    "y": 201.549,
+    "z": -2990.695,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 356",
+    "x": -6093.78,
+    "y": 201.167,
+    "z": -2793.857,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 357",
+    "x": -6501.719,
+    "y": 201.818,
+    "z": -2714.338,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 358",
+    "x": -6537.784,
+    "y": 201.0,
+    "z": -2675.192,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 359",
+    "x": -6783.472,
+    "y": 204.317,
+    "z": -2706.114,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 360",
+    "x": -6763.762,
+    "y": 201.281,
+    "z": -2645.99,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 361",
+    "x": -6705.172,
+    "y": 242.49,
+    "z": -2552.359,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 362",
+    "x": -6651.782,
+    "y": 216.624,
+    "z": -2554.775,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 363",
+    "x": -6623.458,
+    "y": 205.592,
+    "z": -2602.656,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 364",
+    "x": -6599.355,
+    "y": 203.496,
+    "z": -2601.338,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 365",
+    "x": -6426.562,
+    "y": 201.175,
+    "z": -2375.762,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 366",
+    "x": -6387.534,
+    "y": 201.586,
+    "z": -2352.105,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 367",
+    "x": -6250.978,
+    "y": 201.875,
+    "z": -2360.303,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 368",
+    "x": -6318.17,
+    "y": 206.846,
+    "z": -2394.27,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 369",
+    "x": -6392.458,
+    "y": 250.107,
+    "z": -2576.852,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 370",
+    "x": -6115.418,
+    "y": 201.081,
+    "z": -2661.996,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 371",
+    "x": -6033.376,
+    "y": 201.368,
+    "z": -2662.514,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 372",
+    "x": -4959.686,
+    "y": 220.513,
+    "z": -2522.048,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 373",
+    "x": -4007.042,
+    "y": 201.22,
+    "z": -2915.478,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 374",
+    "x": -3861.094,
+    "y": 201.326,
+    "z": -2899.667,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 375",
+    "x": -3780.348,
+    "y": 201.095,
+    "z": -2900.96,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 376",
+    "x": -3614.599,
+    "y": 201.0,
+    "z": -2888.118,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 377",
+    "x": -3619.171,
+    "y": 201.0,
+    "z": -2865.343,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 378",
+    "x": -3572.937,
+    "y": 201.035,
+    "z": -2678.66,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 379",
+    "x": -3564.204,
+    "y": 201.047,
+    "z": -2691.827,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 380",
+    "x": -3399.887,
+    "y": 201.752,
+    "z": -2719.476,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 381",
+    "x": -3470.741,
+    "y": 201.0,
+    "z": -2606.001,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 382",
+    "x": -3472.803,
+    "y": 201.103,
+    "z": -2589.43,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 383",
+    "x": -3539.983,
+    "y": 202.445,
+    "z": -2580.483,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 384",
+    "x": -3613.99,
+    "y": 201.0,
+    "z": -2535.526,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 385",
+    "x": -3623.678,
+    "y": 201.781,
+    "z": -2516.56,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 386",
+    "x": -3668.885,
+    "y": 232.584,
+    "z": -2512.712,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 387",
+    "x": -3734.096,
+    "y": 250.187,
+    "z": -2409.152,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 388",
+    "x": -3623.703,
+    "y": 213.136,
+    "z": -2256.765,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 389",
+    "x": -3548.601,
+    "y": 249.32,
+    "z": -2203.909,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 390",
+    "x": -3508.204,
+    "y": 201.027,
+    "z": -1095.192,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 391",
+    "x": -3660.321,
+    "y": 201.44,
+    "z": -1146.833,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 392",
+    "x": -3761.281,
+    "y": 200.878,
+    "z": -1288.317,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 393",
+    "x": -3786.962,
+    "y": 201.261,
+    "z": -1239.345,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 394",
+    "x": -3875.985,
+    "y": 203.926,
+    "z": -1234.409,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 395",
+    "x": -3881.681,
+    "y": 200.921,
+    "z": -1105.777,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 396",
+    "x": -4014.837,
+    "y": 201.05,
+    "z": -1201.771,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 397",
+    "x": -4125.056,
+    "y": 200.781,
+    "z": -1162.775,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 398",
+    "x": -4135.923,
+    "y": 204.69,
+    "z": -959.327,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 399",
+    "x": -4128.735,
+    "y": 200.978,
+    "z": -945.189,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 400",
+    "x": -4091.748,
+    "y": 200.998,
+    "z": -803.48,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 401",
+    "x": -4061.923,
+    "y": 201.29,
+    "z": -735.272,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 402",
+    "x": -3961.219,
+    "y": 200.998,
+    "z": -573.723,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 403",
+    "x": -3950.275,
+    "y": 200.998,
+    "z": -426.206,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 404",
+    "x": -3890.951,
+    "y": 201.128,
+    "z": -390.012,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 405",
+    "x": -3791.928,
+    "y": 201.077,
+    "z": -329.15,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 406",
+    "x": -3760.559,
+    "y": 201.928,
+    "z": -475.541,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 407",
+    "x": -3747.493,
+    "y": 201.23,
+    "z": -505.634,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 408",
+    "x": -3597.686,
+    "y": 205.04,
+    "z": -459.78,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 409",
+    "x": -3551.434,
+    "y": 201.323,
+    "z": -522.165,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 410",
+    "x": -3616.674,
+    "y": 201.266,
+    "z": -549.427,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 411",
+    "x": -3517.936,
+    "y": 201.057,
+    "z": -675.265,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 412",
+    "x": -3535.078,
+    "y": 201.523,
+    "z": -735.783,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 413",
+    "x": -3540.817,
+    "y": 201.004,
+    "z": -837.565,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 414",
+    "x": -3657.045,
+    "y": 113.87,
+    "z": -879.91,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 415",
+    "x": -3936.618,
+    "y": 115.711,
+    "z": -959.802,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 416",
+    "x": -3859.143,
+    "y": 109.49,
+    "z": -863.831,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 417",
+    "x": -3912.994,
+    "y": 108.5,
+    "z": -809.171,
+    "delay_ms": 0
+  },
+  {
+    "name": "DV ThitGiaCam2 418",
+    "x": -3918.15,
+    "y": 108.477,
+    "z": -794.31,
+    "delay_ms": 0
+  }
+]

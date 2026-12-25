@@ -1,0 +1,464 @@
+[
+  {
+    "name": "NL QuaAmakumo 1",
+    "x": -4341.698,
+    "y": 203.786,
+    "z": -3892.483,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 2",
+    "x": -4401.101,
+    "y": 230.473,
+    "z": -3839.703,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 3",
+    "x": -4605.882,
+    "y": 201.736,
+    "z": -4018.324,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 4",
+    "x": -4635.381,
+    "y": 202.957,
+    "z": -3989.204,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 5",
+    "x": -4654.999,
+    "y": 203.412,
+    "z": -3985.311,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 6",
+    "x": -4671.664,
+    "y": 203.589,
+    "z": -3994.393,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 7",
+    "x": -4687.548,
+    "y": 204.931,
+    "z": -4065.894,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 8",
+    "x": -4670.66,
+    "y": 204.797,
+    "z": -4083.82,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 9",
+    "x": -4686.534,
+    "y": 209.726,
+    "z": -4118.854,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 10",
+    "x": -4706.138,
+    "y": 213.378,
+    "z": -4120.579,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 11",
+    "x": -4732.897,
+    "y": 213.171,
+    "z": -4113.65,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 12",
+    "x": -4782.677,
+    "y": 204.618,
+    "z": -3931.274,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 13",
+    "x": -4820.188,
+    "y": 207.224,
+    "z": -3937.846,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 14",
+    "x": -4811.917,
+    "y": 204.37,
+    "z": -4135.246,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 15",
+    "x": -4828.521,
+    "y": 206.492,
+    "z": -4159.429,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 16",
+    "x": -4843.395,
+    "y": 211.386,
+    "z": -4192.575,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 17",
+    "x": -4762.196,
+    "y": 205.487,
+    "z": -4245.18,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 18",
+    "x": -4767.489,
+    "y": 206.857,
+    "z": -4275.164,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 19",
+    "x": -4755.195,
+    "y": 203.134,
+    "z": -4260.123,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 20",
+    "x": -4748.936,
+    "y": 204.638,
+    "z": -4217.935,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 21",
+    "x": -4690.188,
+    "y": 202.331,
+    "z": -4183.624,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 22",
+    "x": -4667.782,
+    "y": 202.695,
+    "z": -4180.906,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 23",
+    "x": -4606.047,
+    "y": 203.954,
+    "z": -4160.996,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 24",
+    "x": -4571.85,
+    "y": 202.2,
+    "z": -4205.58,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 25",
+    "x": -4641.715,
+    "y": 188.611,
+    "z": -4215.529,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 26",
+    "x": -4622.839,
+    "y": 193.108,
+    "z": -4215.757,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 27",
+    "x": -4619.519,
+    "y": 192.048,
+    "z": -4233.955,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 28",
+    "x": -4582.04,
+    "y": 203.106,
+    "z": -4240.813,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 29",
+    "x": -4572.342,
+    "y": 207.378,
+    "z": -4258.819,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 30",
+    "x": -4539.869,
+    "y": 204.872,
+    "z": -4277.429,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 31",
+    "x": -4480.551,
+    "y": 201.848,
+    "z": -4292.844,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 32",
+    "x": -4468.749,
+    "y": 202.895,
+    "z": -4310.471,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 33",
+    "x": -4447.586,
+    "y": 203.372,
+    "z": -4321.832,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 34",
+    "x": -4300.132,
+    "y": 202.363,
+    "z": -4463.854,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 35",
+    "x": -4290.666,
+    "y": 203.266,
+    "z": -4439.668,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 36",
+    "x": -4294.991,
+    "y": 202.571,
+    "z": -4421.931,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 37",
+    "x": -4271.577,
+    "y": 230.574,
+    "z": -4216.575,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 38",
+    "x": -4509.791,
+    "y": 202.361,
+    "z": -4196.808,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 39",
+    "x": -4524.372,
+    "y": 203.475,
+    "z": -4212.122,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 40",
+    "x": -4537.323,
+    "y": 204.623,
+    "z": -4233.024,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 41",
+    "x": -4646.777,
+    "y": 195.038,
+    "z": -4284.313,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 42",
+    "x": -4613.56,
+    "y": 203.429,
+    "z": -4291.888,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 43",
+    "x": -4668.27,
+    "y": 196.189,
+    "z": -4290.316,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 44",
+    "x": -4655.761,
+    "y": 207.614,
+    "z": -4335.904,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 45",
+    "x": -4675.73,
+    "y": 203.25,
+    "z": -4324.569,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 46",
+    "x": -4701.566,
+    "y": 204.659,
+    "z": -4329.047,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 47",
+    "x": -4723.617,
+    "y": 204.315,
+    "z": -4318.658,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 48",
+    "x": -4741.603,
+    "y": 203.591,
+    "z": -4299.201,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 49",
+    "x": -4764.351,
+    "y": 210.499,
+    "z": -4320.403,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 50",
+    "x": -4861.299,
+    "y": 205.748,
+    "z": -4322.987,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 51",
+    "x": -4826.18,
+    "y": 204.853,
+    "z": -4406.987,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 52",
+    "x": -4790.736,
+    "y": 213.096,
+    "z": -4419.92,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 53",
+    "x": -4792.845,
+    "y": 206.769,
+    "z": -4443.305,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 54",
+    "x": -4784.312,
+    "y": 212.957,
+    "z": -4432.037,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 55",
+    "x": -4763.734,
+    "y": 206.577,
+    "z": -4471.057,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 56",
+    "x": -4737.734,
+    "y": 203.232,
+    "z": -4501.765,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 57",
+    "x": -4601.296,
+    "y": 214.265,
+    "z": -4405.684,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 58",
+    "x": -4582.762,
+    "y": 205.882,
+    "z": -4422.576,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 59",
+    "x": -4574.083,
+    "y": 208.389,
+    "z": -4398.578,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 60",
+    "x": -4590.135,
+    "y": 218.682,
+    "z": -4373.004,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 61",
+    "x": -4541.572,
+    "y": 207.047,
+    "z": -4372.897,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 62",
+    "x": -4577.873,
+    "y": 204.216,
+    "z": -4450.949,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 63",
+    "x": -4605.729,
+    "y": 204.167,
+    "z": -4477.278,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 64",
+    "x": -4661.212,
+    "y": 204.455,
+    "z": -4508.152,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 65",
+    "x": -4840.345,
+    "y": 201.762,
+    "z": -4755.77,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaAmakumo 66",
+    "x": -4825.452,
+    "y": 201.763,
+    "z": -4777.58,
+    "delay_ms": 0
+  }
+]

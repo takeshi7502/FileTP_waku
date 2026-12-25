@@ -1,0 +1,730 @@
+[
+  {
+    "name": "NL HaiLinhChi 1",
+    "x": -4764.932,
+    "y": 200.391,
+    "z": -4531.101,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 2",
+    "x": -4865.3,
+    "y": 200.04,
+    "z": -4595.966,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 3",
+    "x": -4869.226,
+    "y": 199.847,
+    "z": -4787.96,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 4",
+    "x": -4877.575,
+    "y": 200.247,
+    "z": -4838.636,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 5",
+    "x": -4856.849,
+    "y": 200.352,
+    "z": -4840.837,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 6",
+    "x": -4566.763,
+    "y": 200.297,
+    "z": -4731.869,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 7",
+    "x": -4500.8,
+    "y": 200.553,
+    "z": -4741.349,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 8",
+    "x": -4480.564,
+    "y": 200.14,
+    "z": -4710.273,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 9",
+    "x": -4417.353,
+    "y": 199.934,
+    "z": -4576.855,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 10",
+    "x": -4397.758,
+    "y": 199.58,
+    "z": -4542.061,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 11",
+    "x": -4362.225,
+    "y": 200.246,
+    "z": -4367.263,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 12",
+    "x": -4345.161,
+    "y": 200.644,
+    "z": -4372.68,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 13",
+    "x": -3480.079,
+    "y": 200.323,
+    "z": -4560.655,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 14",
+    "x": -3462.747,
+    "y": 199.948,
+    "z": -4544.168,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 15",
+    "x": -2715.803,
+    "y": 200.711,
+    "z": -4609.156,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 16",
+    "x": -2685.047,
+    "y": 200.546,
+    "z": -4624.884,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 17",
+    "x": -2665.708,
+    "y": 200.638,
+    "z": -4633.71,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 18",
+    "x": -2244.779,
+    "y": 145.395,
+    "z": -4920.94,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 19",
+    "x": -2078.742,
+    "y": 200.362,
+    "z": -4647.991,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 20",
+    "x": -2087.566,
+    "y": 200.516,
+    "z": -4623.291,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 21",
+    "x": -2110.376,
+    "y": 200.256,
+    "z": -4630.012,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 22",
+    "x": -2315.799,
+    "y": 200.544,
+    "z": -4410.452,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 23",
+    "x": -2309.913,
+    "y": 200.737,
+    "z": -4372.187,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 24",
+    "x": -2334.969,
+    "y": 200.458,
+    "z": -4375.643,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 25",
+    "x": -2546.124,
+    "y": 199.926,
+    "z": -4038.83,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 26",
+    "x": -2572.189,
+    "y": 199.484,
+    "z": -4029.516,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 27",
+    "x": -2595.986,
+    "y": 200.419,
+    "z": -4032.415,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 28",
+    "x": -3335.507,
+    "y": 200.502,
+    "z": -3652.465,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 29",
+    "x": -3336.055,
+    "y": 199.672,
+    "z": -3607.38,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 30",
+    "x": -3357.351,
+    "y": 200.587,
+    "z": -3593.057,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 31",
+    "x": -3475.836,
+    "y": 199.715,
+    "z": -3460.418,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 32",
+    "x": -3444.772,
+    "y": 200.649,
+    "z": -3415.985,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 33",
+    "x": -3432.697,
+    "y": 200.293,
+    "z": -3404.061,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 34",
+    "x": -3422.038,
+    "y": 200.206,
+    "z": -3393.018,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 35",
+    "x": -3347.771,
+    "y": 199.913,
+    "z": -3371.536,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 36",
+    "x": -3440.013,
+    "y": 200.308,
+    "z": -3366.915,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 37",
+    "x": -3434.445,
+    "y": 199.766,
+    "z": -3330.078,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 38",
+    "x": -3360.244,
+    "y": 200.474,
+    "z": -3280.452,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 39",
+    "x": -3465.496,
+    "y": 200.405,
+    "z": -3107.297,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 40",
+    "x": -3371.26,
+    "y": 200.339,
+    "z": -3022.037,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 41",
+    "x": -3372.309,
+    "y": 199.322,
+    "z": -2961.725,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 42",
+    "x": -3427.489,
+    "y": 200.506,
+    "z": -3004.708,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 43",
+    "x": -3482.364,
+    "y": 200.121,
+    "z": -3036.405,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 44",
+    "x": -3503.177,
+    "y": 199.556,
+    "z": -3040.448,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 45",
+    "x": -3495.529,
+    "y": 199.55,
+    "z": -3008.091,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 46",
+    "x": -3509.24,
+    "y": 199.314,
+    "z": -3014.9,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 47",
+    "x": -3464.781,
+    "y": 200.529,
+    "z": -2994.886,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 48",
+    "x": -3446.572,
+    "y": 199.315,
+    "z": -2954.976,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 49",
+    "x": -3489.755,
+    "y": 200.342,
+    "z": -2955.964,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 50",
+    "x": -3543.435,
+    "y": 200.663,
+    "z": -2987.704,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 51",
+    "x": -3538.582,
+    "y": 199.908,
+    "z": -2906.781,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 52",
+    "x": -3569.215,
+    "y": 199.518,
+    "z": -2933.906,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 53",
+    "x": -3771.622,
+    "y": 200.189,
+    "z": -3275.708,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 54",
+    "x": -3795.065,
+    "y": 199.725,
+    "z": -3265.112,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 55",
+    "x": -3824.646,
+    "y": 199.527,
+    "z": -3282.276,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 56",
+    "x": -3816.427,
+    "y": 200.179,
+    "z": -3264.79,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 57",
+    "x": -4275.791,
+    "y": 199.544,
+    "z": -3629.72,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 58",
+    "x": -4308.704,
+    "y": 201.0,
+    "z": -3664.652,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 59",
+    "x": -4526.303,
+    "y": 199.483,
+    "z": -3706.372,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 60",
+    "x": -4612.143,
+    "y": 200.497,
+    "z": -3774.787,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 61",
+    "x": -4491.792,
+    "y": 200.11,
+    "z": -4234.889,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 62",
+    "x": -4319.189,
+    "y": 200.285,
+    "z": -4057.883,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 63",
+    "x": -4303.002,
+    "y": 200.163,
+    "z": -4050.511,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 64",
+    "x": -4313.769,
+    "y": 200.131,
+    "z": -4029.109,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 65",
+    "x": -4324.058,
+    "y": 200.588,
+    "z": -4009.484,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 66",
+    "x": -4244.597,
+    "y": 200.796,
+    "z": -3942.295,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 67",
+    "x": -4238.169,
+    "y": 200.695,
+    "z": -3917.327,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 68",
+    "x": -4321.101,
+    "y": 201.0,
+    "z": -3673.46,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 69",
+    "x": -4254.528,
+    "y": 200.199,
+    "z": -3648.279,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 70",
+    "x": -3836.657,
+    "y": 200.523,
+    "z": -2926.902,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 71",
+    "x": -3796.043,
+    "y": 199.608,
+    "z": -2669.844,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 72",
+    "x": -3814.527,
+    "y": 200.067,
+    "z": -2664.376,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 73",
+    "x": -3843.117,
+    "y": 200.189,
+    "z": -2655.997,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 74",
+    "x": -4819.532,
+    "y": 199.814,
+    "z": -2512.769,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 75",
+    "x": -6010.318,
+    "y": 199.647,
+    "z": -3273.576,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 76",
+    "x": -6047.779,
+    "y": 199.956,
+    "z": -3178.953,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 77",
+    "x": -6170.172,
+    "y": 199.361,
+    "z": -3050.662,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 78",
+    "x": -6326.914,
+    "y": 199.459,
+    "z": -3149.893,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 79",
+    "x": -6767.787,
+    "y": 199.076,
+    "z": -2750.85,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 80",
+    "x": -6696.988,
+    "y": 199.54,
+    "z": -2737.181,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 81",
+    "x": -5798.422,
+    "y": 199.266,
+    "z": -2649.224,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 82",
+    "x": -4998.54,
+    "y": 199.874,
+    "z": -2383.045,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 83",
+    "x": -3659.63,
+    "y": 199.882,
+    "z": -1876.18,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 84",
+    "x": -3673.611,
+    "y": 200.077,
+    "z": -1829.563,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 85",
+    "x": -3639.591,
+    "y": 200.287,
+    "z": -1833.602,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 86",
+    "x": -3784.769,
+    "y": 200.675,
+    "z": -1351.801,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 87",
+    "x": -3821.83,
+    "y": 200.351,
+    "z": -1332.336,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 88",
+    "x": -3571.855,
+    "y": 200.458,
+    "z": -1239.397,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 89",
+    "x": -3654.284,
+    "y": 200.152,
+    "z": -1154.904,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 90",
+    "x": -3594.063,
+    "y": 199.762,
+    "z": -1071.44,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 91",
+    "x": -3484.182,
+    "y": 200.746,
+    "z": -1102.755,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 92",
+    "x": -3453.579,
+    "y": 199.44,
+    "z": -876.554,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 93",
+    "x": -3468.732,
+    "y": 199.249,
+    "z": -883.616,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 94",
+    "x": -3523.042,
+    "y": 200.618,
+    "z": -667.938,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 95",
+    "x": -3960.203,
+    "y": 114.409,
+    "z": -976.102,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 96",
+    "x": -3954.681,
+    "y": 114.642,
+    "z": -943.224,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 97",
+    "x": -4123.081,
+    "y": 198.424,
+    "z": -808.734,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 98",
+    "x": -4104.67,
+    "y": 199.117,
+    "z": -793.599,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 99",
+    "x": -4090.328,
+    "y": 200.038,
+    "z": -702.872,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 100",
+    "x": -3787.735,
+    "y": 200.075,
+    "z": -464.749,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 101",
+    "x": -3810.42,
+    "y": 200.075,
+    "z": -446.037,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 102",
+    "x": -3883.45,
+    "y": 200.488,
+    "z": -394.817,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 103",
+    "x": -3872.659,
+    "y": 200.664,
+    "z": -365.871,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HaiLinhChi 104",
+    "x": -3598.883,
+    "y": 199.542,
+    "z": -467.427,
+    "delay_ms": 0
+  }
+]

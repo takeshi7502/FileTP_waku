@@ -1,0 +1,562 @@
+[
+  {
+    "name": "LTTS MaNaoDoTham 1",
+    "x": 1049.483,
+    "y": 343.041,
+    "z": -498.345,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 2",
+    "x": 1095.235,
+    "y": 343.079,
+    "z": -521.812,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 3",
+    "x": 1173.721,
+    "y": 274.344,
+    "z": -554.931,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 4",
+    "x": 1182.034,
+    "y": 286.663,
+    "z": -550.419,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 5",
+    "x": 1219.499,
+    "y": 346.985,
+    "z": -556.765,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 6",
+    "x": 1261.079,
+    "y": 302.364,
+    "z": -486.715,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 7",
+    "x": 1412.376,
+    "y": 276.341,
+    "z": -535.273,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 8",
+    "x": 1395.52,
+    "y": 273.583,
+    "z": -487.085,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 9",
+    "x": 1240.203,
+    "y": 250.337,
+    "z": -374.926,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 10",
+    "x": 1083.202,
+    "y": 264.856,
+    "z": -373.151,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 11",
+    "x": 1079.147,
+    "y": 253.833,
+    "z": -352.519,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 12",
+    "x": 1073.425,
+    "y": 286.861,
+    "z": -439.07,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 13",
+    "x": 981.362,
+    "y": 271.357,
+    "z": -400.244,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 14",
+    "x": 912.732,
+    "y": 292.164,
+    "z": -539.456,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 15",
+    "x": 899.193,
+    "y": 290.46,
+    "z": -564.264,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 16",
+    "x": 955.564,
+    "y": 344.848,
+    "z": -581.133,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 17",
+    "x": 942.316,
+    "y": 378.444,
+    "z": -572.539,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 18",
+    "x": 1086.987,
+    "y": 408.686,
+    "z": -697.385,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 19",
+    "x": 1142.123,
+    "y": 455.804,
+    "z": -688.101,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 20",
+    "x": 1135.956,
+    "y": 417.906,
+    "z": -721.779,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 21",
+    "x": 1045.318,
+    "y": 480.383,
+    "z": -795.733,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 22",
+    "x": 1038.116,
+    "y": 447.82,
+    "z": -815.85,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 23",
+    "x": 925.655,
+    "y": 381.367,
+    "z": -739.887,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 24",
+    "x": 885.141,
+    "y": 444.047,
+    "z": -744.49,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 25",
+    "x": 734.134,
+    "y": 341.786,
+    "z": -606.977,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 26",
+    "x": 811.183,
+    "y": 326.059,
+    "z": -655.999,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 27",
+    "x": 858.619,
+    "y": 348.516,
+    "z": -789.805,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 28",
+    "x": 822.678,
+    "y": 296.726,
+    "z": -909.652,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 29",
+    "x": 821.795,
+    "y": 290.285,
+    "z": -910.762,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 30",
+    "x": 655.733,
+    "y": 219.815,
+    "z": -875.086,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 31",
+    "x": 612.839,
+    "y": 201.846,
+    "z": -1164.932,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 32",
+    "x": 719.688,
+    "y": 284.005,
+    "z": -1106.78,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 33",
+    "x": 749.197,
+    "y": 202.372,
+    "z": -1103.117,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 34",
+    "x": 901.013,
+    "y": 263.376,
+    "z": -1185.773,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 35",
+    "x": 901.832,
+    "y": 199.767,
+    "z": -1155.122,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 36",
+    "x": 944.896,
+    "y": 205.969,
+    "z": -1143.359,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 37",
+    "x": 937.905,
+    "y": 286.111,
+    "z": -953.831,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 38",
+    "x": 935.686,
+    "y": 287.399,
+    "z": -949.352,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 39",
+    "x": 987.455,
+    "y": 318.409,
+    "z": -935.485,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 40",
+    "x": 1012.347,
+    "y": 367.45,
+    "z": -910.713,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 41",
+    "x": 1060.55,
+    "y": 426.711,
+    "z": -879.15,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 42",
+    "x": 1097.042,
+    "y": 389.472,
+    "z": -961.857,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 43",
+    "x": 1148.146,
+    "y": 400.343,
+    "z": -996.661,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 44",
+    "x": 1176.178,
+    "y": 361.814,
+    "z": -964.231,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 45",
+    "x": 1111.748,
+    "y": 405.225,
+    "z": -916.952,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 46",
+    "x": 1169.609,
+    "y": 415.383,
+    "z": -887.748,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 47",
+    "x": 1136.545,
+    "y": 507.305,
+    "z": -847.107,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 48",
+    "x": 1110.496,
+    "y": 537.885,
+    "z": -796.731,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 49",
+    "x": 1067.362,
+    "y": 508.141,
+    "z": -876.528,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 50",
+    "x": 1031.291,
+    "y": 504.68,
+    "z": -896.228,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 51",
+    "x": 1026.303,
+    "y": 573.287,
+    "z": -857.519,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 52",
+    "x": 1041.434,
+    "y": 696.868,
+    "z": -821.578,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 53",
+    "x": 1003.499,
+    "y": 642.708,
+    "z": -905.948,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 54",
+    "x": 977.69,
+    "y": 609.476,
+    "z": -921.85,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 55",
+    "x": 986.949,
+    "y": 604.203,
+    "z": -875.649,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 56",
+    "x": 929.966,
+    "y": 531.607,
+    "z": -905.322,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 57",
+    "x": 940.312,
+    "y": 410.066,
+    "z": -869.198,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 58",
+    "x": 895.66,
+    "y": 451.807,
+    "z": -893.398,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 59",
+    "x": 933.137,
+    "y": 455.866,
+    "z": -1044.389,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 60",
+    "x": 985.94,
+    "y": 404.215,
+    "z": -1027.438,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 61",
+    "x": 1049.98,
+    "y": 399.953,
+    "z": -1074.624,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 62",
+    "x": 1000.064,
+    "y": 317.012,
+    "z": -1119.255,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 63",
+    "x": 1040.443,
+    "y": 341.672,
+    "z": -1171.297,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 64",
+    "x": 1195.774,
+    "y": 307.334,
+    "z": -1141.001,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 65",
+    "x": 1207.065,
+    "y": 336.037,
+    "z": -1052.691,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 66",
+    "x": 1309.454,
+    "y": 381.586,
+    "z": -962.768,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 67",
+    "x": 1316.743,
+    "y": 366.612,
+    "z": -804.074,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 68",
+    "x": 1383.082,
+    "y": 305.176,
+    "z": -720.662,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 69",
+    "x": 1521.592,
+    "y": 273.022,
+    "z": -635.122,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 70",
+    "x": 1426.849,
+    "y": 322.838,
+    "z": -829.536,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 71",
+    "x": 1356.847,
+    "y": 344.661,
+    "z": -931.233,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 72",
+    "x": 1286.604,
+    "y": 299.149,
+    "z": -1048.604,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 73",
+    "x": 1247.227,
+    "y": 348.152,
+    "z": -1107.24,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 74",
+    "x": 1291.429,
+    "y": 274.649,
+    "z": -1228.67,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 75",
+    "x": 1106.457,
+    "y": 200.721,
+    "z": -1186.082,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 76",
+    "x": 1081.483,
+    "y": 215.8,
+    "z": -1267.62,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 77",
+    "x": 1072.967,
+    "y": 201.233,
+    "z": -1223.475,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 78",
+    "x": 912.866,
+    "y": 213.386,
+    "z": -1300.498,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 79",
+    "x": 831.947,
+    "y": 199.351,
+    "z": -1385.285,
+    "delay_ms": 0
+  },
+  {
+    "name": "LTTS MaNaoDoTham 80",
+    "x": 1007.854,
+    "y": 205.348,
+    "z": -1451.138,
+    "delay_ms": 0
+  }
+]

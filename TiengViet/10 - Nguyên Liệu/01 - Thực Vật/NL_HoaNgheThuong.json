@@ -1,0 +1,93 @@
+[
+  {
+    "name": "NL HoaNgheThuong 1",
+    "x": 1033.43,
+    "y": 207.38,
+    "z": 381.332,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaNgheThuong 2",
+    "x": 1021.039,
+    "y": 208.682,
+    "z": 348.889,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaNgheThuong 3",
+    "x": 937.805,
+    "y": 209.046,
+    "z": 301.91,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaNgheThuong 4",
+    "x": 945.654,
+    "y": 210.011,
+    "z": 284.079,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaNgheThuong 5",
+    "x": 914.754,
+    "y": 209.501,
+    "z": 274.747,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaNgheThuong 6",
+    "x": 887.412,
+    "y": 209.352,
+    "z": 285.544,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaNgheThuong 7",
+    "x": 860.788,
+    "y": 208.278,
+    "z": 267.548,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaNgheThuong 8",
+    "x": -534.37,
+    "y": 250.348,
+    "z": 428.169,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaNgheThuong 9",
+    "x": -587.509,
+    "y": 251.276,
+    "z": 411.051,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaNgheThuong 10",
+    "x": -607.039,
+    "y": 251.141,
+    "z": 431.705,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaNgheThuong 11",
+    "x": -607.936,
+    "y": 250.373,
+    "z": 447.705,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaNgheThuong 12",
+    "x": -538.598,
+    "y": 249.552,
+    "z": 439.262,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaNgheThuong 13",
+    "x": -520.136,
+    "y": 251.699,
+    "z": 499.009,
+    "delay_ms": 0
+  }
+]

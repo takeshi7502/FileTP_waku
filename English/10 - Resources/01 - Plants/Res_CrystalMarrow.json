@@ -1,0 +1,324 @@
+[
+  {
+    "name": "Res CrystalMarrow 1",
+    "x": -3517.781,
+    "y": 205.811,
+    "z": -1955.751,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 2",
+    "x": -3564.823,
+    "y": 210.061,
+    "z": -1962.261,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 3",
+    "x": -3587.264,
+    "y": 216.419,
+    "z": -1964.327,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 4",
+    "x": -3603.34,
+    "y": 214.756,
+    "z": -1969.713,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 5",
+    "x": -3619.443,
+    "y": 226.972,
+    "z": -2013.924,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 6",
+    "x": -3603.531,
+    "y": 264.646,
+    "z": -2146.88,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 7",
+    "x": -3597.896,
+    "y": 257.669,
+    "z": -2163.056,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 8",
+    "x": -3613.157,
+    "y": 267.246,
+    "z": -2178.45,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 9",
+    "x": -3616.658,
+    "y": 255.667,
+    "z": -2198.02,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 10",
+    "x": -3625.037,
+    "y": 253.583,
+    "z": -2213.382,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 11",
+    "x": -3644.614,
+    "y": 248.918,
+    "z": -2347.839,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 12",
+    "x": -3658.029,
+    "y": 245.302,
+    "z": -2354.198,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 13",
+    "x": -3674.426,
+    "y": 247.13,
+    "z": -2364.649,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 14",
+    "x": -3695.849,
+    "y": 252.083,
+    "z": -2376.821,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 15",
+    "x": -3733.313,
+    "y": 251.567,
+    "z": -2371.616,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 16",
+    "x": -3743.933,
+    "y": 262.373,
+    "z": -2378.106,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 17",
+    "x": -3914.91,
+    "y": 268.258,
+    "z": -2252.02,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 18",
+    "x": -3889.756,
+    "y": 268.046,
+    "z": -2260.415,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 19",
+    "x": -3891.379,
+    "y": 276.27,
+    "z": -2285.526,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 20",
+    "x": -3889.955,
+    "y": 292.913,
+    "z": -2282.243,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 21",
+    "x": -3876.298,
+    "y": 288.103,
+    "z": -2311.904,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 22",
+    "x": -3862.93,
+    "y": 291.728,
+    "z": -2332.715,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 23",
+    "x": -3835.824,
+    "y": 297.384,
+    "z": -2376.664,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 24",
+    "x": -3826.74,
+    "y": 264.114,
+    "z": -2451.954,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 25",
+    "x": -3846.524,
+    "y": 266.034,
+    "z": -2463.344,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 26",
+    "x": -3838.809,
+    "y": 252.078,
+    "z": -2479.312,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 27",
+    "x": -3827.142,
+    "y": 241.563,
+    "z": -2487.431,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 28",
+    "x": -3845.349,
+    "y": 244.634,
+    "z": -2513.013,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 29",
+    "x": -3852.899,
+    "y": 241.316,
+    "z": -2528.363,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 30",
+    "x": -3832.74,
+    "y": 203.442,
+    "z": -2524.657,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 31",
+    "x": -3867.573,
+    "y": 204.444,
+    "z": -2557.582,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 32",
+    "x": -3942.858,
+    "y": 205.688,
+    "z": -2554.805,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 33",
+    "x": -3971.898,
+    "y": 232.294,
+    "z": -2543.288,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 34",
+    "x": -4001.468,
+    "y": 227.407,
+    "z": -2493.741,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 35",
+    "x": -4047.378,
+    "y": 244.525,
+    "z": -2356.055,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 36",
+    "x": -4011.888,
+    "y": 228.858,
+    "z": -2493.793,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 37",
+    "x": -4000.688,
+    "y": 218.21,
+    "z": -2519.773,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 38",
+    "x": -3958.392,
+    "y": 200.208,
+    "z": -2605.998,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 39",
+    "x": -3956.99,
+    "y": 207.842,
+    "z": -2619.575,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 40",
+    "x": -3736.957,
+    "y": 206.386,
+    "z": -2966.444,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 41",
+    "x": -3692.554,
+    "y": 202.91,
+    "z": -2954.497,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 42",
+    "x": -3701.437,
+    "y": 205.957,
+    "z": -3005.286,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 43",
+    "x": -3711.167,
+    "y": 233.149,
+    "z": -3007.581,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 44",
+    "x": -3719.354,
+    "y": 236.625,
+    "z": -3026.102,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 45",
+    "x": -3703.075,
+    "y": 201.991,
+    "z": -3022.634,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res CrystalMarrow 46",
+    "x": -3673.681,
+    "y": 209.414,
+    "z": -3031.784,
+    "delay_ms": 0
+  }
+]

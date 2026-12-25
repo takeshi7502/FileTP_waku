@@ -1,0 +1,3768 @@
+[
+  {
+    "name": "Ore IronChunk 1",
+    "x": -6120.644,
+    "y": 202.008,
+    "z": -3260.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 2",
+    "x": -6076.717,
+    "y": 201.438,
+    "z": -2963.478,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 3",
+    "x": -6304.299,
+    "y": 222.185,
+    "z": -2957.705,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 4",
+    "x": -6253.437,
+    "y": 239.511,
+    "z": -2917.058,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 5",
+    "x": -6238.843,
+    "y": 242.668,
+    "z": -2911.845,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 6",
+    "x": -6208.281,
+    "y": 225.909,
+    "z": -2918.593,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 7",
+    "x": -6196.259,
+    "y": 203.633,
+    "z": -2724.851,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 8",
+    "x": -6262.948,
+    "y": 222.988,
+    "z": -2682.589,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 9",
+    "x": -6296.732,
+    "y": 353.825,
+    "z": -2652.192,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 10",
+    "x": -6382.41,
+    "y": 248.941,
+    "z": -2758.865,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 11",
+    "x": -6388.151,
+    "y": 256.05,
+    "z": -2630.374,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 12",
+    "x": -6739.405,
+    "y": 205.643,
+    "z": -2712.086,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 13",
+    "x": -6636.055,
+    "y": 202.517,
+    "z": -2565.614,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 14",
+    "x": -6518.946,
+    "y": 203.442,
+    "z": -2588.128,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 15",
+    "x": -6462.265,
+    "y": 231.801,
+    "z": -2518.724,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 16",
+    "x": -6394.781,
+    "y": 231.536,
+    "z": -2467.543,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 17",
+    "x": -6303.508,
+    "y": 204.161,
+    "z": -2440.581,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 18",
+    "x": -6193.988,
+    "y": 202.441,
+    "z": -2353.563,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 19",
+    "x": -6059.792,
+    "y": 203.449,
+    "z": -2513.362,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 20",
+    "x": -5964.18,
+    "y": 255.686,
+    "z": -2551.373,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 21",
+    "x": -5945.543,
+    "y": 222.662,
+    "z": -2530.965,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 22",
+    "x": -5952.321,
+    "y": 171.19,
+    "z": -2669.676,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 23",
+    "x": -5789.501,
+    "y": 204.311,
+    "z": -2499.908,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 24",
+    "x": -4382.987,
+    "y": 214.22,
+    "z": -3909.439,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 25",
+    "x": -4472.882,
+    "y": 220.56,
+    "z": -3825.549,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 26",
+    "x": -4384.931,
+    "y": 215.244,
+    "z": -3773.973,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 27",
+    "x": -5045.319,
+    "y": 202.691,
+    "z": -4130.612,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 28",
+    "x": -4983.064,
+    "y": 203.433,
+    "z": -4342.868,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 29",
+    "x": -4426.367,
+    "y": 203.466,
+    "z": -4564.424,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 30",
+    "x": -3172.913,
+    "y": 203.217,
+    "z": -4734.599,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 31",
+    "x": -3148.704,
+    "y": 202.166,
+    "z": -4328.93,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 32",
+    "x": -2987.512,
+    "y": 200.831,
+    "z": -4312.444,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 33",
+    "x": -2676.539,
+    "y": 244.901,
+    "z": -4547.728,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 34",
+    "x": -2357.79,
+    "y": 235.265,
+    "z": -4318.393,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 35",
+    "x": -2556.143,
+    "y": 227.833,
+    "z": -4174.354,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 36",
+    "x": -3233.216,
+    "y": 226.011,
+    "z": -3551.496,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 37",
+    "x": -3251.191,
+    "y": 223.502,
+    "z": -3554.013,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 38",
+    "x": -3191.04,
+    "y": 203.774,
+    "z": -3470.365,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 39",
+    "x": -3194.455,
+    "y": 208.678,
+    "z": -3451.552,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 40",
+    "x": -3633.619,
+    "y": 202.309,
+    "z": -2978.374,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 41",
+    "x": -3646.226,
+    "y": 201.659,
+    "z": -2736.548,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 42",
+    "x": -3805.095,
+    "y": 201.321,
+    "z": -2753.085,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 43",
+    "x": -3915.371,
+    "y": 150.537,
+    "z": -1041.869,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 44",
+    "x": -3845.135,
+    "y": 203.336,
+    "z": -1195.703,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 45",
+    "x": -3767.529,
+    "y": 201.823,
+    "z": -1301.786,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 46",
+    "x": -3633.833,
+    "y": 166.779,
+    "z": -915.98,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 47",
+    "x": -3817.125,
+    "y": 170.236,
+    "z": -610.278,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 48",
+    "x": -3754.604,
+    "y": 201.121,
+    "z": -566.749,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 49",
+    "x": 496.293,
+    "y": 204.606,
+    "z": 507.126,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 50",
+    "x": 477.39,
+    "y": 205.429,
+    "z": 505.995,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 51",
+    "x": 421.805,
+    "y": 206.078,
+    "z": 461.377,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 52",
+    "x": 366.26,
+    "y": 207.212,
+    "z": 431.407,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 53",
+    "x": 351.718,
+    "y": 220.795,
+    "z": 378.288,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 54",
+    "x": 492.443,
+    "y": 197.847,
+    "z": 304.338,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 55",
+    "x": 420.405,
+    "y": 203.022,
+    "z": 120.542,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 56",
+    "x": 336.09,
+    "y": 206.654,
+    "z": 108.808,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 57",
+    "x": 156.964,
+    "y": 233.119,
+    "z": 39.992,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 58",
+    "x": 106.895,
+    "y": 252.774,
+    "z": 72.652,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 59",
+    "x": -191.932,
+    "y": 221.866,
+    "z": -137.833,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 60",
+    "x": -260.124,
+    "y": 204.754,
+    "z": 122.335,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 61",
+    "x": -266.66,
+    "y": 201.346,
+    "z": 108.347,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 62",
+    "x": -154.664,
+    "y": 289.501,
+    "z": 67.92,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 63",
+    "x": -146.017,
+    "y": 295.369,
+    "z": 95.169,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 64",
+    "x": 8.144,
+    "y": 273.958,
+    "z": 139.83,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 65",
+    "x": 25.9,
+    "y": 282.934,
+    "z": 223.546,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 66",
+    "x": 106.359,
+    "y": 250.012,
+    "z": 304.28,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 67",
+    "x": 149.523,
+    "y": 228.307,
+    "z": 331.113,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 68",
+    "x": 131.047,
+    "y": 226.323,
+    "z": 349.56,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 69",
+    "x": 134.903,
+    "y": 223.471,
+    "z": 365.178,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 70",
+    "x": 153.762,
+    "y": 223.191,
+    "z": 356.723,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 71",
+    "x": 148.266,
+    "y": 206.9,
+    "z": 410.093,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 72",
+    "x": 162.235,
+    "y": 206.952,
+    "z": 403.809,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 73",
+    "x": 256.921,
+    "y": 205.46,
+    "z": 537.661,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 74",
+    "x": -34.065,
+    "y": 244.02,
+    "z": 538.134,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 75",
+    "x": -29.37,
+    "y": 239.356,
+    "z": 655.178,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 76",
+    "x": -105.321,
+    "y": 262.786,
+    "z": 719.302,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 77",
+    "x": -9.515,
+    "y": 293.257,
+    "z": 885.302,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 78",
+    "x": 289.09,
+    "y": 223.908,
+    "z": 933.237,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 79",
+    "x": 235.946,
+    "y": 211.228,
+    "z": 926.335,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 80",
+    "x": 21.281,
+    "y": 237.626,
+    "z": 1092.78,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 81",
+    "x": -15.678,
+    "y": 245.941,
+    "z": 1180.705,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 82",
+    "x": 121.943,
+    "y": 239.127,
+    "z": 1052.557,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 83",
+    "x": 148.053,
+    "y": 204.469,
+    "z": 1177.547,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 84",
+    "x": 162.525,
+    "y": 205.979,
+    "z": 1169.265,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 85",
+    "x": 206.564,
+    "y": 219.67,
+    "z": 1207.191,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 86",
+    "x": -793.921,
+    "y": 187.035,
+    "z": 1539.556,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 87",
+    "x": -839.685,
+    "y": 188.92,
+    "z": 1554.928,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 88",
+    "x": -843.041,
+    "y": 189.508,
+    "z": 1564.227,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 89",
+    "x": -747.345,
+    "y": 194.712,
+    "z": 1561.554,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 90",
+    "x": -704.409,
+    "y": 133.323,
+    "z": 1630.968,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 91",
+    "x": -777.444,
+    "y": 111.839,
+    "z": 1710.593,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 92",
+    "x": -982.264,
+    "y": 233.485,
+    "z": 1888.96,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 93",
+    "x": -771.241,
+    "y": 139.002,
+    "z": 1971.694,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 94",
+    "x": -801.949,
+    "y": 150.148,
+    "z": 1877.341,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 95",
+    "x": -678.143,
+    "y": 104.157,
+    "z": 1882.084,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 96",
+    "x": -663.679,
+    "y": 102.218,
+    "z": 1867.334,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 97",
+    "x": -831.295,
+    "y": 161.001,
+    "z": 2061.743,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 98",
+    "x": -851.8,
+    "y": 163.912,
+    "z": 2078.841,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 99",
+    "x": -943.443,
+    "y": 208.706,
+    "z": 2237.849,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 100",
+    "x": -1149.411,
+    "y": 268.365,
+    "z": 2185.951,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 101",
+    "x": -1086.512,
+    "y": 218.383,
+    "z": 2272.546,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 102",
+    "x": -1122.538,
+    "y": 249.167,
+    "z": 2324.353,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 103",
+    "x": -1224.272,
+    "y": 299.726,
+    "z": 2492.987,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 104",
+    "x": -1207.619,
+    "y": 292.957,
+    "z": 2496.093,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 105",
+    "x": -1160.723,
+    "y": 260.521,
+    "z": 2516.274,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 106",
+    "x": -961.838,
+    "y": 219.604,
+    "z": 2450.023,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 107",
+    "x": -692.773,
+    "y": 176.231,
+    "z": 2515.662,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 108",
+    "x": -712.3,
+    "y": 175.606,
+    "z": 2519.543,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 109",
+    "x": -698.903,
+    "y": 162.374,
+    "z": 2670.079,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 110",
+    "x": -732.279,
+    "y": 170.717,
+    "z": 2656.927,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 111",
+    "x": -872.318,
+    "y": 203.823,
+    "z": 2638.627,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 112",
+    "x": -860.229,
+    "y": 199.458,
+    "z": 2651.977,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 113",
+    "x": -891.179,
+    "y": 225.921,
+    "z": 2852.718,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 114",
+    "x": -937.388,
+    "y": 211.89,
+    "z": 2996.893,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 115",
+    "x": -990.23,
+    "y": 339.039,
+    "z": 3142.675,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 116",
+    "x": -1435.894,
+    "y": 236.904,
+    "z": 2990.455,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 117",
+    "x": -1478.516,
+    "y": 247.451,
+    "z": 2902.44,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 118",
+    "x": -1637.391,
+    "y": 203.014,
+    "z": 2704.039,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 119",
+    "x": -1751.595,
+    "y": 211.858,
+    "z": 2493.62,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 120",
+    "x": -1681.539,
+    "y": 266.14,
+    "z": 2446.199,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 121",
+    "x": -1674.666,
+    "y": 320.954,
+    "z": 2364.764,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 122",
+    "x": -1619.999,
+    "y": 400.978,
+    "z": 2262.38,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 123",
+    "x": -1578.056,
+    "y": 414.897,
+    "z": 2220.282,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 124",
+    "x": -1557.442,
+    "y": 409.786,
+    "z": 2204.124,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 125",
+    "x": -1177.809,
+    "y": 286.233,
+    "z": 2789.953,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 126",
+    "x": -1106.94,
+    "y": 217.956,
+    "z": 2994.332,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 127",
+    "x": -880.129,
+    "y": 39.119,
+    "z": 3160.1,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 128",
+    "x": -883.356,
+    "y": 35.165,
+    "z": 3174.679,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 129",
+    "x": -865.843,
+    "y": 22.457,
+    "z": 3176.442,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 130",
+    "x": -757.023,
+    "y": 106.037,
+    "z": 3401.818,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 131",
+    "x": -624.0,
+    "y": 117.186,
+    "z": 3446.914,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 132",
+    "x": -1333.994,
+    "y": 284.032,
+    "z": 3632.988,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 133",
+    "x": -1354.637,
+    "y": 275.52,
+    "z": 3592.438,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 134",
+    "x": -1813.951,
+    "y": 100.086,
+    "z": 3566.418,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 135",
+    "x": -2299.112,
+    "y": 244.688,
+    "z": 3966.13,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 136",
+    "x": -2295.324,
+    "y": 345.752,
+    "z": 4053.939,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 137",
+    "x": -2409.266,
+    "y": 274.027,
+    "z": 4125.313,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 138",
+    "x": -2593.988,
+    "y": 291.993,
+    "z": 4014.15,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 139",
+    "x": -2677.669,
+    "y": 219.85,
+    "z": 4281.403,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 140",
+    "x": -2792.624,
+    "y": 227.893,
+    "z": 4249.223,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 141",
+    "x": -2853.513,
+    "y": 33.888,
+    "z": 4322.987,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 142",
+    "x": -2739.984,
+    "y": 49.83,
+    "z": 4415.151,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 143",
+    "x": -2725.413,
+    "y": 64.148,
+    "z": 4466.038,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 144",
+    "x": -2654.593,
+    "y": 207.703,
+    "z": 4663.655,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 145",
+    "x": -2680.91,
+    "y": 213.92,
+    "z": 4681.625,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 146",
+    "x": -2789.377,
+    "y": 194.976,
+    "z": 4540.617,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 147",
+    "x": -2807.163,
+    "y": 190.151,
+    "z": 4505.11,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 148",
+    "x": -2962.857,
+    "y": 155.652,
+    "z": 4434.69,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 149",
+    "x": -2923.76,
+    "y": 263.67,
+    "z": 4548.163,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 150",
+    "x": -2990.309,
+    "y": 248.928,
+    "z": 4494.975,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 151",
+    "x": -3215.012,
+    "y": 38.159,
+    "z": 4310.847,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 152",
+    "x": -3230.215,
+    "y": 257.409,
+    "z": 4299.547,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 153",
+    "x": -3246.274,
+    "y": 291.934,
+    "z": 4358.457,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 154",
+    "x": -3226.171,
+    "y": 332.123,
+    "z": 4802.389,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 155",
+    "x": -3070.801,
+    "y": 263.564,
+    "z": 4731.046,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 156",
+    "x": -2960.539,
+    "y": 146.135,
+    "z": 4640.213,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 157",
+    "x": -2930.196,
+    "y": 294.744,
+    "z": 4671.495,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 158",
+    "x": -2937.308,
+    "y": 307.172,
+    "z": 4764.818,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 159",
+    "x": -2997.344,
+    "y": 272.248,
+    "z": 5015.603,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 160",
+    "x": -2685.962,
+    "y": 232.254,
+    "z": 4818.295,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 161",
+    "x": -2697.041,
+    "y": 237.171,
+    "z": 4838.253,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 162",
+    "x": -2682.107,
+    "y": 231.296,
+    "z": 4818.454,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 163",
+    "x": -2662.478,
+    "y": 169.44,
+    "z": 4911.555,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 164",
+    "x": -2633.395,
+    "y": 156.818,
+    "z": 4907.586,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 165",
+    "x": -2577.089,
+    "y": 138.58,
+    "z": 4895.011,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 166",
+    "x": -2565.176,
+    "y": 136.408,
+    "z": 4884.187,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 167",
+    "x": -2584.603,
+    "y": 112.91,
+    "z": 4604.158,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 168",
+    "x": -2501.938,
+    "y": 193.465,
+    "z": 4519.389,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 169",
+    "x": -2468.492,
+    "y": 152.042,
+    "z": 4629.649,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 170",
+    "x": -2449.849,
+    "y": 152.89,
+    "z": 4627.578,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 171",
+    "x": -2371.133,
+    "y": 119.528,
+    "z": 4703.258,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 172",
+    "x": -2345.592,
+    "y": 92.375,
+    "z": 4553.62,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 173",
+    "x": -2299.987,
+    "y": 233.554,
+    "z": 4463.07,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 174",
+    "x": -2283.27,
+    "y": 282.888,
+    "z": 4364.695,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 175",
+    "x": -2223.726,
+    "y": 276.679,
+    "z": 4382.406,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 176",
+    "x": -2180.104,
+    "y": 223.884,
+    "z": 4433.673,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 177",
+    "x": -2161.249,
+    "y": 273.431,
+    "z": 4347.042,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 178",
+    "x": -2061.051,
+    "y": 214.024,
+    "z": 4284.625,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 179",
+    "x": -1887.623,
+    "y": 284.634,
+    "z": 4514.724,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 180",
+    "x": -2046.713,
+    "y": 147.377,
+    "z": 4824.682,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 181",
+    "x": -1894.72,
+    "y": 169.511,
+    "z": 4798.042,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 182",
+    "x": -1861.375,
+    "y": 173.733,
+    "z": 4795.601,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 183",
+    "x": -1898.012,
+    "y": 123.024,
+    "z": 4823.649,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 184",
+    "x": -1828.561,
+    "y": 118.77,
+    "z": 4850.472,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 185",
+    "x": -1893.502,
+    "y": 125.804,
+    "z": 4932.358,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 186",
+    "x": -1680.999,
+    "y": 106.009,
+    "z": 4958.891,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 187",
+    "x": -1801.182,
+    "y": 122.678,
+    "z": 5026.938,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 188",
+    "x": -1992.918,
+    "y": 142.863,
+    "z": 5100.625,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 189",
+    "x": -2041.068,
+    "y": 157.914,
+    "z": 5039.291,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 190",
+    "x": -2165.202,
+    "y": 150.862,
+    "z": 5001.66,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 191",
+    "x": -2049.768,
+    "y": 182.766,
+    "z": 5126.195,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 192",
+    "x": -2017.445,
+    "y": 160.107,
+    "z": 5104.076,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 193",
+    "x": -2026.008,
+    "y": 161.49,
+    "z": 5123.953,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 194",
+    "x": -1843.049,
+    "y": 6.457,
+    "z": 5523.059,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 195",
+    "x": -1860.918,
+    "y": 169.411,
+    "z": 5745.078,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 196",
+    "x": -1880.725,
+    "y": 162.593,
+    "z": 5774.53,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 197",
+    "x": -1889.031,
+    "y": 162.424,
+    "z": 5718.48,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 198",
+    "x": -1865.671,
+    "y": 150.975,
+    "z": 5626.805,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 199",
+    "x": -1705.482,
+    "y": 19.197,
+    "z": 5847.731,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 200",
+    "x": -1506.721,
+    "y": 13.158,
+    "z": 5501.098,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 201",
+    "x": -1526.586,
+    "y": -2.858,
+    "z": 5246.045,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 202",
+    "x": -1517.666,
+    "y": -15.108,
+    "z": 5290.064,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 203",
+    "x": -1466.199,
+    "y": -46.168,
+    "z": 5396.843,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 204",
+    "x": -1458.594,
+    "y": -49.473,
+    "z": 5413.418,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 205",
+    "x": -1378.667,
+    "y": 67.149,
+    "z": 5519.256,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 206",
+    "x": -1359.653,
+    "y": 55.761,
+    "z": 5594.878,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 207",
+    "x": -1312.787,
+    "y": -22.139,
+    "z": 5672.083,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 208",
+    "x": -1305.111,
+    "y": -18.007,
+    "z": 5710.376,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 209",
+    "x": -970.5,
+    "y": -843.395,
+    "z": 5314.287,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 210",
+    "x": -753.705,
+    "y": -861.741,
+    "z": 5420.317,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 211",
+    "x": -720.113,
+    "y": -843.938,
+    "z": 5180.77,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 212",
+    "x": -404.993,
+    "y": -242.731,
+    "z": 5424.789,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 213",
+    "x": -133.255,
+    "y": -15.507000000000001,
+    "z": 4909.946,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 214",
+    "x": -173.928,
+    "y": -27.479,
+    "z": 4891.691,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 215",
+    "x": -198.615,
+    "y": -45.586,
+    "z": 4840.733,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 216",
+    "x": -216.076,
+    "y": -31.058,
+    "z": 4789.375,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 217",
+    "x": -237.554,
+    "y": -25.492,
+    "z": 4762.393,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 218",
+    "x": -207.746,
+    "y": -31.938000000000002,
+    "z": 4715.913,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 219",
+    "x": -321.263,
+    "y": 4.645,
+    "z": 4566.146,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 220",
+    "x": -273.905,
+    "y": -22.795,
+    "z": 4711.714,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 221",
+    "x": -296.532,
+    "y": -12.088,
+    "z": 4742.594,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 222",
+    "x": -257.687,
+    "y": -13.84,
+    "z": 4789.328,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 223",
+    "x": -272.54,
+    "y": -14.624,
+    "z": 4797.588,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 224",
+    "x": -448.554,
+    "y": -21.062,
+    "z": 5298.501,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 225",
+    "x": -537.159,
+    "y": -56.421,
+    "z": 5379.5,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 226",
+    "x": -479.191,
+    "y": -87.974,
+    "z": 5480.756,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 227",
+    "x": -467.532,
+    "y": -43.686,
+    "z": 5535.915,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 228",
+    "x": -229.331,
+    "y": 152.852,
+    "z": 5575.935,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 229",
+    "x": -528.342,
+    "y": 146.64,
+    "z": 5972.124,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 230",
+    "x": -540.651,
+    "y": 143.826,
+    "z": 5980.816,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 231",
+    "x": -773.369,
+    "y": -277.9,
+    "z": 5993.896,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 232",
+    "x": -773.144,
+    "y": -271.48,
+    "z": 5977.055,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 233",
+    "x": -998.4,
+    "y": -219.661,
+    "z": 5807.327,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 234",
+    "x": -971.227,
+    "y": -211.102,
+    "z": 5776.32,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 235",
+    "x": -1156.091,
+    "y": -29.534,
+    "z": 5446.958,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 236",
+    "x": -1348.157,
+    "y": 1.546,
+    "z": 5378.064,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 237",
+    "x": -1328.785,
+    "y": 44.723,
+    "z": 5238.574,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 238",
+    "x": -1304.237,
+    "y": 58.286,
+    "z": 5176.176,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 239",
+    "x": -1283.746,
+    "y": 62.605,
+    "z": 5156.188,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 240",
+    "x": -1222.331,
+    "y": 72.126,
+    "z": 5163.221,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 241",
+    "x": -1315.474,
+    "y": 58.317,
+    "z": 5050.543,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 242",
+    "x": -1225.61,
+    "y": 71.687,
+    "z": 4984.353,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 243",
+    "x": -959.453,
+    "y": -33.154,
+    "z": 4995.852,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 244",
+    "x": -918.962,
+    "y": -195.685,
+    "z": 5057.14,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 245",
+    "x": -924.002,
+    "y": -196.783,
+    "z": 5080.383,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 246",
+    "x": -889.952,
+    "y": -193.342,
+    "z": 5124.303,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 247",
+    "x": -838.812,
+    "y": -145.827,
+    "z": 4922.118,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 248",
+    "x": -667.566,
+    "y": -66.613,
+    "z": 4442.826,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 249",
+    "x": -701.506,
+    "y": -46.93,
+    "z": 4397.563,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 250",
+    "x": -769.209,
+    "y": -61.099,
+    "z": 4400.722,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 251",
+    "x": -799.195,
+    "y": -68.918,
+    "z": 4417.599,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 252",
+    "x": -1038.138,
+    "y": -10.719,
+    "z": 4690.009,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 253",
+    "x": -1053.549,
+    "y": -21.579,
+    "z": 4664.036,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 254",
+    "x": -1227.85,
+    "y": 129.833,
+    "z": 4576.701,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 255",
+    "x": -1229.049,
+    "y": 134.608,
+    "z": 4550.925,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 256",
+    "x": -1213.197,
+    "y": 144.206,
+    "z": 4515.809,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 257",
+    "x": -1582.55,
+    "y": -34.579,
+    "z": 4496.608,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 258",
+    "x": -1767.417,
+    "y": 214.044,
+    "z": 4626.058,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 259",
+    "x": -1705.525,
+    "y": 302.273,
+    "z": 4323.004,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 260",
+    "x": -1726.547,
+    "y": 362.46,
+    "z": 4297.291,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 261",
+    "x": -1777.012,
+    "y": 301.681,
+    "z": 4063.919,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 262",
+    "x": -1385.587,
+    "y": 269.954,
+    "z": 3864.87,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 263",
+    "x": -970.26,
+    "y": 269.756,
+    "z": 3838.287,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 264",
+    "x": -954.808,
+    "y": 253.284,
+    "z": 3882.984,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 265",
+    "x": -979.1,
+    "y": 263.725,
+    "z": 3923.189,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 266",
+    "x": -641.259,
+    "y": 33.001,
+    "z": 3763.682,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 267",
+    "x": -533.657,
+    "y": -40.86,
+    "z": 3831.122,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 268",
+    "x": -590.908,
+    "y": 43.294,
+    "z": 3848.574,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 269",
+    "x": -530.184,
+    "y": 197.08,
+    "z": 3728.571,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 270",
+    "x": -482.822,
+    "y": 203.997,
+    "z": 3790.03,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 271",
+    "x": -368.784,
+    "y": 274.876,
+    "z": 3990.667,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 272",
+    "x": -295.021,
+    "y": 245.572,
+    "z": 3934.926,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 273",
+    "x": -179.427,
+    "y": 232.652,
+    "z": 3912.72,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 274",
+    "x": -97.001,
+    "y": 55.88,
+    "z": 3908.137,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 275",
+    "x": -282.705,
+    "y": 108.515,
+    "z": 3950.364,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 276",
+    "x": -333.404,
+    "y": 166.137,
+    "z": 3875.352,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 277",
+    "x": -215.864,
+    "y": 223.653,
+    "z": 3830.036,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 278",
+    "x": -192.552,
+    "y": 233.407,
+    "z": 3767.565,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 279",
+    "x": -361.6,
+    "y": 218.908,
+    "z": 3687.509,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 280",
+    "x": -462.682,
+    "y": 244.76,
+    "z": 3272.287,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 281",
+    "x": -311.91,
+    "y": 284.206,
+    "z": 3333.539,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 282",
+    "x": -168.199,
+    "y": 257.955,
+    "z": 3342.976,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 283",
+    "x": -163.579,
+    "y": 250.557,
+    "z": 3186.751,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 284",
+    "x": -195.948,
+    "y": 239.793,
+    "z": 3158.94,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 285",
+    "x": -175.385,
+    "y": 202.817,
+    "z": 3101.055,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 286",
+    "x": -484.686,
+    "y": 201.325,
+    "z": 3045.76,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 287",
+    "x": -508.151,
+    "y": 201.768,
+    "z": 3014.724,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 288",
+    "x": -444.7,
+    "y": 201.481,
+    "z": 3011.687,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 289",
+    "x": -443.361,
+    "y": 202.141,
+    "z": 2945.142,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 290",
+    "x": -379.834,
+    "y": 202.928,
+    "z": 2910.093,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 291",
+    "x": -84.952,
+    "y": 177.322,
+    "z": 2835.522,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 292",
+    "x": -101.504,
+    "y": 177.45,
+    "z": 2823.118,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 293",
+    "x": 193.31,
+    "y": 256.124,
+    "z": 2950.367,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 294",
+    "x": 151.288,
+    "y": 254.677,
+    "z": 2850.141,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 295",
+    "x": 143.087,
+    "y": 182.803,
+    "z": 2792.668,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 296",
+    "x": 522.997,
+    "y": 271.185,
+    "z": 2428.995,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 297",
+    "x": 306.295,
+    "y": 247.202,
+    "z": 2426.959,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 298",
+    "x": 275.173,
+    "y": 237.739,
+    "z": 2451.023,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 299",
+    "x": 142.066,
+    "y": 235.355,
+    "z": 2371.94,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 300",
+    "x": 23.598,
+    "y": 167.833,
+    "z": 2564.85,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 301",
+    "x": -75.336,
+    "y": 224.39,
+    "z": 2660.022,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 302",
+    "x": -134.521,
+    "y": 201.983,
+    "z": 2654.059,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 303",
+    "x": -125.037,
+    "y": 201.648,
+    "z": 2639.302,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 304",
+    "x": -353.912,
+    "y": 134.112,
+    "z": 2471.888,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 305",
+    "x": -206.63,
+    "y": 198.853,
+    "z": 2423.853,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 306",
+    "x": -94.991,
+    "y": 224.353,
+    "z": 2390.741,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 307",
+    "x": -191.523,
+    "y": 201.227,
+    "z": 2381.856,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 308",
+    "x": -480.52,
+    "y": 289.814,
+    "z": 2192.967,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 309",
+    "x": -502.86,
+    "y": 298.08,
+    "z": 2174.241,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 310",
+    "x": -480.998,
+    "y": 146.669,
+    "z": 1906.563,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 311",
+    "x": -511.795,
+    "y": 139.399,
+    "z": 1775.931,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 312",
+    "x": -577.116,
+    "y": 150.572,
+    "z": 1645.935,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 313",
+    "x": -473.55,
+    "y": 205.005,
+    "z": 1598.699,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 314",
+    "x": 214.086,
+    "y": 260.802,
+    "z": 1532.234,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 315",
+    "x": 254.955,
+    "y": 243.242,
+    "z": 1704.639,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 316",
+    "x": 333.735,
+    "y": 236.819,
+    "z": 1631.284,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 317",
+    "x": 357.813,
+    "y": 254.688,
+    "z": 1638.067,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 318",
+    "x": 375.643,
+    "y": 247.387,
+    "z": 1638.081,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 319",
+    "x": 590.211,
+    "y": 387.312,
+    "z": 1798.928,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 320",
+    "x": 600.671,
+    "y": 364.555,
+    "z": 1830.865,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 321",
+    "x": 605.303,
+    "y": 363.413,
+    "z": 1905.489,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 322",
+    "x": 653.331,
+    "y": 371.273,
+    "z": 1911.659,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 323",
+    "x": 708.101,
+    "y": 393.487,
+    "z": 1900.201,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 324",
+    "x": 750.957,
+    "y": 379.05,
+    "z": 1890.995,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 325",
+    "x": 773.598,
+    "y": 352.982,
+    "z": 1871.123,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 326",
+    "x": 720.27,
+    "y": 414.92,
+    "z": 1821.494,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 327",
+    "x": 681.735,
+    "y": 407.959,
+    "z": 1814.298,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 328",
+    "x": 792.172,
+    "y": 328.6,
+    "z": 1811.707,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 329",
+    "x": 771.943,
+    "y": 324.022,
+    "z": 1803.477,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 330",
+    "x": 741.043,
+    "y": 321.222,
+    "z": 1793.439,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 331",
+    "x": 696.705,
+    "y": 319.008,
+    "z": 1783.489,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 332",
+    "x": 709.59,
+    "y": 313.001,
+    "z": 1746.485,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 333",
+    "x": 734.819,
+    "y": 279.134,
+    "z": 1733.751,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 334",
+    "x": 704.307,
+    "y": 264.289,
+    "z": 1741.896,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 335",
+    "x": 693.352,
+    "y": 246.403,
+    "z": 1744.631,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 336",
+    "x": 512.8,
+    "y": 355.569,
+    "z": 1432.362,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 337",
+    "x": 507.454,
+    "y": 362.215,
+    "z": 1424.464,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 338",
+    "x": 726.054,
+    "y": 142.414,
+    "z": 1292.463,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 339",
+    "x": 764.235,
+    "y": 178.141,
+    "z": 1246.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 340",
+    "x": 1265.376,
+    "y": 279.064,
+    "z": 1533.653,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 341",
+    "x": 1241.467,
+    "y": 273.94,
+    "z": 1504.746,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 342",
+    "x": 1227.307,
+    "y": 274.493,
+    "z": 1497.85,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 343",
+    "x": 1207.849,
+    "y": 275.673,
+    "z": 1441.913,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 344",
+    "x": 1265.014,
+    "y": 265.695,
+    "z": 1239.08,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 345",
+    "x": 1224.018,
+    "y": 203.752,
+    "z": 952.602,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 346",
+    "x": 890.37,
+    "y": 207.944,
+    "z": 577.985,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 347",
+    "x": 783.073,
+    "y": 203.037,
+    "z": 561.349,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 348",
+    "x": 783.561,
+    "y": 241.16,
+    "z": 742.34,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 349",
+    "x": 749.3,
+    "y": 222.751,
+    "z": 854.154,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 350",
+    "x": 616.525,
+    "y": 212.095,
+    "z": 936.284,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 351",
+    "x": 784.355,
+    "y": 253.153,
+    "z": 1016.465,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 352",
+    "x": 872.718,
+    "y": 234.612,
+    "z": 959.444,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 353",
+    "x": 1028.891,
+    "y": 216.39,
+    "z": 832.496,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 354",
+    "x": 1174.129,
+    "y": 205.637,
+    "z": 839.393,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 355",
+    "x": 1475.151,
+    "y": 222.074,
+    "z": 456.044,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 356",
+    "x": 1455.026,
+    "y": 202.515,
+    "z": 359.924,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 357",
+    "x": 1522.228,
+    "y": 211.282,
+    "z": 345.7,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 358",
+    "x": 1648.347,
+    "y": 257.281,
+    "z": 275.333,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 359",
+    "x": 1763.765,
+    "y": 292.139,
+    "z": 408.625,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 360",
+    "x": 2438.946,
+    "y": 253.399,
+    "z": 230.551,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 361",
+    "x": 2508.505,
+    "y": 208.138,
+    "z": 221.663,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 362",
+    "x": 2464.793,
+    "y": 263.486,
+    "z": 342.226,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 363",
+    "x": 2544.92,
+    "y": 184.545,
+    "z": 414.327,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 364",
+    "x": 2596.186,
+    "y": 202.153,
+    "z": 408.962,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 365",
+    "x": 2637.519,
+    "y": 182.06,
+    "z": 397.592,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 366",
+    "x": 2693.065,
+    "y": 191.477,
+    "z": 400.5,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 367",
+    "x": 2790.654,
+    "y": 212.415,
+    "z": 368.079,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 368",
+    "x": 2922.408,
+    "y": 230.721,
+    "z": 330.667,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 369",
+    "x": 2819.391,
+    "y": 211.111,
+    "z": 143.157,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 370",
+    "x": 2790.298,
+    "y": 226.318,
+    "z": -134.113,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 371",
+    "x": 2757.211,
+    "y": 235.8,
+    "z": -156.288,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 372",
+    "x": 2652.837,
+    "y": 241.97,
+    "z": -145.197,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 373",
+    "x": 2658.65,
+    "y": 209.413,
+    "z": -110.277,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 374",
+    "x": 2443.123,
+    "y": 300.795,
+    "z": -338.107,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 375",
+    "x": 2362.934,
+    "y": 269.221,
+    "z": 33.66,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 376",
+    "x": 2228.385,
+    "y": 213.736,
+    "z": -56.536,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 377",
+    "x": 2129.901,
+    "y": 230.77,
+    "z": 6.079,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 378",
+    "x": 2095.062,
+    "y": 233.686,
+    "z": -63.603,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 379",
+    "x": 1848.149,
+    "y": 203.042,
+    "z": -71.525,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 380",
+    "x": 1802.669,
+    "y": 201.299,
+    "z": 28.845,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 381",
+    "x": 1786.743,
+    "y": 201.262,
+    "z": 42.074,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 382",
+    "x": 1696.544,
+    "y": 201.944,
+    "z": 143.465,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 383",
+    "x": 1645.218,
+    "y": 205.99,
+    "z": 145.634,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 384",
+    "x": 1604.641,
+    "y": 225.046,
+    "z": 177.106,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 385",
+    "x": 1661.012,
+    "y": 257.911,
+    "z": 3.633,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 386",
+    "x": 1631.518,
+    "y": 255.305,
+    "z": 2.634,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 387",
+    "x": 1642.523,
+    "y": 266.273,
+    "z": -23.726,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 388",
+    "x": 1515.908,
+    "y": 223.914,
+    "z": 43.79,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 389",
+    "x": 1495.337,
+    "y": 202.39,
+    "z": 178.728,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 390",
+    "x": 1380.155,
+    "y": 202.169,
+    "z": 211.292,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 391",
+    "x": 1412.498,
+    "y": 202.344,
+    "z": 140.824,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 392",
+    "x": 1444.543,
+    "y": 221.522,
+    "z": 79.154,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 393",
+    "x": 1216.5,
+    "y": 202.601,
+    "z": -91.754,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 394",
+    "x": 1053.102,
+    "y": 207.729,
+    "z": 1.365,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 395",
+    "x": 827.166,
+    "y": 202.515,
+    "z": 160.392,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 396",
+    "x": 801.432,
+    "y": 201.781,
+    "z": 185.123,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 397",
+    "x": 830.474,
+    "y": 201.687,
+    "z": 162.874,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 398",
+    "x": 887.782,
+    "y": 215.175,
+    "z": -46.612,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 399",
+    "x": 882.006,
+    "y": 246.169,
+    "z": -134.992,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 400",
+    "x": 870.708,
+    "y": 245.69,
+    "z": -145.899,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 401",
+    "x": 718.943,
+    "y": 251.49,
+    "z": -330.812,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 402",
+    "x": 691.91,
+    "y": 280.769,
+    "z": -325.71,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 403",
+    "x": 713.941,
+    "y": 218.737,
+    "z": -217.811,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 404",
+    "x": 783.738,
+    "y": 240.922,
+    "z": -219.028,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 405",
+    "x": 983.191,
+    "y": 250.058,
+    "z": -227.882,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 406",
+    "x": 988.372,
+    "y": 252.12,
+    "z": -248.674,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 407",
+    "x": 1020.136,
+    "y": 250.309,
+    "z": -233.161,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 408",
+    "x": 1097.794,
+    "y": 201.994,
+    "z": -207.849,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 409",
+    "x": 1498.227,
+    "y": 246.429,
+    "z": -201.331,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 410",
+    "x": 1518.585,
+    "y": 249.722,
+    "z": -218.106,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 411",
+    "x": 1595.34,
+    "y": 202.572,
+    "z": -431.995,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 412",
+    "x": 1662.91,
+    "y": 222.279,
+    "z": -515.343,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 413",
+    "x": 1694.654,
+    "y": 232.498,
+    "z": -540.084,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 414",
+    "x": 1793.344,
+    "y": 216.588,
+    "z": -464.107,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 415",
+    "x": 1812.115,
+    "y": 205.471,
+    "z": -267.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 416",
+    "x": 1918.928,
+    "y": 237.238,
+    "z": -298.6,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 417",
+    "x": 1946.215,
+    "y": 247.092,
+    "z": -339.761,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 418",
+    "x": 2074.612,
+    "y": 261.438,
+    "z": -353.821,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 419",
+    "x": 2085.354,
+    "y": 260.291,
+    "z": -405.013,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 420",
+    "x": 1963.082,
+    "y": 236.966,
+    "z": -371.33,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 421",
+    "x": 1962.389,
+    "y": 233.452,
+    "z": -393.619,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 422",
+    "x": 1844.838,
+    "y": 242.943,
+    "z": -466.437,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 423",
+    "x": 1853.432,
+    "y": 245.265,
+    "z": -497.957,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 424",
+    "x": 1883.311,
+    "y": 249.109,
+    "z": -532.256,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 425",
+    "x": 1758.662,
+    "y": 234.503,
+    "z": -615.729,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 426",
+    "x": 1642.714,
+    "y": 268.379,
+    "z": -669.761,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 427",
+    "x": 1701.692,
+    "y": 258.401,
+    "z": -724.49,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 428",
+    "x": 1655.934,
+    "y": 267.526,
+    "z": -736.304,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 429",
+    "x": 1614.626,
+    "y": 269.87,
+    "z": -751.318,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 430",
+    "x": 1691.25,
+    "y": 259.723,
+    "z": -800.493,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 431",
+    "x": 1749.539,
+    "y": 254.207,
+    "z": -868.024,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 432",
+    "x": 1739.324,
+    "y": 252.234,
+    "z": -918.104,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 433",
+    "x": 1800.837,
+    "y": 240.505,
+    "z": -747.191,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 434",
+    "x": 1838.372,
+    "y": 233.4,
+    "z": -749.94,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 435",
+    "x": 1849.345,
+    "y": 231.53,
+    "z": -764.764,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 436",
+    "x": 1914.131,
+    "y": 211.737,
+    "z": -717.456,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 437",
+    "x": 2032.409,
+    "y": 238.726,
+    "z": -635.396,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 438",
+    "x": 2153.338,
+    "y": 214.39,
+    "z": -586.586,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 439",
+    "x": 2177.581,
+    "y": 212.489,
+    "z": -499.094,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 440",
+    "x": 2124.575,
+    "y": 246.195,
+    "z": -427.828,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 441",
+    "x": 2175.021,
+    "y": 276.208,
+    "z": -336.515,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 442",
+    "x": 2144.957,
+    "y": 277.304,
+    "z": -282.846,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 443",
+    "x": 2189.361,
+    "y": 281.871,
+    "z": -301.412,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 444",
+    "x": 2248.334,
+    "y": 268.806,
+    "z": -307.201,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 445",
+    "x": 2302.725,
+    "y": 247.651,
+    "z": -434.886,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 446",
+    "x": 2117.686,
+    "y": 213.676,
+    "z": -1094.881,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 447",
+    "x": 2057.979,
+    "y": 205.474,
+    "z": -1108.273,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 448",
+    "x": 1971.886,
+    "y": 242.263,
+    "z": -1039.523,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 449",
+    "x": 1902.011,
+    "y": 229.344,
+    "z": -1084.495,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 450",
+    "x": 1876.888,
+    "y": 202.405,
+    "z": -1146.476,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 451",
+    "x": 1843.336,
+    "y": 208.744,
+    "z": -1138.031,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 452",
+    "x": 1834.333,
+    "y": 226.69,
+    "z": -1133.139,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 453",
+    "x": 1820.377,
+    "y": 208.946,
+    "z": -1171.033,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 454",
+    "x": 1816.179,
+    "y": 208.236,
+    "z": -1199.086,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 455",
+    "x": 1821.347,
+    "y": 235.232,
+    "z": -1132.479,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 456",
+    "x": 1811.036,
+    "y": 241.921,
+    "z": -1053.229,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 457",
+    "x": 1728.522,
+    "y": 236.882,
+    "z": -1111.488,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 458",
+    "x": 1701.181,
+    "y": 272.385,
+    "z": -1133.234,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 459",
+    "x": 1703.257,
+    "y": 261.456,
+    "z": -1194.598,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 460",
+    "x": 1700.0,
+    "y": 235.5,
+    "z": -1180.062,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 461",
+    "x": 1639.428,
+    "y": 236.083,
+    "z": -1176.395,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 462",
+    "x": 1661.114,
+    "y": 238.543,
+    "z": -1195.434,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 463",
+    "x": 1660.329,
+    "y": 240.1,
+    "z": -1232.906,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 464",
+    "x": 1636.742,
+    "y": 237.084,
+    "z": -1224.035,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 465",
+    "x": 1661.904,
+    "y": 254.906,
+    "z": -1307.143,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 466",
+    "x": 1744.081,
+    "y": 216.532,
+    "z": -1275.2,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 467",
+    "x": 1819.723,
+    "y": 202.209,
+    "z": -1299.328,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 468",
+    "x": 1839.794,
+    "y": 196.829,
+    "z": -1283.885,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 469",
+    "x": 1916.874,
+    "y": 200.485,
+    "z": -1556.716,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 470",
+    "x": 1950.862,
+    "y": 207.138,
+    "z": -1574.674,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 471",
+    "x": 2020.874,
+    "y": 202.659,
+    "z": -1619.858,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 472",
+    "x": 2079.528,
+    "y": 226.209,
+    "z": -1590.689,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 473",
+    "x": 2217.335,
+    "y": 251.815,
+    "z": -1650.127,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 474",
+    "x": 2317.927,
+    "y": 273.81,
+    "z": -1553.364,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 475",
+    "x": 2362.841,
+    "y": 273.621,
+    "z": -1518.673,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 476",
+    "x": 2355.437,
+    "y": 257.088,
+    "z": -1439.244,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 477",
+    "x": 2456.089,
+    "y": 271.386,
+    "z": -1527.934,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 478",
+    "x": 2531.914,
+    "y": 223.191,
+    "z": -1458.431,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 479",
+    "x": 2519.876,
+    "y": 222.368,
+    "z": -1437.993,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 480",
+    "x": 2506.097,
+    "y": 223.569,
+    "z": -1408.582,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 481",
+    "x": 2503.981,
+    "y": 219.996,
+    "z": -1383.492,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 482",
+    "x": 2575.841,
+    "y": 221.116,
+    "z": -1163.827,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 483",
+    "x": 2683.074,
+    "y": 236.132,
+    "z": -1133.984,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 484",
+    "x": 2690.181,
+    "y": 263.454,
+    "z": -1403.44,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 485",
+    "x": 2786.022,
+    "y": 266.371,
+    "z": -1405.183,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 486",
+    "x": 2784.556,
+    "y": 268.744,
+    "z": -1421.722,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 487",
+    "x": 2922.121,
+    "y": 229.107,
+    "z": -1660.077,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 488",
+    "x": 2937.287,
+    "y": 229.859,
+    "z": -1663.131,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 489",
+    "x": 2916.578,
+    "y": 231.475,
+    "z": -1670.831,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 490",
+    "x": 2599.181,
+    "y": 260.07,
+    "z": -1705.525,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 491",
+    "x": 2471.012,
+    "y": 307.799,
+    "z": -1634.096,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 492",
+    "x": 2467.236,
+    "y": 312.044,
+    "z": -1650.691,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 493",
+    "x": 2435.728,
+    "y": 297.827,
+    "z": -1762.698,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 494",
+    "x": 2249.29,
+    "y": 272.505,
+    "z": -1754.079,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 495",
+    "x": 2140.287,
+    "y": 197.326,
+    "z": -1679.461,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 496",
+    "x": 2020.611,
+    "y": 204.713,
+    "z": -1616.775,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 497",
+    "x": 1924.922,
+    "y": 200.678,
+    "z": -1505.636,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 498",
+    "x": 1944.242,
+    "y": 204.107,
+    "z": -1464.69,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 499",
+    "x": 2024.488,
+    "y": 217.574,
+    "z": -1434.402,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 500",
+    "x": 2057.915,
+    "y": 221.068,
+    "z": -1402.191,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 501",
+    "x": 2074.887,
+    "y": 221.201,
+    "z": -1384.536,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 502",
+    "x": 2172.078,
+    "y": 221.694,
+    "z": -1407.242,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 503",
+    "x": 2267.874,
+    "y": 238.603,
+    "z": -1305.285,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 504",
+    "x": 2334.951,
+    "y": 235.518,
+    "z": -1230.566,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 505",
+    "x": 2392.302,
+    "y": 213.513,
+    "z": -1203.895,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 506",
+    "x": 2285.25,
+    "y": 212.599,
+    "z": -1169.783,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 507",
+    "x": 2238.114,
+    "y": 213.16,
+    "z": -1137.054,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 508",
+    "x": 2129.349,
+    "y": 212.931,
+    "z": -1226.733,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 509",
+    "x": 2093.49,
+    "y": 204.018,
+    "z": -1215.111,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 510",
+    "x": 2109.675,
+    "y": 218.418,
+    "z": -1319.395,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 511",
+    "x": 2085.349,
+    "y": 214.114,
+    "z": -1335.622,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 512",
+    "x": 2075.875,
+    "y": 209.949,
+    "z": -1323.513,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 513",
+    "x": 1769.185,
+    "y": 208.965,
+    "z": -1372.552,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 514",
+    "x": 1752.84,
+    "y": 211.021,
+    "z": -1341.654,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 515",
+    "x": 1706.159,
+    "y": 233.582,
+    "z": -1343.039,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 516",
+    "x": 1683.238,
+    "y": 242.95,
+    "z": -1336.165,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 517",
+    "x": 1668.271,
+    "y": 245.659,
+    "z": -1363.383,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 518",
+    "x": 1678.963,
+    "y": 235.348,
+    "z": -1380.696,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 519",
+    "x": 1690.276,
+    "y": 221.481,
+    "z": -1469.107,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 520",
+    "x": 1685.787,
+    "y": 220.827,
+    "z": -1488.772,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 521",
+    "x": 1680.449,
+    "y": 200.617,
+    "z": -1535.693,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 522",
+    "x": 1575.877,
+    "y": 254.606,
+    "z": -1370.466,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 523",
+    "x": 1564.764,
+    "y": 247.943,
+    "z": -1383.064,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 524",
+    "x": 1591.99,
+    "y": 259.512,
+    "z": -1539.16,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 525",
+    "x": 1360.119,
+    "y": 257.498,
+    "z": -1444.273,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 526",
+    "x": 1193.273,
+    "y": 274.534,
+    "z": -1426.245,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 527",
+    "x": 1394.366,
+    "y": 273.718,
+    "z": -1763.275,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 528",
+    "x": 1359.275,
+    "y": 285.481,
+    "z": -1814.867,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 529",
+    "x": 1311.932,
+    "y": 285.128,
+    "z": -1775.156,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 530",
+    "x": 1370.601,
+    "y": 318.308,
+    "z": -1932.239,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 531",
+    "x": 1463.893,
+    "y": 331.694,
+    "z": -2052.891,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 532",
+    "x": 1494.752,
+    "y": 332.122,
+    "z": -2060.533,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 533",
+    "x": 1542.47,
+    "y": 333.725,
+    "z": -2012.112,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 534",
+    "x": 1565.966,
+    "y": 336.706,
+    "z": -2079.646,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 535",
+    "x": 1571.607,
+    "y": 337.672,
+    "z": -2120.651,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 536",
+    "x": 1620.072,
+    "y": 345.127,
+    "z": -2129.955,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 537",
+    "x": 1681.126,
+    "y": 205.552,
+    "z": -2631.767,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore IronChunk 538",
+    "x": 1700.757,
+    "y": 210.682,
+    "z": -2643.932,
+    "delay_ms": 0
+  }
+]

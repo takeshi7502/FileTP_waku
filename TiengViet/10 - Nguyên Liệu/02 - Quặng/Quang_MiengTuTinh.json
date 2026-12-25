@@ -1,0 +1,905 @@
+[
+  {
+    "name": "Quang MiengTuTinh 1",
+    "x": -6122.024,
+    "y": 201.72,
+    "z": -3258.237,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 2",
+    "x": -6061.82,
+    "y": 202.539,
+    "z": -2962.495,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 3",
+    "x": -6307.938,
+    "y": 221.009,
+    "z": -2963.364,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 4",
+    "x": -6218.047,
+    "y": 226.284,
+    "z": -2912.281,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 5",
+    "x": -6247.037,
+    "y": 240.088,
+    "z": -2914.394,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 6",
+    "x": -6391.883,
+    "y": 245.974,
+    "z": -2774.412,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 7",
+    "x": -6258.242,
+    "y": 226.214,
+    "z": -2673.012,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 8",
+    "x": -6310.54,
+    "y": 355.158,
+    "z": -2651.608,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 9",
+    "x": -6401.927,
+    "y": 254.159,
+    "z": -2634.413,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 10",
+    "x": -6735.867,
+    "y": 205.976,
+    "z": -2711.448,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 11",
+    "x": -6734.457,
+    "y": 216.135,
+    "z": -2593.09,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 12",
+    "x": -6635.324,
+    "y": 202.239,
+    "z": -2566.567,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 13",
+    "x": -6521.525,
+    "y": 201.215,
+    "z": -2590.628,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 14",
+    "x": -6473.271,
+    "y": 230.422,
+    "z": -2531.022,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 15",
+    "x": -6390.376,
+    "y": 229.158,
+    "z": -2458.671,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 16",
+    "x": -6311.255,
+    "y": 203.971,
+    "z": -2433.627,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 17",
+    "x": -6199.056,
+    "y": 202.387,
+    "z": -2353.396,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 18",
+    "x": -6070.757,
+    "y": 203.825,
+    "z": -2529.619,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 19",
+    "x": -5956.392,
+    "y": 170.72,
+    "z": -2671.377,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 20",
+    "x": -5965.949,
+    "y": 257.961,
+    "z": -2545.095,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 21",
+    "x": -5934.35,
+    "y": 222.595,
+    "z": -2536.24,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 22",
+    "x": -5790.781,
+    "y": 205.537,
+    "z": -2523.882,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 23",
+    "x": -4062.777,
+    "y": 201.174,
+    "z": -823.242,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 24",
+    "x": -4034.952,
+    "y": 201.67,
+    "z": -626.954,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 25",
+    "x": -4008.466,
+    "y": 208.19,
+    "z": -633.024,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 26",
+    "x": -3808.972,
+    "y": 170.397,
+    "z": -608.207,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 27",
+    "x": -3773.019,
+    "y": 204.679,
+    "z": -555.435,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 28",
+    "x": -3757.759,
+    "y": 201.236,
+    "z": -567.48,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 29",
+    "x": -3626.168,
+    "y": 195.165,
+    "z": -633.423,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 30",
+    "x": -3773.378,
+    "y": 133.006,
+    "z": -681.671,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 31",
+    "x": -3820.106,
+    "y": 115.792,
+    "z": -740.697,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 32",
+    "x": -3940.814,
+    "y": 126.861,
+    "z": -795.292,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 33",
+    "x": -3818.139,
+    "y": 108.935,
+    "z": -884.288,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 34",
+    "x": -3703.759,
+    "y": 114.483,
+    "z": -844.689,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 35",
+    "x": -3633.081,
+    "y": 161.547,
+    "z": -908.367,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 36",
+    "x": -3578.302,
+    "y": 204.025,
+    "z": -927.748,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 37",
+    "x": -3645.518,
+    "y": 167.113,
+    "z": -931.1,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 38",
+    "x": -3922.535,
+    "y": 151.039,
+    "z": -1046.391,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 39",
+    "x": -3914.135,
+    "y": 183.647,
+    "z": -1048.451,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 40",
+    "x": -3914.133,
+    "y": 202.594,
+    "z": -1089.11,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 41",
+    "x": -3840.565,
+    "y": 203.163,
+    "z": -1202.119,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 42",
+    "x": -3764.848,
+    "y": 201.806,
+    "z": -1300.643,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 43",
+    "x": -3425.06,
+    "y": 202.784,
+    "z": -2184.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 44",
+    "x": -3482.48,
+    "y": 202.301,
+    "z": -2436.756,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 45",
+    "x": -3674.168,
+    "y": 238.936,
+    "z": -2387.751,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 46",
+    "x": -3771.896,
+    "y": 236.477,
+    "z": -2271.885,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 47",
+    "x": -3770.82,
+    "y": 234.095,
+    "z": -2119.443,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 48",
+    "x": -3972.989,
+    "y": 203.152,
+    "z": -2071.964,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 49",
+    "x": -4051.394,
+    "y": 265.264,
+    "z": -2218.269,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 50",
+    "x": -4034.204,
+    "y": 202.361,
+    "z": -2273.818,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 51",
+    "x": -4009.312,
+    "y": 200.81,
+    "z": -2279.654,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 52",
+    "x": -3963.288,
+    "y": 210.642,
+    "z": -2281.583,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 53",
+    "x": -3987.319,
+    "y": 201.995,
+    "z": -2297.812,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 54",
+    "x": -4064.264,
+    "y": 203.266,
+    "z": -2478.945,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 55",
+    "x": -4017.849,
+    "y": 210.735,
+    "z": -2503.207,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 56",
+    "x": -3868.094,
+    "y": 240.618,
+    "z": -3009.701,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 57",
+    "x": -3907.108,
+    "y": 274.432,
+    "z": -3166.202,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 58",
+    "x": -3765.635,
+    "y": 201.982,
+    "z": -3473.375,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 59",
+    "x": -4309.573,
+    "y": 204.151,
+    "z": -3869.667,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 60",
+    "x": -4378.084,
+    "y": 212.441,
+    "z": -3908.974,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 61",
+    "x": -4389.338,
+    "y": 191.333,
+    "z": -3853.513,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 62",
+    "x": -4423.126,
+    "y": 163.653,
+    "z": -3825.236,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 63",
+    "x": -4437.783,
+    "y": 161.961,
+    "z": -3821.718,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 64",
+    "x": -4413.229,
+    "y": 161.0,
+    "z": -3821.796,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 65",
+    "x": -4382.457,
+    "y": 218.847,
+    "z": -4162.128,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 66",
+    "x": -4305.155,
+    "y": 217.25,
+    "z": -4236.236,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 67",
+    "x": -4295.643,
+    "y": 203.923,
+    "z": -4261.566,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 68",
+    "x": -4305.564,
+    "y": 201.994,
+    "z": -4308.315,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 69",
+    "x": -4436.547,
+    "y": 203.482,
+    "z": -4555.361,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 70",
+    "x": -4802.304,
+    "y": 207.094,
+    "z": -4807.405,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 71",
+    "x": -4846.272,
+    "y": 205.1,
+    "z": -4816.364,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 72",
+    "x": -4893.161,
+    "y": 201.303,
+    "z": -4622.909,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 73",
+    "x": -4999.03,
+    "y": 203.392,
+    "z": -4613.956,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 74",
+    "x": -4644.146,
+    "y": 153.028,
+    "z": -4290.13,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 75",
+    "x": -4647.015,
+    "y": 121.699,
+    "z": -4285.823,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 76",
+    "x": -4656.725,
+    "y": 102.26,
+    "z": -4262.045,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 77",
+    "x": -4693.125,
+    "y": 123.889,
+    "z": -4225.904,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 78",
+    "x": -4984.591,
+    "y": 204.345,
+    "z": -4337.03,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 79",
+    "x": -5089.746,
+    "y": 203.294,
+    "z": -4193.913,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 80",
+    "x": -5037.897,
+    "y": 201.479,
+    "z": -4128.148,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 81",
+    "x": -4806.652,
+    "y": 208.784,
+    "z": -4001.448,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 82",
+    "x": -4847.687,
+    "y": 205.349,
+    "z": -3956.825,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 83",
+    "x": -4471.153,
+    "y": 221.996,
+    "z": -3825.402,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 84",
+    "x": -4389.673,
+    "y": 215.024,
+    "z": -3779.942,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 85",
+    "x": -4086.07,
+    "y": 203.793,
+    "z": -3486.202,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 86",
+    "x": -4084.564,
+    "y": 203.198,
+    "z": -3463.75,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 87",
+    "x": -3942.996,
+    "y": 203.151,
+    "z": -3302.54,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 88",
+    "x": -3961.708,
+    "y": 201.226,
+    "z": -3302.348,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 89",
+    "x": -4103.464,
+    "y": 202.259,
+    "z": -3155.402,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 90",
+    "x": -4103.412,
+    "y": 201.852,
+    "z": -3124.074,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 91",
+    "x": -4085.732,
+    "y": 202.756,
+    "z": -3127.073,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 92",
+    "x": -3864.753,
+    "y": 245.439,
+    "z": -3038.319,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 93",
+    "x": -3555.89,
+    "y": 200.846,
+    "z": -2749.668,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 94",
+    "x": -3442.54,
+    "y": 203.545,
+    "z": -3087.081,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 95",
+    "x": -3303.371,
+    "y": 203.968,
+    "z": -3268.046,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 96",
+    "x": -3502.221,
+    "y": 206.968,
+    "z": -3361.48,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 97",
+    "x": -3547.192,
+    "y": 207.952,
+    "z": -3384.476,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 98",
+    "x": -3559.142,
+    "y": 226.567,
+    "z": -3394.308,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 99",
+    "x": -3494.939,
+    "y": 206.27,
+    "z": -3368.576,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 100",
+    "x": -3447.684,
+    "y": 201.513,
+    "z": -3425.813,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 101",
+    "x": -3433.223,
+    "y": 201.095,
+    "z": -3417.994,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 102",
+    "x": -3312.093,
+    "y": 216.913,
+    "z": -3425.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 103",
+    "x": -3344.199,
+    "y": 204.304,
+    "z": -3460.164,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 104",
+    "x": -3320.336,
+    "y": 201.792,
+    "z": -3464.083,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 105",
+    "x": -3370.19,
+    "y": 201.605,
+    "z": -3656.983,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 106",
+    "x": -2806.368,
+    "y": 202.804,
+    "z": -4036.525,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 107",
+    "x": -2601.205,
+    "y": 200.91,
+    "z": -3942.592,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 108",
+    "x": -2319.252,
+    "y": 203.908,
+    "z": -4165.322,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 109",
+    "x": -2208.559,
+    "y": 206.598,
+    "z": -4253.919,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 110",
+    "x": -2354.449,
+    "y": 200.939,
+    "z": -4180.999,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 111",
+    "x": -2556.949,
+    "y": 220.254,
+    "z": -4134.051,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 112",
+    "x": -2564.244,
+    "y": 226.388,
+    "z": -4171.768,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 113",
+    "x": -2654.671,
+    "y": 210.682,
+    "z": -4140.311,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 114",
+    "x": -2733.13,
+    "y": 205.255,
+    "z": -4160.467,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 115",
+    "x": -2755.867,
+    "y": 208.213,
+    "z": -4194.8,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 116",
+    "x": -2792.745,
+    "y": 205.827,
+    "z": -4189.945,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 117",
+    "x": -2903.145,
+    "y": 204.633,
+    "z": -4212.919,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 118",
+    "x": -3239.321,
+    "y": 211.308,
+    "z": -4511.832,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 119",
+    "x": -3359.009,
+    "y": 206.631,
+    "z": -4521.68,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 120",
+    "x": -3177.219,
+    "y": 205.129,
+    "z": -4724.556,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 121",
+    "x": -2734.221,
+    "y": 216.474,
+    "z": -4329.457,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 122",
+    "x": -2622.59,
+    "y": 231.67,
+    "z": -4410.064,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 123",
+    "x": -2671.564,
+    "y": 245.091,
+    "z": -4551.821,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 124",
+    "x": -2608.785,
+    "y": 356.503,
+    "z": -4459.628,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 125",
+    "x": -2564.411,
+    "y": 352.177,
+    "z": -4488.4,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 126",
+    "x": -2468.911,
+    "y": 372.132,
+    "z": -4397.88,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 127",
+    "x": -2456.135,
+    "y": 370.113,
+    "z": -4407.266,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 128",
+    "x": -2435.589,
+    "y": 201.477,
+    "z": -4561.745,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang MiengTuTinh 129",
+    "x": -2326.344,
+    "y": 167.245,
+    "z": -4818.309,
+    "delay_ms": 0
+  }
+]

@@ -1,0 +1,268 @@
+[
+  {
+    "name": "NL HoaCallaLily 1",
+    "x": 2580.981,
+    "y": 226.347,
+    "z": -1566.769,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 2",
+    "x": 2459.992,
+    "y": 221.063,
+    "z": -1384.807,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 3",
+    "x": 2538.585,
+    "y": 212.155,
+    "z": -1314.635,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 4",
+    "x": 2677.818,
+    "y": 241.89,
+    "z": -1221.026,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 5",
+    "x": 2336.479,
+    "y": 206.294,
+    "z": -1150.136,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 6",
+    "x": 2283.325,
+    "y": 248.34,
+    "z": -1457.347,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 7",
+    "x": 1402.035,
+    "y": 235.238,
+    "z": -1570.572,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 8",
+    "x": 1379.537,
+    "y": 235.505,
+    "z": -1539.734,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 9",
+    "x": 1246.559,
+    "y": 255.591,
+    "z": -1492.376,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 10",
+    "x": 1252.324,
+    "y": 255.543,
+    "z": -1469.323,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 11",
+    "x": 1766.97,
+    "y": 234.188,
+    "z": -932.714,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 12",
+    "x": 1760.332,
+    "y": 235.652,
+    "z": -916.84,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 13",
+    "x": 1786.754,
+    "y": 235.604,
+    "z": -895.901,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 14",
+    "x": 1817.161,
+    "y": 233.955,
+    "z": -926.531,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 15",
+    "x": 1829.596,
+    "y": 234.2,
+    "z": -899.867,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 16",
+    "x": 1985.281,
+    "y": 220.111,
+    "z": -556.02,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 17",
+    "x": 1624.226,
+    "y": 200.94,
+    "z": -395.999,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 18",
+    "x": 1648.421,
+    "y": 201.013,
+    "z": -347.375,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 19",
+    "x": 1601.224,
+    "y": 200.715,
+    "z": -276.549,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 20",
+    "x": 1593.106,
+    "y": 200.788,
+    "z": -255.177,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 21",
+    "x": 1845.589,
+    "y": 201.737,
+    "z": -198.66,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 22",
+    "x": 2155.868,
+    "y": 211.273,
+    "z": -480.611,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 23",
+    "x": 2585.545,
+    "y": 203.169,
+    "z": -529.097,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 24",
+    "x": 2595.681,
+    "y": 203.281,
+    "z": -541.138,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 25",
+    "x": 2680.645,
+    "y": 203.419,
+    "z": -551.159,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 26",
+    "x": 2862.278,
+    "y": 207.74,
+    "z": 52.171,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 27",
+    "x": 2920.627,
+    "y": 207.74,
+    "z": 101.577,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 28",
+    "x": 2872.516,
+    "y": 207.74,
+    "z": 135.692,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 29",
+    "x": 2884.779,
+    "y": 225.09,
+    "z": 640.941,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 30",
+    "x": 2752.72,
+    "y": 225.692,
+    "z": 629.595,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 31",
+    "x": 2531.129,
+    "y": 263.245,
+    "z": 628.096,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 32",
+    "x": 2458.583,
+    "y": 263.111,
+    "z": 706.663,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 33",
+    "x": 2427.799,
+    "y": 262.901,
+    "z": 835.553,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 34",
+    "x": 2414.631,
+    "y": 262.581,
+    "z": 630.237,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 35",
+    "x": 2297.688,
+    "y": 262.874,
+    "z": 622.025,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 36",
+    "x": 2182.636,
+    "y": 262.415,
+    "z": 501.147,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 37",
+    "x": 2139.691,
+    "y": 262.345,
+    "z": 466.337,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HoaCallaLily 38",
+    "x": 2233.396,
+    "y": 263.036,
+    "z": 159.173,
+    "delay_ms": 0
+  }
+]

@@ -1,0 +1,303 @@
+[
+  {
+    "name": "NL OtTuyetVan 1",
+    "x": 864.643,
+    "y": 316.216,
+    "z": 1758.594,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 2",
+    "x": 1074.102,
+    "y": 232.083,
+    "z": 1655.161,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 3",
+    "x": 941.255,
+    "y": 231.821,
+    "z": 1684.318,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 4",
+    "x": 906.164,
+    "y": 237.944,
+    "z": 1654.902,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 5",
+    "x": 786.858,
+    "y": 233.353,
+    "z": 1723.921,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 6",
+    "x": 799.549,
+    "y": 239.885,
+    "z": 1646.467,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 7",
+    "x": 729.388,
+    "y": 234.063,
+    "z": 1632.229,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 8",
+    "x": 282.227,
+    "y": 208.78,
+    "z": 1508.469,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 9",
+    "x": 284.451,
+    "y": 198.794,
+    "z": 1495.402,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 10",
+    "x": -361.444,
+    "y": 221.89,
+    "z": 1097.56,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 11",
+    "x": 719.643,
+    "y": 159.582,
+    "z": 1292.735,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 12",
+    "x": 639.309,
+    "y": 207.656,
+    "z": 1295.562,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 13",
+    "x": 658.606,
+    "y": 187.286,
+    "z": 1101.582,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 14",
+    "x": 758.362,
+    "y": 172.646,
+    "z": 1103.927,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 15",
+    "x": 757.356,
+    "y": 169.541,
+    "z": 1180.501,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 16",
+    "x": 765.19,
+    "y": 208.445,
+    "z": 1170.573,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 17",
+    "x": 798.079,
+    "y": 215.781,
+    "z": 1204.521,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 18",
+    "x": 877.874,
+    "y": 227.541,
+    "z": 1226.782,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 19",
+    "x": 983.337,
+    "y": 275.059,
+    "z": 1112.022,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 20",
+    "x": 974.717,
+    "y": 305.473,
+    "z": 1318.408,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 21",
+    "x": 1010.482,
+    "y": 306.632,
+    "z": 1278.509,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 22",
+    "x": 1008.735,
+    "y": 302.755,
+    "z": 1320.743,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 23",
+    "x": 984.014,
+    "y": 270.652,
+    "z": 1377.0,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 24",
+    "x": 1027.613,
+    "y": 317.96,
+    "z": 1405.395,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 25",
+    "x": 1053.096,
+    "y": 271.343,
+    "z": 1488.117,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 26",
+    "x": 1222.023,
+    "y": 266.667,
+    "z": 1371.384,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 27",
+    "x": 1090.084,
+    "y": 288.396,
+    "z": 1380.724,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 28",
+    "x": 1126.058,
+    "y": 273.567,
+    "z": 1311.802,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 29",
+    "x": 1152.095,
+    "y": 267.74,
+    "z": 1311.224,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 30",
+    "x": 1647.824,
+    "y": 235.01,
+    "z": 751.247,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 31",
+    "x": 1799.885,
+    "y": 224.489,
+    "z": 822.521,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 32",
+    "x": 1853.967,
+    "y": 215.009,
+    "z": 707.652,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 33",
+    "x": 1885.031,
+    "y": 213.747,
+    "z": 711.311,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 34",
+    "x": 1798.808,
+    "y": 219.314,
+    "z": 685.638,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 35",
+    "x": 1777.009,
+    "y": 226.92,
+    "z": 658.484,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 36",
+    "x": 1694.502,
+    "y": 238.536,
+    "z": 659.656,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 37",
+    "x": 1705.227,
+    "y": 245.236,
+    "z": 639.536,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 38",
+    "x": 1748.528,
+    "y": 252.26,
+    "z": 557.085,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 39",
+    "x": 1791.466,
+    "y": 234.574,
+    "z": 551.261,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 40",
+    "x": 1500.485,
+    "y": 266.42,
+    "z": -28.789,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 41",
+    "x": 1558.926,
+    "y": 261.197,
+    "z": -3.476,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 42",
+    "x": 1583.564,
+    "y": 261.694,
+    "z": -26.142,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL OtTuyetVan 43",
+    "x": 1673.925,
+    "y": 279.037,
+    "z": 5.574,
+    "delay_ms": 0
+  }
+]

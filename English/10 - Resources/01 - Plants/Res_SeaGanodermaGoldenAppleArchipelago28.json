@@ -1,0 +1,408 @@
+[
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 1",
+    "x": 721.518,
+    "y": 120.324,
+    "z": 296.828,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 2",
+    "x": 679.955,
+    "y": 120.423,
+    "z": 218.018,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 3",
+    "x": 669.646,
+    "y": 120.716,
+    "z": 241.634,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 4",
+    "x": 353.96,
+    "y": 120.631,
+    "z": 376.807,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 5",
+    "x": -261.897,
+    "y": 120.672,
+    "z": 399.398,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 6",
+    "x": -716.191,
+    "y": 120.623,
+    "z": 418.38,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 7",
+    "x": -759.325,
+    "y": 120.702,
+    "z": 152.577,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 8",
+    "x": -802.108,
+    "y": 120.131,
+    "z": 163.793,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 9",
+    "x": -825.31,
+    "y": 120.468,
+    "z": 121.224,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 10",
+    "x": -816.177,
+    "y": 120.501,
+    "z": 86.358,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 11",
+    "x": -804.725,
+    "y": 120.224,
+    "z": 74.151,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 12",
+    "x": -775.008,
+    "y": 120.189,
+    "z": 65.513,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 13",
+    "x": -730.088,
+    "y": 120.609,
+    "z": 51.484,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 14",
+    "x": -692.006,
+    "y": 120.555,
+    "z": 103.71,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 15",
+    "x": -676.334,
+    "y": 120.249,
+    "z": 65.291,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 16",
+    "x": -647.641,
+    "y": 120.423,
+    "z": 42.279,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 17",
+    "x": -644.012,
+    "y": 120.408,
+    "z": 16.25,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 18",
+    "x": -646.896,
+    "y": 120.476,
+    "z": -3.13,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 19",
+    "x": -651.602,
+    "y": 120.687,
+    "z": -20.914,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 20",
+    "x": -735.588,
+    "y": 120.711,
+    "z": -139.109,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 21",
+    "x": -744.088,
+    "y": 120.44,
+    "z": -157.823,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 22",
+    "x": -751.985,
+    "y": 120.68,
+    "z": -179.869,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 23",
+    "x": -752.072,
+    "y": 120.606,
+    "z": -196.307,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 24",
+    "x": -696.834,
+    "y": 120.805,
+    "z": -234.604,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 25",
+    "x": -658.419,
+    "y": 120.737,
+    "z": -229.813,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 26",
+    "x": -643.767,
+    "y": 120.785,
+    "z": -234.181,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 27",
+    "x": -639.759,
+    "y": 120.755,
+    "z": -214.786,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 28",
+    "x": -639.799,
+    "y": 120.34,
+    "z": -189.39,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 29",
+    "x": -635.556,
+    "y": 120.753,
+    "z": -208.974,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 30",
+    "x": -616.199,
+    "y": 120.657,
+    "z": -172.439,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 31",
+    "x": -618.722,
+    "y": 120.53,
+    "z": -100.948,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 32",
+    "x": -250.422,
+    "y": 120.437,
+    "z": 384.246,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 33",
+    "x": 188.464,
+    "y": 120.581,
+    "z": 215.285,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 34",
+    "x": 177.049,
+    "y": 120.759,
+    "z": 197.751,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 35",
+    "x": 183.913,
+    "y": 120.57,
+    "z": 181.005,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 36",
+    "x": 179.333,
+    "y": 120.865,
+    "z": 166.29,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 37",
+    "x": 171.845,
+    "y": 120.742,
+    "z": 137.805,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 38",
+    "x": 274.79,
+    "y": 120.292,
+    "z": 143.369,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 39",
+    "x": 527.392,
+    "y": 119.851,
+    "z": -29.624,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 40",
+    "x": 476.515,
+    "y": 120.181,
+    "z": -103.942,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 41",
+    "x": 533.455,
+    "y": 120.328,
+    "z": -166.759,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 42",
+    "x": 510.62,
+    "y": 120.158,
+    "z": -191.971,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 43",
+    "x": 392.632,
+    "y": 120.279,
+    "z": -364.577,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 44",
+    "x": 371.84,
+    "y": 120.443,
+    "z": -407.875,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 45",
+    "x": 362.039,
+    "y": 120.444,
+    "z": -432.869,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 46",
+    "x": 405.891,
+    "y": 120.527,
+    "z": -360.016,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 47",
+    "x": 490.22,
+    "y": 120.399,
+    "z": -337.168,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 48",
+    "x": 564.614,
+    "y": 120.45,
+    "z": -403.553,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 49",
+    "x": 448.875,
+    "y": 120.197,
+    "z": -711.43,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 50",
+    "x": 33.768,
+    "y": 119.633,
+    "z": -781.929,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 51",
+    "x": 5.155,
+    "y": 120.307,
+    "z": -812.633,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 52",
+    "x": -10.511,
+    "y": 120.521,
+    "z": -815.809,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 53",
+    "x": 19.028,
+    "y": 119.993,
+    "z": -823.777,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 54",
+    "x": -260.858,
+    "y": 119.754,
+    "z": -651.995,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 55",
+    "x": -379.881,
+    "y": 120.479,
+    "z": -708.651,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 56",
+    "x": -439.62,
+    "y": 119.839,
+    "z": -732.221,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 57",
+    "x": -449.203,
+    "y": 120.083,
+    "z": -656.261,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SeaGanodermaGoldenAppleArchipelago28 58",
+    "x": -428.923,
+    "y": 120.519,
+    "z": -642.809,
+    "delay_ms": 0
+  }
+]

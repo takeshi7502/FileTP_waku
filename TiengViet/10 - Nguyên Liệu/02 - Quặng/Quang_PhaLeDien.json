@@ -1,0 +1,1311 @@
+[
+  {
+    "name": "Quang PhaLeDien 1",
+    "x": -3264.553,
+    "y": 203.126,
+    "z": -3936.355,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 2",
+    "x": -3196.567,
+    "y": 203.766,
+    "z": -3959.649,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 3",
+    "x": -2875.724,
+    "y": 201.0,
+    "z": -4145.068,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 4",
+    "x": -2740.237,
+    "y": 237.895,
+    "z": -4400.872,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 5",
+    "x": -2304.889,
+    "y": 147.721,
+    "z": -4814.285,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 6",
+    "x": -2255.578,
+    "y": 139.393,
+    "z": -4838.178,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 7",
+    "x": -2423.229,
+    "y": 243.943,
+    "z": -4450.191,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 8",
+    "x": -2355.973,
+    "y": 226.265,
+    "z": -4378.715,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 9",
+    "x": -2560.132,
+    "y": 203.006,
+    "z": -4086.172,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 10",
+    "x": -2199.163,
+    "y": 201.584,
+    "z": -4279.637,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 11",
+    "x": -2151.795,
+    "y": 201.326,
+    "z": -4276.191,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 12",
+    "x": 1548.477,
+    "y": 335.801,
+    "z": -2087.938,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 13",
+    "x": 1543.769,
+    "y": 334.013,
+    "z": -2068.059,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 14",
+    "x": 1497.491,
+    "y": 266.689,
+    "z": -1739.235,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 15",
+    "x": 1474.48,
+    "y": 266.496,
+    "z": -1724.552,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 16",
+    "x": 1399.84,
+    "y": 259.081,
+    "z": -1681.339,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 17",
+    "x": 1258.254,
+    "y": 270.397,
+    "z": -1601.571,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 18",
+    "x": 1245.259,
+    "y": 269.311,
+    "z": -1583.797,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 19",
+    "x": 1277.158,
+    "y": 270.972,
+    "z": -1595.28,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 20",
+    "x": 1423.835,
+    "y": 268.913,
+    "z": -1648.944,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 21",
+    "x": 1851.516,
+    "y": 195.953,
+    "z": -1553.03,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 22",
+    "x": 2075.259,
+    "y": 223.163,
+    "z": -1644.246,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 23",
+    "x": 2455.646,
+    "y": 309.718,
+    "z": -1668.818,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 24",
+    "x": 2903.168,
+    "y": 229.638,
+    "z": -1751.955,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 25",
+    "x": 2676.517,
+    "y": 264.656,
+    "z": -1418.602,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 26",
+    "x": 2655.778,
+    "y": 247.472,
+    "z": -1331.79,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 27",
+    "x": 2665.431,
+    "y": 237.154,
+    "z": -1169.451,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 28",
+    "x": 2161.16,
+    "y": 227.01,
+    "z": -1351.315,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 29",
+    "x": 1997.264,
+    "y": 217.545,
+    "z": -991.652,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 30",
+    "x": 1980.031,
+    "y": 208.415,
+    "z": -757.789,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 31",
+    "x": 1921.991,
+    "y": 220.658,
+    "z": -637.048,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 32",
+    "x": 1695.31,
+    "y": 257.573,
+    "z": -726.843,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 33",
+    "x": 1581.669,
+    "y": 210.589,
+    "z": -478.913,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 34",
+    "x": 1582.018,
+    "y": 205.251,
+    "z": -454.853,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 35",
+    "x": 1957.139,
+    "y": 232.462,
+    "z": -410.788,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 36",
+    "x": 2174.777,
+    "y": 240.244,
+    "z": -415.304,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 37",
+    "x": 2236.491,
+    "y": 235.873,
+    "z": -452.294,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 38",
+    "x": 2256.181,
+    "y": 267.1,
+    "z": -319.121,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 39",
+    "x": 2753.944,
+    "y": 253.389,
+    "z": -366.253,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 40",
+    "x": 2716.516,
+    "y": 252.061,
+    "z": -299.078,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 41",
+    "x": 2776.451,
+    "y": 234.463,
+    "z": -169.908,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 42",
+    "x": 2940.073,
+    "y": 217.966,
+    "z": -99.363,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 43",
+    "x": 2883.546,
+    "y": 216.77,
+    "z": 86.497,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 44",
+    "x": 2743.434,
+    "y": 207.908,
+    "z": 84.163,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 45",
+    "x": 2707.076,
+    "y": 207.784,
+    "z": 241.545,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 46",
+    "x": 3024.015,
+    "y": 217.432,
+    "z": 275.77,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 47",
+    "x": 2874.753,
+    "y": 212.368,
+    "z": 349.054,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 48",
+    "x": 2734.72,
+    "y": 208.489,
+    "z": 324.81,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 49",
+    "x": 2730.39,
+    "y": 208.78,
+    "z": 339.404,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 50",
+    "x": 2682.8,
+    "y": 188.611,
+    "z": 420.124,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 51",
+    "x": 2596.893,
+    "y": 181.348,
+    "z": 397.556,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 52",
+    "x": 2589.746,
+    "y": 181.198,
+    "z": 380.381,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 53",
+    "x": 2535.099,
+    "y": 182.704,
+    "z": 346.334,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 54",
+    "x": 2624.936,
+    "y": 212.408,
+    "z": 494.334,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 55",
+    "x": 2599.151,
+    "y": 216.305,
+    "z": 500.472,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 56",
+    "x": 2524.197,
+    "y": 207.942,
+    "z": 453.925,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 57",
+    "x": 2486.524,
+    "y": 214.021,
+    "z": 386.094,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 58",
+    "x": 2498.469,
+    "y": 200.246,
+    "z": 327.285,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 59",
+    "x": 2488.588,
+    "y": 209.482,
+    "z": 258.073,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 60",
+    "x": 2616.493,
+    "y": 209.388,
+    "z": 232.824,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 61",
+    "x": 2433.327,
+    "y": 227.239,
+    "z": 151.25,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 62",
+    "x": 2318.169,
+    "y": 230.093,
+    "z": -102.944,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 63",
+    "x": 2369.868,
+    "y": 286.941,
+    "z": -273.377,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 64",
+    "x": 2299.905,
+    "y": 272.58,
+    "z": -230.118,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 65",
+    "x": 2059.184,
+    "y": 218.428,
+    "z": -59.895,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 66",
+    "x": 1730.46,
+    "y": 205.422,
+    "z": -79.888,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 67",
+    "x": 1787.221,
+    "y": 201.545,
+    "z": 125.53,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 68",
+    "x": 1606.893,
+    "y": 201.74,
+    "z": 318.381,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 69",
+    "x": 1567.154,
+    "y": 204.031,
+    "z": 318.225,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 70",
+    "x": 1333.771,
+    "y": 201.052,
+    "z": 443.453,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 71",
+    "x": 1317.864,
+    "y": 201.566,
+    "z": 440.397,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 72",
+    "x": 1395.447,
+    "y": 215.485,
+    "z": 594.548,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 73",
+    "x": 1810.24,
+    "y": 208.128,
+    "z": 805.523,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 74",
+    "x": 1490.203,
+    "y": 205.987,
+    "z": 1091.854,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 75",
+    "x": 1522.438,
+    "y": 206.569,
+    "z": 1111.629,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 76",
+    "x": 1416.437,
+    "y": 231.191,
+    "z": 1371.417,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 77",
+    "x": 1094.012,
+    "y": 253.997,
+    "z": 1155.058,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 78",
+    "x": 993.624,
+    "y": 308.165,
+    "z": 1159.049,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 79",
+    "x": 847.353,
+    "y": 294.858,
+    "z": 1116.143,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 80",
+    "x": 719.007,
+    "y": 226.034,
+    "z": 715.115,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 81",
+    "x": 434.21,
+    "y": 201.995,
+    "z": 601.977,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 82",
+    "x": 534.429,
+    "y": 202.352,
+    "z": -94.113,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 83",
+    "x": 993.664,
+    "y": 262.523,
+    "z": -223.42,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 84",
+    "x": 613.326,
+    "y": 297.596,
+    "z": -314.288,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 85",
+    "x": 424.824,
+    "y": 200.957,
+    "z": -415.243,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 86",
+    "x": -242.691,
+    "y": 201.272,
+    "z": -1010.827,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 87",
+    "x": -299.223,
+    "y": 201.795,
+    "z": -594.104,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 88",
+    "x": 195.225,
+    "y": 230.388,
+    "z": 161.631,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 89",
+    "x": 98.876,
+    "y": 202.546,
+    "z": 618.587,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 90",
+    "x": 219.49,
+    "y": 220.643,
+    "z": 832.762,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 91",
+    "x": 358.013,
+    "y": 257.305,
+    "z": 723.518,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 92",
+    "x": 348.469,
+    "y": 198.028,
+    "z": 811.746,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 93",
+    "x": 389.449,
+    "y": 205.046,
+    "z": 786.164,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 94",
+    "x": 447.772,
+    "y": 218.482,
+    "z": 1058.439,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 95",
+    "x": 479.41,
+    "y": 234.484,
+    "z": 1123.47,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 96",
+    "x": 497.094,
+    "y": 248.743,
+    "z": 1211.728,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 97",
+    "x": 1137.663,
+    "y": 322.676,
+    "z": 1443.518,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 98",
+    "x": 758.524,
+    "y": 325.092,
+    "z": 1453.492,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 99",
+    "x": 699.195,
+    "y": 410.237,
+    "z": 1893.944,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 100",
+    "x": 331.696,
+    "y": 303.745,
+    "z": 1826.183,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 101",
+    "x": 106.831,
+    "y": 300.697,
+    "z": 1791.332,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 102",
+    "x": 56.395,
+    "y": 258.879,
+    "z": 2090.561,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 103",
+    "x": 27.891,
+    "y": 250.712,
+    "z": 2109.176,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 104",
+    "x": 82.65,
+    "y": 261.159,
+    "z": 2115.288,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 105",
+    "x": 53.148,
+    "y": 261.733,
+    "z": 2185.065,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 106",
+    "x": 47.265,
+    "y": 260.308,
+    "z": 2215.882,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 107",
+    "x": -47.335,
+    "y": 204.503,
+    "z": 2641.281,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 108",
+    "x": -73.677,
+    "y": 242.832,
+    "z": 2696.682,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 109",
+    "x": -147.795,
+    "y": 202.07,
+    "z": 2675.753,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 110",
+    "x": -463.252,
+    "y": 157.805,
+    "z": 2539.068,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 111",
+    "x": -631.251,
+    "y": 242.366,
+    "z": 3092.905,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 112",
+    "x": -651.895,
+    "y": 234.878,
+    "z": 3133.155,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 113",
+    "x": -670.361,
+    "y": 247.881,
+    "z": 3090.844,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 114",
+    "x": -691.158,
+    "y": 227.765,
+    "z": 3131.869,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 115",
+    "x": -622.612,
+    "y": 116.738,
+    "z": 3440.404,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 116",
+    "x": -128.177,
+    "y": 56.16,
+    "z": 3861.026,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 117",
+    "x": -699.2,
+    "y": 222.127,
+    "z": 3509.983,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 118",
+    "x": -722.222,
+    "y": 223.314,
+    "z": 3539.419,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 119",
+    "x": -1530.209,
+    "y": 205.338,
+    "z": 2756.654,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 120",
+    "x": -1601.527,
+    "y": 210.014,
+    "z": 2749.233,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 121",
+    "x": -1807.659,
+    "y": -7.336,
+    "z": 3227.609,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 122",
+    "x": -1817.728,
+    "y": -7.271000000000001,
+    "z": 3222.574,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 123",
+    "x": -1815.242,
+    "y": -6.885,
+    "z": 3249.948,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 124",
+    "x": -1832.892,
+    "y": -4.97,
+    "z": 3266.328,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 125",
+    "x": -1807.89,
+    "y": 296.765,
+    "z": 4032.355,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 126",
+    "x": -1847.6,
+    "y": 324.819,
+    "z": 4046.48,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 127",
+    "x": -2132.906,
+    "y": 269.556,
+    "z": 4318.36,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 128",
+    "x": -2219.847,
+    "y": 276.193,
+    "z": 4387.396,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 129",
+    "x": -1911.199,
+    "y": 383.864,
+    "z": 4251.569,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 130",
+    "x": -1406.059,
+    "y": 263.711,
+    "z": 3855.701,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 131",
+    "x": -1376.781,
+    "y": 265.513,
+    "z": 3841.102,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 132",
+    "x": -1310.575,
+    "y": 276.931,
+    "z": 3679.873,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 133",
+    "x": -1301.311,
+    "y": 267.538,
+    "z": 3634.73,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 134",
+    "x": -912.408,
+    "y": 243.626,
+    "z": 3576.142,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 135",
+    "x": -879.27,
+    "y": 236.33,
+    "z": 3547.427,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 136",
+    "x": -685.714,
+    "y": 232.171,
+    "z": 3340.998,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 137",
+    "x": -673.065,
+    "y": 229.892,
+    "z": 3324.572,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 138",
+    "x": -808.316,
+    "y": 219.548,
+    "z": 3184.29,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 139",
+    "x": -820.005,
+    "y": 218.561,
+    "z": 3174.647,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 140",
+    "x": -800.415,
+    "y": 218.888,
+    "z": 3167.894,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 141",
+    "x": -792.797,
+    "y": 192.321,
+    "z": 3133.76,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 142",
+    "x": -801.662,
+    "y": 193.531,
+    "z": 3113.803,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 143",
+    "x": -1029.607,
+    "y": 243.491,
+    "z": 2918.106,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 144",
+    "x": -1567.475,
+    "y": 122.05,
+    "z": 2116.438,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 145",
+    "x": -1583.201,
+    "y": 121.337,
+    "z": 2105.324,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 146",
+    "x": -1609.205,
+    "y": 128.356,
+    "z": 2079.526,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 147",
+    "x": -1662.295,
+    "y": 130.884,
+    "z": 2086.309,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 148",
+    "x": -1449.201,
+    "y": 277.3,
+    "z": 2206.42,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 149",
+    "x": -973.022,
+    "y": 232.596,
+    "z": 2311.579,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 150",
+    "x": -947.313,
+    "y": 209.076,
+    "z": 2243.783,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 151",
+    "x": -569.106,
+    "y": 230.802,
+    "z": 1508.229,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 152",
+    "x": -848.309,
+    "y": 156.975,
+    "z": 1242.592,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 153",
+    "x": -3665.821,
+    "y": 200.187,
+    "z": -537.571,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 154",
+    "x": -3742.106,
+    "y": 128.69,
+    "z": -761.369,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 155",
+    "x": -3730.458,
+    "y": 129.397,
+    "z": -771.417,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 156",
+    "x": -3583.635,
+    "y": 170.147,
+    "z": -826.652,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 157",
+    "x": -3718.875,
+    "y": 114.046,
+    "z": -853.427,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 158",
+    "x": -3979.44,
+    "y": 201.956,
+    "z": -1058.742,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 159",
+    "x": -3994.36,
+    "y": 202.447,
+    "z": -1047.75,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 160",
+    "x": -4029.911,
+    "y": 216.98,
+    "z": -677.168,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 161",
+    "x": -3768.779,
+    "y": 265.333,
+    "z": -2322.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 162",
+    "x": -3593.157,
+    "y": 201.127,
+    "z": -2708.685,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 163",
+    "x": -3579.229,
+    "y": 200.734,
+    "z": -2728.35,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 164",
+    "x": -3557.226,
+    "y": 201.208,
+    "z": -2725.2,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 165",
+    "x": -3164.367,
+    "y": 206.2,
+    "z": -3233.195,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 166",
+    "x": -3328.513,
+    "y": 205.63,
+    "z": -3546.124,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 167",
+    "x": -3323.304,
+    "y": 218.211,
+    "z": -3444.874,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 168",
+    "x": -3551.297,
+    "y": 215.357,
+    "z": -3415.076,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 169",
+    "x": -3537.708,
+    "y": 208.975,
+    "z": -3404.764,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 170",
+    "x": -3523.722,
+    "y": 213.834,
+    "z": -3233.354,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 171",
+    "x": -3433.158,
+    "y": 201.677,
+    "z": -3085.102,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 172",
+    "x": -3439.12,
+    "y": 204.575,
+    "z": -3069.536,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 173",
+    "x": -3823.72,
+    "y": 241.14,
+    "z": -3199.134,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 174",
+    "x": -3848.556,
+    "y": 256.972,
+    "z": -3159.958,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 175",
+    "x": -4143.43,
+    "y": 206.329,
+    "z": -2954.983,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 176",
+    "x": -4396.829,
+    "y": 217.641,
+    "z": -3795.142,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 177",
+    "x": -4440.711,
+    "y": 163.374,
+    "z": -3828.489,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 178",
+    "x": -4515.208,
+    "y": 201.048,
+    "z": -3738.177,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 179",
+    "x": -4525.49,
+    "y": 201.291,
+    "z": -3723.194,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 180",
+    "x": -4528.246,
+    "y": 201.0,
+    "z": -3740.45,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 181",
+    "x": -4756.034,
+    "y": 221.533,
+    "z": -3989.469,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 182",
+    "x": -4865.703,
+    "y": 206.373,
+    "z": -3969.637,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 183",
+    "x": -5003.09,
+    "y": 201.723,
+    "z": -4087.198,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 184",
+    "x": -4837.615,
+    "y": 203.159,
+    "z": -4615.569,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 185",
+    "x": -4724.908,
+    "y": 202.663,
+    "z": -4664.548,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 186",
+    "x": -4773.728,
+    "y": 202.695,
+    "z": -4726.458,
+    "delay_ms": 0
+  },
+  {
+    "name": "Quang PhaLeDien 187",
+    "x": -6271.584,
+    "y": 201.043,
+    "z": -2376.76,
+    "delay_ms": 0
+  }
+]

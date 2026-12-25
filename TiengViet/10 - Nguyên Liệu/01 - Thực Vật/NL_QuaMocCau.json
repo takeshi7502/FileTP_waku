@@ -1,0 +1,128 @@
+[
+  {
+    "name": "NL QuaMocCau 1",
+    "x": 1948.302,
+    "y": 273.093,
+    "z": -218.61,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMocCau 2",
+    "x": 1934.729,
+    "y": 271.949,
+    "z": -242.192,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMocCau 3",
+    "x": 1938.994,
+    "y": 270.803,
+    "z": -272.262,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMocCau 4",
+    "x": 2004.218,
+    "y": 257.81,
+    "z": -328.942,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMocCau 5",
+    "x": 1985.908,
+    "y": 255.927,
+    "z": -369.973,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMocCau 6",
+    "x": 2024.543,
+    "y": 262.197,
+    "z": -359.932,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMocCau 7",
+    "x": 2023.771,
+    "y": 259.577,
+    "z": -343.634,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMocCau 8",
+    "x": 2045.349,
+    "y": 260.824,
+    "z": -328.867,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMocCau 9",
+    "x": 2044.393,
+    "y": 262.074,
+    "z": -352.031,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMocCau 10",
+    "x": 2060.263,
+    "y": 262.283,
+    "z": -353.164,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMocCau 11",
+    "x": 2018.908,
+    "y": 258.203,
+    "z": -389.295,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMocCau 12",
+    "x": 2049.413,
+    "y": 264.312,
+    "z": -385.519,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMocCau 13",
+    "x": 2072.566,
+    "y": 262.0,
+    "z": -363.467,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMocCau 14",
+    "x": 2090.475,
+    "y": 261.733,
+    "z": -395.097,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMocCau 15",
+    "x": 2033.601,
+    "y": 254.685,
+    "z": -413.577,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMocCau 16",
+    "x": 2047.722,
+    "y": 248.549,
+    "z": -467.26,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMocCau 17",
+    "x": 2155.052,
+    "y": 239.189,
+    "z": -426.624,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL QuaMocCau 18",
+    "x": 2181.067,
+    "y": 238.368,
+    "z": -437.673,
+    "delay_ms": 0
+  }
+]

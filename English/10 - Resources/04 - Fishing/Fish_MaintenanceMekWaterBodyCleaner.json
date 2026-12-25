@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Fish MaintenanceMekWaterBodyCleaner 1",
+    "x": 2211.285400390625,
+    "y": 496.7716064453125,
+    "z": 4946.509765625,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fish MaintenanceMekWaterBodyCleaner 2",
+    "x": 2650.543212890625,
+    "y": 444.6812744140625,
+    "z": 4340.779296875,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fish MaintenanceMekWaterBodyCleaner 3",
+    "x": 3012.373779296875,
+    "y": 444.2306823730469,
+    "z": 4741.1279296875,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fish MaintenanceMekWaterBodyCleaner 4",
+    "x": 3237.70703125,
+    "y": 446.0638122558594,
+    "z": 4465.765625,
+    "delay_ms": 0
+  },
+  {
+    "name": "Fish MaintenanceMekWaterBodyCleaner 5",
+    "x": 3740.21044921875,
+    "y": 447.4734802246094,
+    "z": 4262.43212890625,
+    "delay_ms": 0
+  }
+]

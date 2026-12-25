@@ -1,0 +1,576 @@
+[
+  {
+    "name": "ChasU Lumenspar 1",
+    "x": 308.369,
+    "y": 180.128,
+    "z": 1431.158,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 2",
+    "x": 312.418,
+    "y": 158.614,
+    "z": 1323.218,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 3",
+    "x": 435.731,
+    "y": 164.457,
+    "z": 1281.075,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 4",
+    "x": 469.584,
+    "y": 97.304,
+    "z": 1277.389,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 5",
+    "x": 517.627,
+    "y": 94.207,
+    "z": 1159.307,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 6",
+    "x": 384.355,
+    "y": 85.76,
+    "z": 1067.933,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 7",
+    "x": 360.557,
+    "y": 180.045,
+    "z": 966.75,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 8",
+    "x": 359.098,
+    "y": 185.685,
+    "z": 947.003,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 9",
+    "x": 234.543,
+    "y": 149.016,
+    "z": 788.651,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 10",
+    "x": 145.964,
+    "y": 160.483,
+    "z": 702.306,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 11",
+    "x": 269.467,
+    "y": 174.313,
+    "z": 748.649,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 12",
+    "x": 393.343,
+    "y": 182.023,
+    "z": 740.49,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 13",
+    "x": 426.666,
+    "y": 189.728,
+    "z": 753.312,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 14",
+    "x": 467.39,
+    "y": 373.016,
+    "z": 707.274,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 15",
+    "x": 680.771,
+    "y": 437.125,
+    "z": 774.436,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 16",
+    "x": 793.532,
+    "y": 442.248,
+    "z": 700.772,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 17",
+    "x": 758.063,
+    "y": 379.15,
+    "z": 690.362,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 18",
+    "x": 716.616,
+    "y": 392.752,
+    "z": 699.515,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 19",
+    "x": 716.757,
+    "y": 409.872,
+    "z": 654.551,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 20",
+    "x": 612.03,
+    "y": 404.817,
+    "z": 656.931,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 21",
+    "x": 642.031,
+    "y": 407.404,
+    "z": 558.811,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 22",
+    "x": 477.93,
+    "y": 434.186,
+    "z": 617.891,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 23",
+    "x": 325.524,
+    "y": 431.544,
+    "z": 638.808,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 24",
+    "x": 391.952,
+    "y": 432.116,
+    "z": 566.564,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 25",
+    "x": 362.675,
+    "y": 475.21,
+    "z": 527.966,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 26",
+    "x": 457.079,
+    "y": 415.019,
+    "z": 523.107,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 27",
+    "x": 393.379,
+    "y": 408.259,
+    "z": 454.55,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 28",
+    "x": 161.063,
+    "y": 451.482,
+    "z": 614.875,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 29",
+    "x": 150.453,
+    "y": 268.602,
+    "z": 515.276,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 30",
+    "x": 175.553,
+    "y": 236.846,
+    "z": 409.618,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 31",
+    "x": 140.475,
+    "y": 294.563,
+    "z": 393.602,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 32",
+    "x": 47.671,
+    "y": 358.655,
+    "z": 398.8,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 33",
+    "x": 88.749,
+    "y": 332.5,
+    "z": 371.14,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 34",
+    "x": 182.646,
+    "y": 319.984,
+    "z": 313.095,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 35",
+    "x": 261.861,
+    "y": 346.62,
+    "z": 365.601,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 36",
+    "x": 383.918,
+    "y": 602.667,
+    "z": 388.913,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 37",
+    "x": 364.257,
+    "y": 688.481,
+    "z": 352.963,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 38",
+    "x": 386.694,
+    "y": 689.784,
+    "z": 460.463,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 39",
+    "x": 420.666,
+    "y": 655.031,
+    "z": 385.175,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 40",
+    "x": 423.479,
+    "y": 681.992,
+    "z": 348.183,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 41",
+    "x": 495.501,
+    "y": 694.246,
+    "z": 324.29,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 42",
+    "x": 560.288,
+    "y": 712.758,
+    "z": 318.391,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 43",
+    "x": 727.482,
+    "y": 764.695,
+    "z": 405.721,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 44",
+    "x": 732.33,
+    "y": 792.545,
+    "z": 609.061,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 45",
+    "x": 874.939,
+    "y": 896.186,
+    "z": 580.719,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 46",
+    "x": 931.1,
+    "y": 848.036,
+    "z": 598.132,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 47",
+    "x": 856.476,
+    "y": 810.379,
+    "z": 570.971,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 48",
+    "x": 860.507,
+    "y": 793.939,
+    "z": 482.95,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 49",
+    "x": 767.426,
+    "y": 736.957,
+    "z": 497.148,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 50",
+    "x": 764.177,
+    "y": 720.38,
+    "z": 354.597,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 51",
+    "x": 791.473,
+    "y": 713.51,
+    "z": 308.129,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 52",
+    "x": 793.735,
+    "y": 770.585,
+    "z": 270.265,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 53",
+    "x": 676.993,
+    "y": 775.22,
+    "z": 143.688,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 54",
+    "x": 758.508,
+    "y": 732.951,
+    "z": 155.033,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 55",
+    "x": 835.386,
+    "y": 709.447,
+    "z": 252.226,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 56",
+    "x": 872.58,
+    "y": 748.386,
+    "z": 252.516,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 57",
+    "x": 910.425,
+    "y": 751.435,
+    "z": 302.26,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 58",
+    "x": 966.857,
+    "y": 753.362,
+    "z": 210.604,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 59",
+    "x": 1029.551,
+    "y": 750.837,
+    "z": 249.751,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 60",
+    "x": 1067.948,
+    "y": 737.904,
+    "z": 298.964,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 61",
+    "x": 1181.102,
+    "y": 742.818,
+    "z": 379.203,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 62",
+    "x": 1113.172,
+    "y": 714.0,
+    "z": 430.06,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 63",
+    "x": 945.675,
+    "y": 780.501,
+    "z": 405.863,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 64",
+    "x": 1004.713,
+    "y": 793.919,
+    "z": 376.348,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 65",
+    "x": 1063.476,
+    "y": 826.913,
+    "z": 406.917,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 66",
+    "x": 1060.617,
+    "y": 854.654,
+    "z": 499.013,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 67",
+    "x": 1163.928,
+    "y": 983.088,
+    "z": 505.245,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 68",
+    "x": 1065.374,
+    "y": 934.631,
+    "z": 527.714,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 69",
+    "x": 976.057,
+    "y": 952.312,
+    "z": 521.225,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 70",
+    "x": 1025.727,
+    "y": 969.658,
+    "z": 536.678,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 71",
+    "x": 987.755,
+    "y": 950.079,
+    "z": 599.127,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 72",
+    "x": 1082.639,
+    "y": 961.375,
+    "z": 644.822,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 73",
+    "x": 1022.542,
+    "y": 975.381,
+    "z": 738.183,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 74",
+    "x": 947.932,
+    "y": 999.089,
+    "z": 646.734,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 75",
+    "x": 863.28,
+    "y": 994.534,
+    "z": 723.81,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 76",
+    "x": 947.954,
+    "y": 1083.317,
+    "z": 850.119,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 77",
+    "x": 1067.69,
+    "y": 1018.029,
+    "z": 913.326,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 78",
+    "x": 948.141,
+    "y": 1030.985,
+    "z": 921.844,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 79",
+    "x": 853.241,
+    "y": 994.679,
+    "z": 1061.526,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 80",
+    "x": 785.947,
+    "y": 944.868,
+    "z": 1022.94,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 81",
+    "x": 756.427,
+    "y": 889.034,
+    "z": 935.901,
+    "delay_ms": 0
+  },
+  {
+    "name": "ChasU Lumenspar 82",
+    "x": 770.667,
+    "y": 964.965,
+    "z": 903.272,
+    "delay_ms": 0
+  }
+]

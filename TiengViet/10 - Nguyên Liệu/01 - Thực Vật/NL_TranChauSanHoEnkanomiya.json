@@ -1,0 +1,72 @@
+[
+  {
+    "name": "NL TranChauSanHoEnkanomiya 1",
+    "x": -122.554,
+    "y": 197.822,
+    "z": 1442.061,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL TranChauSanHoEnkanomiya 2",
+    "x": -128.849,
+    "y": 197.815,
+    "z": 1462.441,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL TranChauSanHoEnkanomiya 3",
+    "x": -141.076,
+    "y": 197.956,
+    "z": 1479.618,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL TranChauSanHoEnkanomiya 4",
+    "x": -152.749,
+    "y": 197.628,
+    "z": 1439.943,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL TranChauSanHoEnkanomiya 5",
+    "x": -182.732,
+    "y": 197.692,
+    "z": 1460.486,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL TranChauSanHoEnkanomiya 6",
+    "x": -484.097,
+    "y": 190.029,
+    "z": 1407.734,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL TranChauSanHoEnkanomiya 7",
+    "x": -507.653,
+    "y": 190.408,
+    "z": 1406.907,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL TranChauSanHoEnkanomiya 8",
+    "x": -480.727,
+    "y": 190.92,
+    "z": 1371.182,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL TranChauSanHoEnkanomiya 9",
+    "x": -490.522,
+    "y": 190.04,
+    "z": 1358.146,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL TranChauSanHoEnkanomiya 10",
+    "x": -522.701,
+    "y": 190.107,
+    "z": 1372.89,
+    "delay_ms": 0
+  }
+]

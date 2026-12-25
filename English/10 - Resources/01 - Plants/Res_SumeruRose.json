@@ -1,0 +1,6729 @@
+[
+  {
+    "name": "Res SumeruRose 1",
+    "x": -1826.634,
+    "y": 228.734,
+    "z": 2937.622,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 2",
+    "x": -1837.183,
+    "y": 249.894,
+    "z": 2918.112,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 3",
+    "x": -1844.89,
+    "y": 253.323,
+    "z": 2877.257,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 4",
+    "x": -1876.39,
+    "y": 247.412,
+    "z": 2884.281,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 5",
+    "x": -1910.782,
+    "y": 215.114,
+    "z": 2893.053,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 6",
+    "x": -1942.498,
+    "y": 206.932,
+    "z": 2940.166,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 7",
+    "x": -1955.728,
+    "y": 213.919,
+    "z": 2890.046,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 8",
+    "x": -1945.048,
+    "y": 218.217,
+    "z": 2859.735,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 9",
+    "x": -2007.335,
+    "y": 202.579,
+    "z": 2776.405,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 10",
+    "x": -2013.923,
+    "y": 230.387,
+    "z": 2690.544,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 11",
+    "x": -2015.696,
+    "y": 229.891,
+    "z": 2659.223,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 12",
+    "x": -2007.819,
+    "y": 234.24,
+    "z": 2640.08,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 13",
+    "x": -1976.627,
+    "y": 233.169,
+    "z": 2665.463,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 14",
+    "x": -1977.915,
+    "y": 235.823,
+    "z": 2695.686,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 15",
+    "x": -1958.9,
+    "y": 240.029,
+    "z": 2728.485,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 16",
+    "x": -1944.642,
+    "y": 246.463,
+    "z": 2783.693,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 17",
+    "x": -1879.928,
+    "y": 261.266,
+    "z": 2788.589,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 18",
+    "x": -1841.834,
+    "y": 266.778,
+    "z": 2798.372,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 19",
+    "x": -1854.392,
+    "y": 262.691,
+    "z": 2770.964,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 20",
+    "x": -1871.085,
+    "y": 241.228,
+    "z": 2671.729,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 21",
+    "x": -1876.844,
+    "y": 262.493,
+    "z": 2621.609,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 22",
+    "x": -1853.961,
+    "y": 243.059,
+    "z": 2642.497,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 23",
+    "x": -1830.375,
+    "y": 231.027,
+    "z": 2679.06,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 24",
+    "x": -1792.983,
+    "y": 217.196,
+    "z": 2692.333,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 25",
+    "x": -1770.625,
+    "y": 291.724,
+    "z": 2795.62,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 26",
+    "x": -1788.655,
+    "y": 295.931,
+    "z": 2823.823,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 27",
+    "x": -1777.593,
+    "y": 277.345,
+    "z": 2855.632,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 28",
+    "x": -1740.656,
+    "y": 270.288,
+    "z": 2832.877,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 29",
+    "x": -1705.561,
+    "y": 256.983,
+    "z": 2843.384,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 30",
+    "x": -1713.432,
+    "y": 266.603,
+    "z": 2799.504,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 31",
+    "x": -1691.804,
+    "y": 238.143,
+    "z": 2766.133,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 32",
+    "x": -1685.513,
+    "y": 237.037,
+    "z": 2709.609,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 33",
+    "x": -1652.397,
+    "y": 224.257,
+    "z": 2720.528,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 34",
+    "x": -1624.42,
+    "y": 204.035,
+    "z": 2726.494,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 35",
+    "x": -1570.007,
+    "y": 202.347,
+    "z": 2732.625,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 36",
+    "x": -1509.381,
+    "y": 204.301,
+    "z": 2748.539,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 37",
+    "x": -1513.387,
+    "y": 202.84,
+    "z": 2694.956,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 38",
+    "x": -1483.626,
+    "y": 233.766,
+    "z": 2662.646,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 39",
+    "x": -1511.862,
+    "y": 230.92,
+    "z": 2636.15,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 40",
+    "x": -1674.211,
+    "y": 204.025,
+    "z": 2675.262,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 41",
+    "x": -1622.168,
+    "y": 202.549,
+    "z": 2567.781,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 42",
+    "x": -1617.333,
+    "y": 202.032,
+    "z": 2529.008,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 43",
+    "x": -1789.269,
+    "y": 208.063,
+    "z": 2497.559,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 44",
+    "x": -1850.201,
+    "y": 249.867,
+    "z": 2489.17,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 45",
+    "x": -1855.645,
+    "y": 254.302,
+    "z": 2457.23,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 46",
+    "x": -1892.929,
+    "y": 259.776,
+    "z": 2456.563,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 47",
+    "x": -1916.082,
+    "y": 260.284,
+    "z": 2415.123,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 48",
+    "x": -1950.804,
+    "y": 235.151,
+    "z": 2386.661,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 49",
+    "x": -1923.21,
+    "y": 241.255,
+    "z": 2367.444,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 50",
+    "x": -1908.89,
+    "y": 247.067,
+    "z": 2389.26,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 51",
+    "x": -1884.224,
+    "y": 247.477,
+    "z": 2411.718,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 52",
+    "x": -1870.629,
+    "y": 225.36,
+    "z": 2372.797,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 53",
+    "x": -1820.875,
+    "y": 268.001,
+    "z": 2368.553,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 54",
+    "x": -1829.345,
+    "y": 216.125,
+    "z": 2435.908,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 55",
+    "x": -1727.78,
+    "y": 248.703,
+    "z": 2468.416,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 56",
+    "x": -1597.775,
+    "y": 215.615,
+    "z": 2493.994,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 57",
+    "x": -1549.676,
+    "y": 214.031,
+    "z": 2530.277,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 58",
+    "x": -1570.405,
+    "y": 206.061,
+    "z": 2459.555,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 59",
+    "x": -1611.229,
+    "y": 220.901,
+    "z": 2443.311,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 60",
+    "x": -1661.651,
+    "y": 271.843,
+    "z": 2440.635,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 61",
+    "x": -1648.792,
+    "y": 291.544,
+    "z": 2411.736,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 62",
+    "x": -1685.677,
+    "y": 324.132,
+    "z": 2403.293,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 63",
+    "x": -1709.001,
+    "y": 322.003,
+    "z": 2369.626,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 64",
+    "x": -1746.964,
+    "y": 310.865,
+    "z": 2369.937,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 65",
+    "x": -1759.907,
+    "y": 331.992,
+    "z": 2321.916,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 66",
+    "x": -1701.67,
+    "y": 321.963,
+    "z": 2363.573,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 67",
+    "x": -1608.523,
+    "y": 323.821,
+    "z": 2368.584,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 68",
+    "x": -1637.696,
+    "y": 339.287,
+    "z": 2334.741,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 69",
+    "x": -1611.719,
+    "y": 347.703,
+    "z": 2310.476,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 70",
+    "x": -1581.909,
+    "y": 342.111,
+    "z": 2319.923,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 71",
+    "x": -1623.141,
+    "y": 399.218,
+    "z": 2271.192,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 72",
+    "x": -1541.162,
+    "y": 357.028,
+    "z": 2249.635,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 73",
+    "x": -1618.567,
+    "y": 222.955,
+    "z": 2274.947,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 74",
+    "x": -1560.792,
+    "y": 121.556,
+    "z": 2203.976,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 75",
+    "x": -1641.332,
+    "y": 98.97,
+    "z": 2091.081,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 76",
+    "x": -1668.442,
+    "y": 97.244,
+    "z": 2106.095,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 77",
+    "x": -1670.658,
+    "y": 97.772,
+    "z": 2127.824,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 78",
+    "x": -1703.944,
+    "y": 135.269,
+    "z": 2146.76,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 79",
+    "x": -1664.823,
+    "y": 173.082,
+    "z": 2105.325,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 80",
+    "x": -1706.316,
+    "y": 185.217,
+    "z": 2103.928,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 81",
+    "x": -1725.246,
+    "y": 190.777,
+    "z": 2130.411,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 82",
+    "x": -1735.026,
+    "y": 193.621,
+    "z": 2141.687,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 83",
+    "x": -1846.942,
+    "y": 313.523,
+    "z": 2288.598,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 84",
+    "x": -1820.645,
+    "y": 319.39,
+    "z": 2269.391,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 85",
+    "x": -1721.482,
+    "y": 381.843,
+    "z": 2263.47,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 86",
+    "x": -1731.607,
+    "y": 377.381,
+    "z": 2292.747,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 87",
+    "x": -1776.741,
+    "y": 351.191,
+    "z": 2249.227,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 88",
+    "x": -1735.565,
+    "y": 399.192,
+    "z": 2212.035,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 89",
+    "x": -1706.766,
+    "y": 402.641,
+    "z": 2141.204,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 90",
+    "x": -1685.151,
+    "y": 406.755,
+    "z": 2093.056,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 91",
+    "x": -1677.101,
+    "y": 417.012,
+    "z": 2083.083,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 92",
+    "x": -1662.879,
+    "y": 467.001,
+    "z": 2147.066,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 93",
+    "x": -1661.083,
+    "y": 455.492,
+    "z": 2215.858,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 94",
+    "x": -1614.115,
+    "y": 481.879,
+    "z": 2206.74,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 95",
+    "x": -1636.479,
+    "y": 498.364,
+    "z": 2181.835,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 96",
+    "x": -1576.357,
+    "y": 527.006,
+    "z": 2167.201,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 97",
+    "x": -1561.791,
+    "y": 525.283,
+    "z": 2162.06,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 98",
+    "x": -1519.241,
+    "y": 375.021,
+    "z": 2127.574,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 99",
+    "x": -1495.874,
+    "y": 358.612,
+    "z": 2062.576,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 100",
+    "x": -1449.302,
+    "y": 355.103,
+    "z": 2054.185,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 101",
+    "x": -1466.352,
+    "y": 354.996,
+    "z": 2096.556,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 102",
+    "x": -1463.297,
+    "y": 354.599,
+    "z": 2077.998,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 103",
+    "x": -1459.219,
+    "y": 355.521,
+    "z": 2112.094,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 104",
+    "x": -1436.173,
+    "y": 343.451,
+    "z": 2150.439,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 105",
+    "x": -1430.877,
+    "y": 311.778,
+    "z": 2194.887,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 106",
+    "x": -1396.556,
+    "y": 333.597,
+    "z": 2150.21,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 107",
+    "x": -1348.497,
+    "y": 308.509,
+    "z": 2157.615,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 108",
+    "x": -1359.427,
+    "y": 319.739,
+    "z": 2115.465,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 109",
+    "x": -1351.441,
+    "y": 325.852,
+    "z": 2097.318,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 110",
+    "x": -1358.121,
+    "y": 329.161,
+    "z": 2080.777,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 111",
+    "x": -1394.625,
+    "y": 343.399,
+    "z": 2076.262,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 112",
+    "x": -1350.06,
+    "y": 307.96,
+    "z": 2049.62,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 113",
+    "x": -1296.763,
+    "y": 308.875,
+    "z": 2094.26,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 114",
+    "x": -1261.643,
+    "y": 296.781,
+    "z": 2093.633,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 115",
+    "x": -1236.947,
+    "y": 311.419,
+    "z": 2055.171,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 116",
+    "x": -1082.198,
+    "y": 270.593,
+    "z": 2032.144,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 117",
+    "x": -1079.035,
+    "y": 282.686,
+    "z": 2106.015,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 118",
+    "x": -1097.593,
+    "y": 274.319,
+    "z": 2160.03,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 119",
+    "x": -1147.719,
+    "y": 283.689,
+    "z": 2174.075,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 120",
+    "x": -1072.084,
+    "y": 257.173,
+    "z": 2199.61,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 121",
+    "x": -1070.923,
+    "y": 248.83,
+    "z": 2232.696,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 122",
+    "x": -1035.778,
+    "y": 254.152,
+    "z": 2208.811,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 123",
+    "x": -959.863,
+    "y": 213.703,
+    "z": 2174.407,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 124",
+    "x": -928.787,
+    "y": 199.235,
+    "z": 2175.896,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 125",
+    "x": -927.209,
+    "y": 203.569,
+    "z": 2269.705,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 126",
+    "x": -900.157,
+    "y": 194.246,
+    "z": 2286.462,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 127",
+    "x": -1058.266,
+    "y": 242.534,
+    "z": 2305.75,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 128",
+    "x": -1046.989,
+    "y": 221.138,
+    "z": 2346.912,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 129",
+    "x": -1009.663,
+    "y": 247.642,
+    "z": 2334.369,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 130",
+    "x": -980.741,
+    "y": 242.064,
+    "z": 2346.773,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 131",
+    "x": -966.337,
+    "y": 229.75,
+    "z": 2322.465,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 132",
+    "x": -945.177,
+    "y": 214.139,
+    "z": 2355.796,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 133",
+    "x": -962.502,
+    "y": 225.844,
+    "z": 2407.895,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 134",
+    "x": -864.553,
+    "y": 162.844,
+    "z": 2350.413,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 135",
+    "x": -867.821,
+    "y": 180.844,
+    "z": 2301.49,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 136",
+    "x": -836.715,
+    "y": 161.838,
+    "z": 2316.671,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 137",
+    "x": -830.043,
+    "y": 133.359,
+    "z": 2346.307,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 138",
+    "x": -758.807,
+    "y": 182.917,
+    "z": 2325.922,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 139",
+    "x": -720.199,
+    "y": 214.094,
+    "z": 2400.7,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 140",
+    "x": -781.463,
+    "y": 166.601,
+    "z": 2432.212,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 141",
+    "x": -749.693,
+    "y": 133.133,
+    "z": 2505.992,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 142",
+    "x": -713.815,
+    "y": 203.512,
+    "z": 2488.75,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 143",
+    "x": -643.073,
+    "y": 157.394,
+    "z": 2508.041,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 144",
+    "x": -598.152,
+    "y": 194.436,
+    "z": 2551.132,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 145",
+    "x": -569.479,
+    "y": 190.205,
+    "z": 2438.565,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 146",
+    "x": -570.663,
+    "y": 202.955,
+    "z": 2398.875,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 147",
+    "x": -619.048,
+    "y": 200.334,
+    "z": 2436.277,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 148",
+    "x": -653.25,
+    "y": 211.123,
+    "z": 2469.054,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 149",
+    "x": -673.59,
+    "y": 222.35,
+    "z": 2443.518,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 150",
+    "x": -664.241,
+    "y": 217.996,
+    "z": 2411.869,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 151",
+    "x": -639.636,
+    "y": 219.472,
+    "z": 2387.099,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 152",
+    "x": -651.159,
+    "y": 220.898,
+    "z": 2336.976,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 153",
+    "x": -661.475,
+    "y": 226.075,
+    "z": 2299.681,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 154",
+    "x": -704.007,
+    "y": 235.291,
+    "z": 2290.564,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 155",
+    "x": -740.045,
+    "y": 200.794,
+    "z": 2277.833,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 156",
+    "x": -802.861,
+    "y": 206.548,
+    "z": 2238.378,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 157",
+    "x": -828.325,
+    "y": 168.244,
+    "z": 2271.892,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 158",
+    "x": -878.514,
+    "y": 192.411,
+    "z": 2210.359,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 159",
+    "x": -859.535,
+    "y": 184.337,
+    "z": 2182.008,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 160",
+    "x": -827.526,
+    "y": 174.563,
+    "z": 2214.882,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 161",
+    "x": -740.237,
+    "y": 234.39,
+    "z": 2189.049,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 162",
+    "x": -710.727,
+    "y": 259.309,
+    "z": 2176.942,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 163",
+    "x": -665.862,
+    "y": 281.432,
+    "z": 2174.461,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 164",
+    "x": -631.336,
+    "y": 294.976,
+    "z": 2176.442,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 165",
+    "x": -653.38,
+    "y": 243.011,
+    "z": 2249.574,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 166",
+    "x": -635.827,
+    "y": 251.359,
+    "z": 2278.327,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 167",
+    "x": -630.114,
+    "y": 227.736,
+    "z": 2314.785,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 168",
+    "x": -611.351,
+    "y": 225.735,
+    "z": 2370.897,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 169",
+    "x": -583.723,
+    "y": 224.485,
+    "z": 2329.008,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 170",
+    "x": -547.12,
+    "y": 216.319,
+    "z": 2362.345,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 171",
+    "x": -495.855,
+    "y": 216.059,
+    "z": 2347.879,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 172",
+    "x": -487.793,
+    "y": 219.312,
+    "z": 2313.125,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 173",
+    "x": -466.284,
+    "y": 214.658,
+    "z": 2327.887,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 174",
+    "x": -555.972,
+    "y": 262.243,
+    "z": 2277.311,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 175",
+    "x": -510.02,
+    "y": 276.175,
+    "z": 2239.458,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 176",
+    "x": -539.948,
+    "y": 325.809,
+    "z": 2180.257,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 177",
+    "x": -497.72,
+    "y": 295.548,
+    "z": 2181.044,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 178",
+    "x": -485.23,
+    "y": 289.047,
+    "z": 2196.614,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 179",
+    "x": -469.75,
+    "y": 302.548,
+    "z": 2171.53,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 180",
+    "x": -450.242,
+    "y": 287.716,
+    "z": 2202.721,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 181",
+    "x": -466.088,
+    "y": 276.32,
+    "z": 2238.292,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 182",
+    "x": -413.985,
+    "y": 224.294,
+    "z": 2275.437,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 183",
+    "x": -371.25,
+    "y": 222.871,
+    "z": 2285.108,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 184",
+    "x": -381.71,
+    "y": 108.826,
+    "z": 2236.26,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 185",
+    "x": -377.164,
+    "y": 104.088,
+    "z": 2269.565,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 186",
+    "x": -397.107,
+    "y": 210.874,
+    "z": 2378.646,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 187",
+    "x": -382.71,
+    "y": 202.854,
+    "z": 2332.595,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 188",
+    "x": -340.287,
+    "y": 185.689,
+    "z": 2372.082,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 189",
+    "x": -190.483,
+    "y": 203.056,
+    "z": 2440.611,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 190",
+    "x": -128.041,
+    "y": 217.143,
+    "z": 2420.23,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 191",
+    "x": -140.79,
+    "y": 228.906,
+    "z": 2359.96,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 192",
+    "x": -153.071,
+    "y": 233.0,
+    "z": 2303.442,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 193",
+    "x": -95.095,
+    "y": 260.225,
+    "z": 2309.055,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 194",
+    "x": -281.438,
+    "y": 232.258,
+    "z": 2252.763,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 195",
+    "x": -315.926,
+    "y": 258.362,
+    "z": 2238.343,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 196",
+    "x": -382.833,
+    "y": 253.642,
+    "z": 2249.78,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 197",
+    "x": -381.023,
+    "y": 265.548,
+    "z": 2213.929,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 198",
+    "x": -393.212,
+    "y": 294.605,
+    "z": 2111.044,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 199",
+    "x": -408.429,
+    "y": 312.626,
+    "z": 2084.52,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 200",
+    "x": -388.941,
+    "y": 295.855,
+    "z": 2085.795,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 201",
+    "x": -369.292,
+    "y": 289.702,
+    "z": 2092.862,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 202",
+    "x": -335.587,
+    "y": 290.585,
+    "z": 2068.608,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 203",
+    "x": -315.434,
+    "y": 287.97,
+    "z": 2094.056,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 204",
+    "x": -325.17,
+    "y": 278.031,
+    "z": 2141.45,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 205",
+    "x": -289.426,
+    "y": 282.864,
+    "z": 2145.383,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 206",
+    "x": -309.629,
+    "y": 276.029,
+    "z": 2168.198,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 207",
+    "x": -298.452,
+    "y": 251.546,
+    "z": 2209.824,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 208",
+    "x": -265.424,
+    "y": 253.282,
+    "z": 2189.512,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 209",
+    "x": -247.571,
+    "y": 241.721,
+    "z": 2243.299,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 210",
+    "x": -217.397,
+    "y": 254.123,
+    "z": 2239.478,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 211",
+    "x": -178.588,
+    "y": 256.846,
+    "z": 2222.658,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 212",
+    "x": -114.333,
+    "y": 308.178,
+    "z": 2169.861,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 213",
+    "x": -200.03,
+    "y": 306.352,
+    "z": 2148.553,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 214",
+    "x": -219.157,
+    "y": 308.819,
+    "z": 2120.726,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 215",
+    "x": -228.248,
+    "y": 293.215,
+    "z": 2162.758,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 216",
+    "x": -255.062,
+    "y": 293.515,
+    "z": 2136.322,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 217",
+    "x": -251.299,
+    "y": 312.192,
+    "z": 2091.534,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 218",
+    "x": -241.663,
+    "y": 313.969,
+    "z": 2059.852,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 219",
+    "x": -219.448,
+    "y": 319.869,
+    "z": 2088.657,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 220",
+    "x": -200.867,
+    "y": 332.715,
+    "z": 2092.848,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 221",
+    "x": -194.49,
+    "y": 337.72,
+    "z": 2078.32,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 222",
+    "x": -171.788,
+    "y": 313.005,
+    "z": 2109.84,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 223",
+    "x": -133.626,
+    "y": 318.37,
+    "z": 2072.227,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 224",
+    "x": -106.616,
+    "y": 322.531,
+    "z": 2095.52,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 225",
+    "x": -66.433,
+    "y": 345.3,
+    "z": 2051.966,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 226",
+    "x": -28.761,
+    "y": 383.631,
+    "z": 2087.954,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 227",
+    "x": -5.512,
+    "y": 392.794,
+    "z": 2129.724,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 228",
+    "x": -47.559,
+    "y": 352.465,
+    "z": 2133.415,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 229",
+    "x": -29.939,
+    "y": 347.282,
+    "z": 2165.624,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 230",
+    "x": -60.285,
+    "y": 328.965,
+    "z": 2161.721,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 231",
+    "x": -83.182,
+    "y": 308.194,
+    "z": 2128.196,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 232",
+    "x": -80.319,
+    "y": 308.04,
+    "z": 2160.248,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 233",
+    "x": -73.77,
+    "y": 326.871,
+    "z": 2186.902,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 234",
+    "x": -52.337,
+    "y": 325.03,
+    "z": 2209.399,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 235",
+    "x": -47.753,
+    "y": 303.471,
+    "z": 2272.0,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 236",
+    "x": -86.638,
+    "y": 300.388,
+    "z": 2279.935,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 237",
+    "x": -34.16,
+    "y": 251.388,
+    "z": 2348.272,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 238",
+    "x": 31.321,
+    "y": 243.768,
+    "z": 2379.937,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 239",
+    "x": 34.008,
+    "y": 236.608,
+    "z": 2420.96,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 240",
+    "x": 360.502,
+    "y": 313.729,
+    "z": 2431.887,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 241",
+    "x": 366.349,
+    "y": 315.779,
+    "z": 2414.474,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 242",
+    "x": 377.075,
+    "y": 308.185,
+    "z": 2445.572,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 243",
+    "x": 338.404,
+    "y": 183.494,
+    "z": 2270.909,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 244",
+    "x": 487.226,
+    "y": 120.44,
+    "z": 2349.436,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 245",
+    "x": 511.31,
+    "y": 135.47,
+    "z": 2376.324,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 246",
+    "x": 483.666,
+    "y": 112.748,
+    "z": 2381.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 247",
+    "x": 99.204,
+    "y": 165.113,
+    "z": 2699.971,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 248",
+    "x": -95.132,
+    "y": 226.532,
+    "z": 2471.114,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 249",
+    "x": -78.407,
+    "y": 267.774,
+    "z": 2505.572,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 250",
+    "x": -24.631,
+    "y": 234.493,
+    "z": 2580.359,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 251",
+    "x": -32.224,
+    "y": 265.328,
+    "z": 2701.074,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 252",
+    "x": -107.42,
+    "y": 254.643,
+    "z": 2711.871,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 253",
+    "x": -109.885,
+    "y": 229.449,
+    "z": 2658.534,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 254",
+    "x": -117.056,
+    "y": 208.942,
+    "z": 2587.45,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 255",
+    "x": -210.565,
+    "y": 204.711,
+    "z": 2606.654,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 256",
+    "x": -234.567,
+    "y": 205.13,
+    "z": 2607.36,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 257",
+    "x": -155.85,
+    "y": 221.308,
+    "z": 2506.013,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 258",
+    "x": -225.73,
+    "y": 222.146,
+    "z": 2536.589,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 259",
+    "x": -271.219,
+    "y": 138.785,
+    "z": 2465.065,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 260",
+    "x": -323.419,
+    "y": 134.058,
+    "z": 2478.212,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 261",
+    "x": -356.357,
+    "y": 133.382,
+    "z": 2483.777,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 262",
+    "x": -348.319,
+    "y": 136.713,
+    "z": 2454.765,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 263",
+    "x": -409.706,
+    "y": 182.534,
+    "z": 2442.709,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 264",
+    "x": -456.581,
+    "y": 133.476,
+    "z": 2485.875,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 265",
+    "x": -486.685,
+    "y": 137.412,
+    "z": 2484.482,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 266",
+    "x": -471.281,
+    "y": 135.389,
+    "z": 2520.906,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 267",
+    "x": -435.267,
+    "y": 155.106,
+    "z": 2511.869,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 268",
+    "x": -423.896,
+    "y": 191.783,
+    "z": 2529.049,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 269",
+    "x": -365.053,
+    "y": 215.071,
+    "z": 2540.735,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 270",
+    "x": -352.004,
+    "y": 218.958,
+    "z": 2562.943,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 271",
+    "x": -327.506,
+    "y": 212.337,
+    "z": 2593.932,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 272",
+    "x": -410.787,
+    "y": 230.529,
+    "z": 2559.594,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 273",
+    "x": -399.606,
+    "y": 237.529,
+    "z": 2621.854,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 274",
+    "x": -412.461,
+    "y": 244.818,
+    "z": 2654.835,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 275",
+    "x": -398.95,
+    "y": 243.818,
+    "z": 2690.239,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 276",
+    "x": -442.45,
+    "y": 237.788,
+    "z": 2677.812,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 277",
+    "x": -529.231,
+    "y": 218.449,
+    "z": 2621.829,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 278",
+    "x": -561.038,
+    "y": 216.895,
+    "z": 2632.146,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 279",
+    "x": -610.829,
+    "y": 149.569,
+    "z": 2709.329,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 280",
+    "x": -656.87,
+    "y": 160.976,
+    "z": 2693.476,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 281",
+    "x": -646.817,
+    "y": 134.44,
+    "z": 2580.839,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 282",
+    "x": -675.346,
+    "y": 133.716,
+    "z": 2551.874,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 283",
+    "x": -693.526,
+    "y": 134.971,
+    "z": 2581.711,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 284",
+    "x": -774.113,
+    "y": 183.148,
+    "z": 2621.162,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 285",
+    "x": -776.82,
+    "y": 191.473,
+    "z": 2651.109,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 286",
+    "x": -860.114,
+    "y": 198.837,
+    "z": 2654.411,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 287",
+    "x": -853.559,
+    "y": 206.607,
+    "z": 2615.798,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 288",
+    "x": -851.184,
+    "y": 199.7,
+    "z": 2586.821,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 289",
+    "x": -845.841,
+    "y": 176.101,
+    "z": 2483.171,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 290",
+    "x": -878.591,
+    "y": 193.584,
+    "z": 2451.187,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 291",
+    "x": -916.967,
+    "y": 206.347,
+    "z": 2586.096,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 292",
+    "x": -899.905,
+    "y": 207.035,
+    "z": 2614.535,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 293",
+    "x": -949.366,
+    "y": 214.4,
+    "z": 2594.97,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 294",
+    "x": -930.254,
+    "y": 206.981,
+    "z": 2552.171,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 295",
+    "x": -961.243,
+    "y": 227.786,
+    "z": 2497.821,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 296",
+    "x": -978.912,
+    "y": 226.769,
+    "z": 2495.462,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 297",
+    "x": -991.053,
+    "y": 225.426,
+    "z": 2443.336,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 298",
+    "x": -1050.011,
+    "y": 256.798,
+    "z": 2398.533,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 299",
+    "x": -1073.855,
+    "y": 268.603,
+    "z": 2411.509,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 300",
+    "x": -1106.129,
+    "y": 266.825,
+    "z": 2383.294,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 301",
+    "x": -1090.704,
+    "y": 243.511,
+    "z": 2344.996,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 302",
+    "x": -1095.245,
+    "y": 251.491,
+    "z": 2252.252,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 303",
+    "x": -1129.534,
+    "y": 193.233,
+    "z": 2262.262,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 304",
+    "x": -1225.438,
+    "y": 157.221,
+    "z": 2165.811,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 305",
+    "x": -1212.203,
+    "y": 105.308,
+    "z": 2293.384,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 306",
+    "x": -1230.872,
+    "y": 106.623,
+    "z": 2318.135,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 307",
+    "x": -1322.288,
+    "y": 105.344,
+    "z": 2297.536,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 308",
+    "x": -1351.937,
+    "y": 107.158,
+    "z": 2271.648,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 309",
+    "x": -1345.68,
+    "y": 106.271,
+    "z": 2316.587,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 310",
+    "x": -1405.786,
+    "y": 136.992,
+    "z": 2343.809,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 311",
+    "x": -1415.936,
+    "y": 185.469,
+    "z": 2284.126,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 312",
+    "x": -1454.717,
+    "y": 204.065,
+    "z": 2279.172,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 313",
+    "x": -1483.791,
+    "y": 201.229,
+    "z": 2307.46,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 314",
+    "x": -1495.993,
+    "y": 225.322,
+    "z": 2265.747,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 315",
+    "x": -1432.566,
+    "y": 249.781,
+    "z": 2251.048,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 316",
+    "x": -1404.237,
+    "y": 256.577,
+    "z": 2221.306,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 317",
+    "x": -1364.339,
+    "y": 246.87,
+    "z": 2210.205,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 318",
+    "x": -1305.94,
+    "y": 284.256,
+    "z": 2184.931,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 319",
+    "x": -1263.426,
+    "y": 282.164,
+    "z": 2179.5,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 320",
+    "x": -1271.424,
+    "y": 294.127,
+    "z": 2145.131,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 321",
+    "x": -1241.34,
+    "y": 284.442,
+    "z": 2158.567,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 322",
+    "x": -1218.599,
+    "y": 277.716,
+    "z": 2180.955,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 323",
+    "x": -1195.162,
+    "y": 272.74,
+    "z": 2212.627,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 324",
+    "x": -1237.126,
+    "y": 267.197,
+    "z": 2217.308,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 325",
+    "x": -1334.666,
+    "y": 241.192,
+    "z": 2207.946,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 326",
+    "x": -1317.512,
+    "y": 195.785,
+    "z": 2241.938,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 327",
+    "x": -1294.261,
+    "y": 191.759,
+    "z": 2245.035,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 328",
+    "x": -1260.08,
+    "y": 161.706,
+    "z": 2274.9,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 329",
+    "x": -1322.476,
+    "y": 105.076,
+    "z": 2338.456,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 330",
+    "x": -1323.957,
+    "y": 105.704,
+    "z": 2380.581,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 331",
+    "x": -1279.537,
+    "y": 106.004,
+    "z": 2348.156,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 332",
+    "x": -1257.248,
+    "y": 180.553,
+    "z": 2394.834,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 333",
+    "x": -1325.075,
+    "y": 171.383,
+    "z": 2425.1,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 334",
+    "x": -1412.156,
+    "y": 160.721,
+    "z": 2429.023,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 335",
+    "x": -1442.523,
+    "y": 105.114,
+    "z": 2401.996,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 336",
+    "x": -1458.84,
+    "y": 177.35,
+    "z": 2446.455,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 337",
+    "x": -1494.477,
+    "y": 188.172,
+    "z": 2445.796,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 338",
+    "x": -1468.759,
+    "y": 209.561,
+    "z": 2526.304,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 339",
+    "x": -1463.165,
+    "y": 228.078,
+    "z": 2563.626,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 340",
+    "x": -1434.787,
+    "y": 191.214,
+    "z": 2493.923,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 341",
+    "x": -1389.28,
+    "y": 202.789,
+    "z": 2493.518,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 342",
+    "x": -1366.104,
+    "y": 188.553,
+    "z": 2461.904,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 343",
+    "x": -1308.695,
+    "y": 189.191,
+    "z": 2462.675,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 344",
+    "x": -1290.106,
+    "y": 261.144,
+    "z": 2492.217,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 345",
+    "x": -1226.149,
+    "y": 344.87,
+    "z": 2458.963,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 346",
+    "x": -1223.205,
+    "y": 250.307,
+    "z": 2556.59,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 347",
+    "x": -1124.759,
+    "y": 244.059,
+    "z": 2556.468,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 348",
+    "x": -1085.975,
+    "y": 240.094,
+    "z": 2567.226,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 349",
+    "x": -1079.557,
+    "y": 242.417,
+    "z": 2532.433,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 350",
+    "x": -1064.045,
+    "y": 245.576,
+    "z": 2531.424,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 351",
+    "x": -1101.995,
+    "y": 250.67,
+    "z": 2519.169,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 352",
+    "x": -1124.768,
+    "y": 258.795,
+    "z": 2509.13,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 353",
+    "x": -1132.199,
+    "y": 262.456,
+    "z": 2495.287,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 354",
+    "x": -1150.601,
+    "y": 260.208,
+    "z": 2517.047,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 355",
+    "x": -1192.768,
+    "y": 294.891,
+    "z": 2499.813,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 356",
+    "x": -1181.188,
+    "y": 333.172,
+    "z": 2454.047,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 357",
+    "x": -1143.058,
+    "y": 309.976,
+    "z": 2420.248,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 358",
+    "x": -1146.671,
+    "y": 301.215,
+    "z": 2444.839,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 359",
+    "x": -1093.803,
+    "y": 289.257,
+    "z": 2446.09,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 360",
+    "x": -1077.917,
+    "y": 262.312,
+    "z": 2480.295,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 361",
+    "x": -1044.804,
+    "y": 265.632,
+    "z": 2459.131,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 362",
+    "x": -998.556,
+    "y": 232.61,
+    "z": 2481.091,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 363",
+    "x": -979.246,
+    "y": 226.801,
+    "z": 2504.396,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 364",
+    "x": -1017.72,
+    "y": 229.538,
+    "z": 2537.516,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 365",
+    "x": -1040.148,
+    "y": 231.405,
+    "z": 2562.536,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 366",
+    "x": -974.894,
+    "y": 205.939,
+    "z": 2620.836,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 367",
+    "x": -996.072,
+    "y": 201.279,
+    "z": 2646.702,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 368",
+    "x": -1047.374,
+    "y": 232.631,
+    "z": 2689.364,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 369",
+    "x": -1081.924,
+    "y": 202.784,
+    "z": 2647.41,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 370",
+    "x": -1102.024,
+    "y": 205.004,
+    "z": 2648.137,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 371",
+    "x": -1199.397,
+    "y": 201.575,
+    "z": 2654.237,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 372",
+    "x": -1204.747,
+    "y": 202.053,
+    "z": 2692.981,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 373",
+    "x": -1249.621,
+    "y": 202.629,
+    "z": 2659.544,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 374",
+    "x": -1322.987,
+    "y": 201.981,
+    "z": 2685.48,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 375",
+    "x": -1385.569,
+    "y": 203.92,
+    "z": 2671.928,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 376",
+    "x": -1416.443,
+    "y": 207.698,
+    "z": 2681.131,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 377",
+    "x": -1430.648,
+    "y": 240.649,
+    "z": 2645.581,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 378",
+    "x": -1440.065,
+    "y": 253.114,
+    "z": 2594.688,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 379",
+    "x": -1405.532,
+    "y": 260.544,
+    "z": 2614.39,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 380",
+    "x": -1366.534,
+    "y": 257.535,
+    "z": 2563.232,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 381",
+    "x": -1358.132,
+    "y": 260.183,
+    "z": 2595.511,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 382",
+    "x": -1274.04,
+    "y": 267.201,
+    "z": 2627.399,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 383",
+    "x": -1245.629,
+    "y": 267.99,
+    "z": 2709.61,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 384",
+    "x": -1297.179,
+    "y": 237.726,
+    "z": 2713.299,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 385",
+    "x": -1336.682,
+    "y": 244.012,
+    "z": 2724.211,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 386",
+    "x": -1318.39,
+    "y": 277.88,
+    "z": 2749.258,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 387",
+    "x": -1280.178,
+    "y": 299.823,
+    "z": 2799.479,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 388",
+    "x": -1251.329,
+    "y": 307.808,
+    "z": 2764.737,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 389",
+    "x": -1218.577,
+    "y": 319.518,
+    "z": 2801.505,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 390",
+    "x": -1199.296,
+    "y": 279.448,
+    "z": 2840.067,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 391",
+    "x": -1209.404,
+    "y": 269.446,
+    "z": 2875.563,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 392",
+    "x": -1237.911,
+    "y": 256.33000000000004,
+    "z": 2906.341,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 393",
+    "x": -1192.782,
+    "y": 243.27,
+    "z": 2909.952,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 394",
+    "x": -1121.453,
+    "y": 255.875,
+    "z": 2845.388,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 395",
+    "x": -1160.289,
+    "y": 272.751,
+    "z": 2833.026,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 396",
+    "x": -1164.933,
+    "y": 237.961,
+    "z": 2741.434,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 397",
+    "x": -1138.73,
+    "y": 223.489,
+    "z": 2739.436,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 398",
+    "x": -1119.637,
+    "y": 251.516,
+    "z": 2802.303,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 399",
+    "x": -1058.619,
+    "y": 226.769,
+    "z": 2749.815,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 400",
+    "x": -1031.054,
+    "y": 217.949,
+    "z": 2785.862,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 401",
+    "x": -1031.639,
+    "y": 218.215,
+    "z": 2811.039,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 402",
+    "x": -1031.59,
+    "y": 218.801,
+    "z": 2773.704,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 403",
+    "x": -993.593,
+    "y": 204.513,
+    "z": 2726.359,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 404",
+    "x": -919.63,
+    "y": 206.094,
+    "z": 2746.073,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 405",
+    "x": -932.632,
+    "y": 231.423,
+    "z": 2782.18,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 406",
+    "x": -987.632,
+    "y": 212.86,
+    "z": 2835.979,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 407",
+    "x": -1062.287,
+    "y": 229.212,
+    "z": 2848.924,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 408",
+    "x": -1076.796,
+    "y": 226.213,
+    "z": 2870.45,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 409",
+    "x": -1034.944,
+    "y": 211.41,
+    "z": 2868.417,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 410",
+    "x": -1007.618,
+    "y": 229.116,
+    "z": 2873.787,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 411",
+    "x": -939.965,
+    "y": 218.448,
+    "z": 2868.553,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 412",
+    "x": -911.22,
+    "y": 227.419,
+    "z": 2894.533,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 413",
+    "x": -892.559,
+    "y": 229.049,
+    "z": 2896.254,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 414",
+    "x": -881.086,
+    "y": 235.125,
+    "z": 2907.917,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 415",
+    "x": -854.301,
+    "y": 222.295,
+    "z": 2868.325,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 416",
+    "x": -864.989,
+    "y": 216.46,
+    "z": 2834.723,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 417",
+    "x": -908.441,
+    "y": 246.811,
+    "z": 2832.696,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 418",
+    "x": -904.483,
+    "y": 236.512,
+    "z": 2792.679,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 419",
+    "x": -883.625,
+    "y": 204.933,
+    "z": 2768.745,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 420",
+    "x": -847.086,
+    "y": 207.888,
+    "z": 2715.869,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 421",
+    "x": -837.545,
+    "y": 201.195,
+    "z": 2772.543,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 422",
+    "x": -858.698,
+    "y": 224.757,
+    "z": 2796.747,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 423",
+    "x": -822.383,
+    "y": 201.281,
+    "z": 2842.783,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 424",
+    "x": -728.103,
+    "y": 204.085,
+    "z": 2817.573,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 425",
+    "x": -708.231,
+    "y": 201.391,
+    "z": 2880.091,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 426",
+    "x": -743.987,
+    "y": 203.404,
+    "z": 2938.177,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 427",
+    "x": -702.128,
+    "y": 216.486,
+    "z": 2954.527,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 428",
+    "x": -728.678,
+    "y": 221.403,
+    "z": 2974.59,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 429",
+    "x": -736.124,
+    "y": 221.74,
+    "z": 3020.363,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 430",
+    "x": -781.961,
+    "y": 228.588,
+    "z": 2982.355,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 431",
+    "x": -884.679,
+    "y": 234.393,
+    "z": 2931.703,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 432",
+    "x": -886.519,
+    "y": 207.822,
+    "z": 2980.801,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 433",
+    "x": -887.7,
+    "y": 229.914,
+    "z": 3032.745,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 434",
+    "x": -935.078,
+    "y": 215.315,
+    "z": 2999.288,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 435",
+    "x": -932.292,
+    "y": 209.668,
+    "z": 2971.645,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 436",
+    "x": -963.313,
+    "y": 245.69,
+    "z": 2956.53,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 437",
+    "x": -992.914,
+    "y": 258.166,
+    "z": 3003.063,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 438",
+    "x": -985.36,
+    "y": 255.844,
+    "z": 3026.602,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 439",
+    "x": -1011.967,
+    "y": 258.941,
+    "z": 3037.153,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 440",
+    "x": -1032.646,
+    "y": 296.07,
+    "z": 2960.813,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 441",
+    "x": -1059.158,
+    "y": 267.183,
+    "z": 3012.323,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 442",
+    "x": -1112.679,
+    "y": 217.748,
+    "z": 2994.848,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 443",
+    "x": -1131.632,
+    "y": 191.596,
+    "z": 2923.95,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 444",
+    "x": -1182.942,
+    "y": 182.341,
+    "z": 2946.05,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 445",
+    "x": -1230.16,
+    "y": 187.979,
+    "z": 2939.34,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 446",
+    "x": -1255.548,
+    "y": 178.053,
+    "z": 2992.936,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 447",
+    "x": -1214.913,
+    "y": 185.781,
+    "z": 3008.752,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 448",
+    "x": -1181.315,
+    "y": 215.878,
+    "z": 3006.964,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 449",
+    "x": -1225.84,
+    "y": 203.575,
+    "z": 3038.505,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 450",
+    "x": -1149.017,
+    "y": 224.466,
+    "z": 3015.267,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 451",
+    "x": -1114.787,
+    "y": 263.006,
+    "z": 3023.162,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 452",
+    "x": -1106.436,
+    "y": 277.416,
+    "z": 3061.244,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 453",
+    "x": -1075.459,
+    "y": 284.121,
+    "z": 3125.122,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 454",
+    "x": -1072.625,
+    "y": 285.444,
+    "z": 3185.139,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 455",
+    "x": -824.76,
+    "y": 313.541,
+    "z": 3289.125,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 456",
+    "x": -889.324,
+    "y": 315.333,
+    "z": 3297.698,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 457",
+    "x": -902.929,
+    "y": 311.951,
+    "z": 3315.164,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 458",
+    "x": -881.268,
+    "y": 313.864,
+    "z": 3318.957,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 459",
+    "x": -926.804,
+    "y": 266.544,
+    "z": 3410.661,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 460",
+    "x": -859.468,
+    "y": 261.979,
+    "z": 3462.458,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 461",
+    "x": -1030.138,
+    "y": 250.095,
+    "z": 3489.971,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 462",
+    "x": -1045.299,
+    "y": 248.449,
+    "z": 3446.323,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 463",
+    "x": -1020.283,
+    "y": 243.81,
+    "z": 3432.838,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 464",
+    "x": -1041.7,
+    "y": 259.584,
+    "z": 3405.368,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 465",
+    "x": -1097.073,
+    "y": 271.466,
+    "z": 3433.624,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 466",
+    "x": -1089.408,
+    "y": 269.04,
+    "z": 3381.608,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 467",
+    "x": -1049.129,
+    "y": 268.689,
+    "z": 3376.401,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 468",
+    "x": -1039.65,
+    "y": 282.017,
+    "z": 3322.385,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 469",
+    "x": -1081.052,
+    "y": 289.129,
+    "z": 3282.973,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 470",
+    "x": -1111.208,
+    "y": 267.212,
+    "z": 3350.526,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 471",
+    "x": -1157.652,
+    "y": 266.579,
+    "z": 3335.074,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 472",
+    "x": -1143.729,
+    "y": 269.387,
+    "z": 3358.243,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 473",
+    "x": -1121.708,
+    "y": 220.913,
+    "z": 3477.043,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 474",
+    "x": -1139.458,
+    "y": 218.056,
+    "z": 3506.096,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 475",
+    "x": -1130.649,
+    "y": 193.406,
+    "z": 3538.257,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 476",
+    "x": -1210.268,
+    "y": 200.019,
+    "z": 3470.191,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 477",
+    "x": -1202.506,
+    "y": 235.19,
+    "z": 3561.107,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 478",
+    "x": -1218.214,
+    "y": 243.579,
+    "z": 3586.892,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 479",
+    "x": -1139.09,
+    "y": 184.769,
+    "z": 3608.721,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 480",
+    "x": -1115.197,
+    "y": 189.7,
+    "z": 3598.265,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 481",
+    "x": -1078.944,
+    "y": 176.867,
+    "z": 3669.528,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 482",
+    "x": -1029.168,
+    "y": 174.892,
+    "z": 3654.388,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 483",
+    "x": -1075.68,
+    "y": 201.978,
+    "z": 3564.258,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 484",
+    "x": -1075.092,
+    "y": 202.731,
+    "z": 3524.882,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 485",
+    "x": -1008.119,
+    "y": 193.369,
+    "z": 3540.948,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 486",
+    "x": -1022.841,
+    "y": 187.141,
+    "z": 3574.426,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 487",
+    "x": -1008.429,
+    "y": 184.762,
+    "z": 3594.242,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 488",
+    "x": -990.432,
+    "y": 198.756,
+    "z": 3602.374,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 489",
+    "x": -928.813,
+    "y": 239.258,
+    "z": 3581.892,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 490",
+    "x": -907.872,
+    "y": 197.158,
+    "z": 3620.509,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 491",
+    "x": -897.294,
+    "y": 193.563,
+    "z": 3642.228,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 492",
+    "x": -896.163,
+    "y": 194.956,
+    "z": 3740.483,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 493",
+    "x": -907.429,
+    "y": 202.573,
+    "z": 3796.25,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 494",
+    "x": -986.203,
+    "y": 215.309,
+    "z": 3778.323,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 495",
+    "x": -931.659,
+    "y": 217.14,
+    "z": 3823.87,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 496",
+    "x": -898.126,
+    "y": 230.461,
+    "z": 3829.16,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 497",
+    "x": -866.838,
+    "y": 228.494,
+    "z": 3861.842,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 498",
+    "x": -832.129,
+    "y": 176.32,
+    "z": 3767.178,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 499",
+    "x": -737.303,
+    "y": 178.885,
+    "z": 3861.371,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 500",
+    "x": -706.149,
+    "y": 140.981,
+    "z": 3768.339,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 501",
+    "x": -660.572,
+    "y": 123.043,
+    "z": 3814.811,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 502",
+    "x": -580.18,
+    "y": 139.747,
+    "z": 3781.732,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 503",
+    "x": -615.205,
+    "y": 132.673,
+    "z": 3752.946,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 504",
+    "x": -639.92,
+    "y": 157.407,
+    "z": 3707.55,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 505",
+    "x": -533.95,
+    "y": 161.056,
+    "z": 3648.569,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 506",
+    "x": -472.762,
+    "y": 157.735,
+    "z": 3634.906,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 507",
+    "x": -634.993,
+    "y": 182.098,
+    "z": 3613.181,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 508",
+    "x": -723.846,
+    "y": 207.886,
+    "z": 3614.516,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 509",
+    "x": -692.29,
+    "y": 215.072,
+    "z": 3597.678,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 510",
+    "x": -612.361,
+    "y": 168.582,
+    "z": 3546.19,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 511",
+    "x": -659.639,
+    "y": 196.3,
+    "z": 3471.575,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 512",
+    "x": -683.428,
+    "y": 231.655,
+    "z": 3454.401,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 513",
+    "x": -700.064,
+    "y": 251.165,
+    "z": 3387.267,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 514",
+    "x": -564.436,
+    "y": 174.798,
+    "z": 3477.091,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 515",
+    "x": -575.624,
+    "y": 188.561,
+    "z": 3370.631,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 516",
+    "x": -490.802,
+    "y": 217.941,
+    "z": 3389.952,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 517",
+    "x": -478.626,
+    "y": 220.489,
+    "z": 3363.879,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 518",
+    "x": -448.393,
+    "y": 233.102,
+    "z": 3372.983,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 519",
+    "x": -558.651,
+    "y": 224.362,
+    "z": 3235.419,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 520",
+    "x": -567.419,
+    "y": 221.307,
+    "z": 3213.303,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 521",
+    "x": -572.5,
+    "y": 222.008,
+    "z": 3245.195,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 522",
+    "x": -633.893,
+    "y": 234.511,
+    "z": 3237.672,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 523",
+    "x": -667.394,
+    "y": 231.27,
+    "z": 3186.191,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 524",
+    "x": -607.604,
+    "y": 218.758,
+    "z": 3129.846,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 525",
+    "x": -501.744,
+    "y": 209.384,
+    "z": 3094.578,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 526",
+    "x": -438.501,
+    "y": 201.0,
+    "z": 3029.635,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 527",
+    "x": -573.027,
+    "y": 207.648,
+    "z": 3015.985,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 528",
+    "x": -596.452,
+    "y": 218.256,
+    "z": 2969.674,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 529",
+    "x": -620.097,
+    "y": 221.137,
+    "z": 2947.838,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 530",
+    "x": -632.376,
+    "y": 220.556,
+    "z": 2926.933,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 531",
+    "x": -620.519,
+    "y": 219.137,
+    "z": 2893.447,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 532",
+    "x": -461.089,
+    "y": 235.271,
+    "z": 2799.297,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 533",
+    "x": -478.935,
+    "y": 201.18,
+    "z": 2895.661,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 534",
+    "x": -349.354,
+    "y": 202.099,
+    "z": 2943.445,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 535",
+    "x": -315.607,
+    "y": 242.711,
+    "z": 2879.543,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 536",
+    "x": -272.337,
+    "y": 245.179,
+    "z": 2870.073,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 537",
+    "x": -289.422,
+    "y": 228.5,
+    "z": 2982.103,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 538",
+    "x": -285.879,
+    "y": 214.921,
+    "z": 3037.552,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 539",
+    "x": -250.665,
+    "y": 218.314,
+    "z": 3036.646,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 540",
+    "x": -211.323,
+    "y": 222.685,
+    "z": 3011.456,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 541",
+    "x": -179.981,
+    "y": 201.509,
+    "z": 2921.711,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 542",
+    "x": -172.217,
+    "y": 201.338,
+    "z": 2984.569,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 543",
+    "x": -250.097,
+    "y": 244.313,
+    "z": 2782.532,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 544",
+    "x": -365.183,
+    "y": 245.056,
+    "z": 2725.855,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 545",
+    "x": -347.96,
+    "y": 246.13,
+    "z": 2723.509,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 546",
+    "x": -277.465,
+    "y": 239.587,
+    "z": 2722.143,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 547",
+    "x": -280.365,
+    "y": 203.07,
+    "z": 2663.699,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 548",
+    "x": -233.749,
+    "y": 201.245,
+    "z": 2728.361,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 549",
+    "x": -203.431,
+    "y": 201.237,
+    "z": 2764.34,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 550",
+    "x": -156.632,
+    "y": 249.165,
+    "z": 2778.428,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 551",
+    "x": -161.218,
+    "y": 241.25,
+    "z": 2749.061,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 552",
+    "x": -141.453,
+    "y": 239.573,
+    "z": 2733.906,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 553",
+    "x": -92.921,
+    "y": 281.333,
+    "z": 2785.219,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 554",
+    "x": -64.612,
+    "y": 280.774,
+    "z": 2759.359,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 555",
+    "x": -31.776,
+    "y": 282.707,
+    "z": 2773.571,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 556",
+    "x": -59.521,
+    "y": 285.43,
+    "z": 2803.374,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 557",
+    "x": -25.766,
+    "y": 296.935,
+    "z": 2831.247,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 558",
+    "x": -4.284,
+    "y": 271.457,
+    "z": 2945.688,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 559",
+    "x": -104.638,
+    "y": 201.793,
+    "z": 3024.301,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 560",
+    "x": -103.678,
+    "y": 202.037,
+    "z": 3058.197,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 561",
+    "x": -173.204,
+    "y": 203.28,
+    "z": 3102.179,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 562",
+    "x": -175.249,
+    "y": 246.937,
+    "z": 3169.727,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 563",
+    "x": -83.794,
+    "y": 286.55,
+    "z": 3211.465,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 564",
+    "x": -65.007,
+    "y": 289.476,
+    "z": 3179.749,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 565",
+    "x": -49.453,
+    "y": 287.497,
+    "z": 3204.017,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 566",
+    "x": -3.786,
+    "y": 299.916,
+    "z": 3273.678,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 567",
+    "x": -80.742,
+    "y": 320.35,
+    "z": 3296.11,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 568",
+    "x": -157.173,
+    "y": 259.158,
+    "z": 3369.01,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 569",
+    "x": -271.682,
+    "y": 193.266,
+    "z": 3252.594,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 570",
+    "x": -288.986,
+    "y": 205.738,
+    "z": 3315.466,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 571",
+    "x": -257.147,
+    "y": 279.774,
+    "z": 3316.002,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 572",
+    "x": -305.432,
+    "y": 293.009,
+    "z": 3307.101,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 573",
+    "x": -315.645,
+    "y": 301.54,
+    "z": 3285.037,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 574",
+    "x": -362.772,
+    "y": 216.001,
+    "z": 3339.59,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 575",
+    "x": -384.226,
+    "y": 265.309,
+    "z": 3337.652,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 576",
+    "x": -412.523,
+    "y": 248.294,
+    "z": 3349.99,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 577",
+    "x": -373.7,
+    "y": 269.324,
+    "z": 3365.008,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 578",
+    "x": -349.938,
+    "y": 272.396,
+    "z": 3359.486,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 579",
+    "x": -352.073,
+    "y": 264.114,
+    "z": 3400.519,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 580",
+    "x": -276.476,
+    "y": 269.616,
+    "z": 3386.425,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 581",
+    "x": -299.19,
+    "y": 271.55,
+    "z": 3422.549,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 582",
+    "x": -335.324,
+    "y": 267.29,
+    "z": 3437.615,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 583",
+    "x": -385.161,
+    "y": 252.883,
+    "z": 3423.477,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 584",
+    "x": -391.093,
+    "y": 252.34,
+    "z": 3405.517,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 585",
+    "x": -399.077,
+    "y": 198.839,
+    "z": 3387.811,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 586",
+    "x": -422.101,
+    "y": 243.449,
+    "z": 3403.947,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 587",
+    "x": -416.567,
+    "y": 232.077,
+    "z": 3440.524,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 588",
+    "x": -490.246,
+    "y": 213.101,
+    "z": 3430.527,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 589",
+    "x": -471.281,
+    "y": 206.71,
+    "z": 3477.891,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 590",
+    "x": -478.03,
+    "y": 193.0,
+    "z": 3508.724,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 591",
+    "x": -474.293,
+    "y": 167.656,
+    "z": 3549.634,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 592",
+    "x": -441.289,
+    "y": 198.667,
+    "z": 3531.212,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 593",
+    "x": -430.154,
+    "y": 215.563,
+    "z": 3478.049,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 594",
+    "x": -409.312,
+    "y": 213.687,
+    "z": 3503.456,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 595",
+    "x": -385.926,
+    "y": 218.987,
+    "z": 3473.72,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 596",
+    "x": -368.004,
+    "y": 215.5,
+    "z": 3498.686,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 597",
+    "x": -332.381,
+    "y": 221.196,
+    "z": 3504.125,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 598",
+    "x": -388.735,
+    "y": 206.793,
+    "z": 3539.928,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 599",
+    "x": -416.362,
+    "y": 205.406,
+    "z": 3555.029,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 600",
+    "x": -362.999,
+    "y": 203.801,
+    "z": 3587.031,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 601",
+    "x": -281.079,
+    "y": 201.349,
+    "z": 3573.865,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 602",
+    "x": -285.761,
+    "y": 227.454,
+    "z": 3529.087,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 603",
+    "x": -238.163,
+    "y": 240.003,
+    "z": 3485.239,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 604",
+    "x": -174.153,
+    "y": 237.658,
+    "z": 3534.35,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 605",
+    "x": -239.57,
+    "y": 256.312,
+    "z": 3597.409,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 606",
+    "x": -135.713,
+    "y": 272.977,
+    "z": 3629.724,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 607",
+    "x": -243.615,
+    "y": 287.131,
+    "z": 3686.714,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 608",
+    "x": -273.187,
+    "y": 284.563,
+    "z": 3682.902,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 609",
+    "x": -346.007,
+    "y": 223.28,
+    "z": 3731.162,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 610",
+    "x": -246.731,
+    "y": 254.423,
+    "z": 3745.236,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 611",
+    "x": -214.637,
+    "y": 243.067,
+    "z": 3757.669,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 612",
+    "x": -177.057,
+    "y": 231.746,
+    "z": 3730.695,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 613",
+    "x": -140.933,
+    "y": 271.011,
+    "z": 3765.434,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 614",
+    "x": -112.936,
+    "y": 285.131,
+    "z": 3761.162,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 615",
+    "x": -106.319,
+    "y": 287.555,
+    "z": 3778.083,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 616",
+    "x": -104.478,
+    "y": 290.989,
+    "z": 3809.075,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 617",
+    "x": -137.403,
+    "y": 269.682,
+    "z": 3821.343,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 618",
+    "x": -171.874,
+    "y": 261.801,
+    "z": 3818.192,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 619",
+    "x": -189.791,
+    "y": 227.642,
+    "z": 3795.301,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 620",
+    "x": -227.273,
+    "y": 238.036,
+    "z": 3784.775,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 621",
+    "x": -214.584,
+    "y": 221.321,
+    "z": 3811.592,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 622",
+    "x": -216.397,
+    "y": 224.957,
+    "z": 3837.005,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 623",
+    "x": -216.922,
+    "y": 223.749,
+    "z": 3899.133,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 624",
+    "x": -252.793,
+    "y": 240.038,
+    "z": 3821.703,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 625",
+    "x": -280.328,
+    "y": 248.689,
+    "z": 3858.455,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 626",
+    "x": -301.588,
+    "y": 252.084,
+    "z": 3879.134,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 627",
+    "x": -335.258,
+    "y": 240.296,
+    "z": 3894.091,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 628",
+    "x": -336.622,
+    "y": 226.097,
+    "z": 3840.31,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 629",
+    "x": -374.157,
+    "y": 223.568,
+    "z": 3851.641,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 630",
+    "x": -432.232,
+    "y": 210.338,
+    "z": 3847.811,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 631",
+    "x": -436.534,
+    "y": 194.261,
+    "z": 3829.745,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 632",
+    "x": -432.021,
+    "y": 219.827,
+    "z": 3752.448,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 633",
+    "x": -467.667,
+    "y": 188.003,
+    "z": 3843.686,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 634",
+    "x": -508.787,
+    "y": 179.932,
+    "z": 3865.381,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 635",
+    "x": -465.426,
+    "y": 214.027,
+    "z": 3868.821,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 636",
+    "x": -387.587,
+    "y": 232.073,
+    "z": 3896.941,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 637",
+    "x": -373.72,
+    "y": 250.464,
+    "z": 3925.952,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 638",
+    "x": -376.763,
+    "y": 262.341,
+    "z": 3951.762,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 639",
+    "x": -343.619,
+    "y": 254.83,
+    "z": 3944.625,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 640",
+    "x": -338.254,
+    "y": 261.918,
+    "z": 3961.28,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 641",
+    "x": -313.106,
+    "y": 171.887,
+    "z": 3968.684,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 642",
+    "x": -269.96,
+    "y": 310.653,
+    "z": 3997.746,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 643",
+    "x": -312.301,
+    "y": 320.656,
+    "z": 4015.961,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 644",
+    "x": -242.124,
+    "y": 357.275,
+    "z": 4022.886,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 645",
+    "x": -245.366,
+    "y": 350.972,
+    "z": 4069.58,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 646",
+    "x": -294.013,
+    "y": 333.622,
+    "z": 4056.883,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 647",
+    "x": -346.913,
+    "y": 322.641,
+    "z": 4027.926,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 648",
+    "x": -369.556,
+    "y": 301.59,
+    "z": 4035.486,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 649",
+    "x": -367.331,
+    "y": 283.04,
+    "z": 4000.418,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 650",
+    "x": -383.453,
+    "y": 271.163,
+    "z": 3973.259,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 651",
+    "x": -424.223,
+    "y": 270.706,
+    "z": 3971.429,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 652",
+    "x": -432.232,
+    "y": 268.325,
+    "z": 4020.042,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 653",
+    "x": -403.793,
+    "y": 283.978,
+    "z": 4039.525,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 654",
+    "x": -385.185,
+    "y": 276.181,
+    "z": 4079.976,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 655",
+    "x": -300.519,
+    "y": -37.909,
+    "z": 4626.617,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 656",
+    "x": -452.557,
+    "y": 248.206,
+    "z": 4031.772,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 657",
+    "x": -493.658,
+    "y": 224.257,
+    "z": 4013.777,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 658",
+    "x": -525.838,
+    "y": 212.077,
+    "z": 4051.531,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 659",
+    "x": -577.704,
+    "y": 164.472,
+    "z": 4042.25,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 660",
+    "x": -601.718,
+    "y": 126.914,
+    "z": 3912.387,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 661",
+    "x": -662.858,
+    "y": 139.377,
+    "z": 3961.014,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 662",
+    "x": -739.246,
+    "y": 137.207,
+    "z": 3977.955,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 663",
+    "x": -716.972,
+    "y": 120.147,
+    "z": 4038.97,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 664",
+    "x": -781.887,
+    "y": 171.818,
+    "z": 4089.221,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 665",
+    "x": -831.933,
+    "y": 199.876,
+    "z": 4019.94,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 666",
+    "x": -833.637,
+    "y": 218.532,
+    "z": 3973.017,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 667",
+    "x": -852.357,
+    "y": 220.767,
+    "z": 3969.735,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 668",
+    "x": -819.452,
+    "y": 222.786,
+    "z": 3920.231,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 669",
+    "x": -868.573,
+    "y": 234.277,
+    "z": 3914.292,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 670",
+    "x": -916.234,
+    "y": 238.126,
+    "z": 3898.667,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 671",
+    "x": -920.883,
+    "y": 244.007,
+    "z": 3928.847,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 672",
+    "x": -949.036,
+    "y": 251.99,
+    "z": 3904.051,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 673",
+    "x": -973.699,
+    "y": 268.12,
+    "z": 3878.07,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 674",
+    "x": -941.355,
+    "y": 275.075,
+    "z": 4026.331,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 675",
+    "x": -954.011,
+    "y": 267.76,
+    "z": 4064.405,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 676",
+    "x": -954.848,
+    "y": 365.221,
+    "z": 3992.83,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 677",
+    "x": -1122.031,
+    "y": 242.549,
+    "z": 3870.159,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 678",
+    "x": -1052.527,
+    "y": 232.245,
+    "z": 3811.141,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 679",
+    "x": -1092.489,
+    "y": 222.949,
+    "z": 3823.638,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 680",
+    "x": -1130.747,
+    "y": 206.574,
+    "z": 3829.328,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 681",
+    "x": -1111.738,
+    "y": 83.466,
+    "z": 3826.263,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 682",
+    "x": -1100.198,
+    "y": 84.877,
+    "z": 3860.796,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 683",
+    "x": -1115.458,
+    "y": 84.036,
+    "z": 3863.568,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 684",
+    "x": -1155.94,
+    "y": 246.033,
+    "z": 3878.931,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 685",
+    "x": -1206.715,
+    "y": 223.39,
+    "z": 3888.764,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 686",
+    "x": -1239.206,
+    "y": 213.061,
+    "z": 3868.118,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 687",
+    "x": -1256.622,
+    "y": 211.231,
+    "z": 3850.892,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 688",
+    "x": -1236.657,
+    "y": 226.254,
+    "z": 3791.782,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 689",
+    "x": -1330.082,
+    "y": 282.346,
+    "z": 3856.069,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 690",
+    "x": -1324.945,
+    "y": 269.916,
+    "z": 3818.331,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 691",
+    "x": -1216.803,
+    "y": 224.715,
+    "z": 3758.362,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 692",
+    "x": -1216.631,
+    "y": 228.154,
+    "z": 3726.519,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 693",
+    "x": -1145.5,
+    "y": 202.317,
+    "z": 3757.856,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 694",
+    "x": -1077.669,
+    "y": 172.894,
+    "z": 3740.756,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 695",
+    "x": -1126.8,
+    "y": 172.337,
+    "z": 3701.181,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 696",
+    "x": -1162.308,
+    "y": 183.378,
+    "z": 3672.579,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 697",
+    "x": -1135.371,
+    "y": 192.667,
+    "z": 3641.174,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 698",
+    "x": -1214.252,
+    "y": 236.493,
+    "z": 3684.873,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 699",
+    "x": -1282.927,
+    "y": 272.03,
+    "z": 3729.472,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 700",
+    "x": -1323.748,
+    "y": 282.255,
+    "z": 3727.444,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 701",
+    "x": -1294.861,
+    "y": 267.74,
+    "z": 3665.43,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 702",
+    "x": -1268.047,
+    "y": 273.947,
+    "z": 3629.637,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 703",
+    "x": -1292.297,
+    "y": 262.969,
+    "z": 3645.042,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 704",
+    "x": -1314.312,
+    "y": 272.239,
+    "z": 3664.37,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 705",
+    "x": -1310.591,
+    "y": 283.966,
+    "z": 3644.294,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 706",
+    "x": -1342.584,
+    "y": 289.283,
+    "z": 3648.894,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 707",
+    "x": -1356.31,
+    "y": 299.943,
+    "z": 3699.053,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 708",
+    "x": -1370.911,
+    "y": 327.088,
+    "z": 3664.516,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 709",
+    "x": -1366.389,
+    "y": 323.22,
+    "z": 3616.302,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 710",
+    "x": -1377.908,
+    "y": 327.097,
+    "z": 3661.635,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 711",
+    "x": -1405.147,
+    "y": 341.943,
+    "z": 3672.045,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 712",
+    "x": -1422.715,
+    "y": 292.217,
+    "z": 3709.343,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 713",
+    "x": -1438.176,
+    "y": 273.904,
+    "z": 3751.782,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 714",
+    "x": -1383.856,
+    "y": 263.519,
+    "z": 3835.155,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 715",
+    "x": -1379.88,
+    "y": 276.815,
+    "z": 3858.289,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 716",
+    "x": -1410.822,
+    "y": 281.568,
+    "z": 3866.155,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 717",
+    "x": -1403.64,
+    "y": 261.881,
+    "z": 3850.003,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 718",
+    "x": -1426.494,
+    "y": 256.65999999999997,
+    "z": 3825.159,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 719",
+    "x": -1499.431,
+    "y": 244.255,
+    "z": 3809.981,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 720",
+    "x": -1493.578,
+    "y": 277.543,
+    "z": 3843.921,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 721",
+    "x": -1467.833,
+    "y": 281.087,
+    "z": 3879.042,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 722",
+    "x": -1556.232,
+    "y": 253.995,
+    "z": 3837.319,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 723",
+    "x": -1574.251,
+    "y": 269.704,
+    "z": 3746.97,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 724",
+    "x": -1577.787,
+    "y": 274.731,
+    "z": 3703.978,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 725",
+    "x": -1609.351,
+    "y": 297.862,
+    "z": 3696.56,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 726",
+    "x": -1692.709,
+    "y": 292.845,
+    "z": 3838.124,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 727",
+    "x": -1675.145,
+    "y": 266.727,
+    "z": 3874.642,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 728",
+    "x": -1718.0,
+    "y": 299.469,
+    "z": 3866.531,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 729",
+    "x": -1794.616,
+    "y": 319.364,
+    "z": 3851.855,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 730",
+    "x": -1881.31,
+    "y": 347.172,
+    "z": 3810.915,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 731",
+    "x": -1899.173,
+    "y": 366.074,
+    "z": 3780.592,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 732",
+    "x": -1854.337,
+    "y": 363.869,
+    "z": 3742.256,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 733",
+    "x": -1838.632,
+    "y": 350.449,
+    "z": 3787.625,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 734",
+    "x": -1810.988,
+    "y": 343.203,
+    "z": 3765.667,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 735",
+    "x": -1750.46,
+    "y": 352.412,
+    "z": 3777.003,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 736",
+    "x": -1691.586,
+    "y": 345.273,
+    "z": 3761.514,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 737",
+    "x": -1654.187,
+    "y": 331.337,
+    "z": 3751.406,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 738",
+    "x": -1647.654,
+    "y": 321.057,
+    "z": 3695.332,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 739",
+    "x": -1734.809,
+    "y": 357.65,
+    "z": 3607.891,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 740",
+    "x": -1724.572,
+    "y": 355.814,
+    "z": 3584.694,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 741",
+    "x": -1817.983,
+    "y": 323.518,
+    "z": 3670.994,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 742",
+    "x": -1822.984,
+    "y": 356.776,
+    "z": 3571.835,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 743",
+    "x": -1808.162,
+    "y": 352.084,
+    "z": 3557.568,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 744",
+    "x": -1831.753,
+    "y": 358.686,
+    "z": 3549.719,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 745",
+    "x": -1842.741,
+    "y": 358.735,
+    "z": 3565.032,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 746",
+    "x": -1849.154,
+    "y": 360.973,
+    "z": 3550.271,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 747",
+    "x": -1889.731,
+    "y": 407.387,
+    "z": 3576.326,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 748",
+    "x": -1958.211,
+    "y": 475.455,
+    "z": 3613.206,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 749",
+    "x": -1975.155,
+    "y": 474.724,
+    "z": 3569.84,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 750",
+    "x": -2009.486,
+    "y": 489.461,
+    "z": 3589.604,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 751",
+    "x": -2038.6,
+    "y": 487.185,
+    "z": 3578.532,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 752",
+    "x": -2035.346,
+    "y": 482.531,
+    "z": 3648.816,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 753",
+    "x": -1999.141,
+    "y": 465.817,
+    "z": 3653.35,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 754",
+    "x": -2025.051,
+    "y": 459.336,
+    "z": 3682.441,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 755",
+    "x": -1980.956,
+    "y": 422.052,
+    "z": 3704.752,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 756",
+    "x": -1982.356,
+    "y": 376.926,
+    "z": 3757.36,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 757",
+    "x": -1953.103,
+    "y": 369.844,
+    "z": 3770.069,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 758",
+    "x": -1928.383,
+    "y": 382.241,
+    "z": 3746.98,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 759",
+    "x": -1908.629,
+    "y": 409.417,
+    "z": 3685.806,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 760",
+    "x": -1919.972,
+    "y": 414.206,
+    "z": 3654.617,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 761",
+    "x": -1922.803,
+    "y": 425.876,
+    "z": 3612.508,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 762",
+    "x": -1920.526,
+    "y": 420.704,
+    "z": 3548.381,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 763",
+    "x": -1908.499,
+    "y": 363.597,
+    "z": 3483.302,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 764",
+    "x": -1953.454,
+    "y": 362.517,
+    "z": 3446.58,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 765",
+    "x": -1898.416,
+    "y": 354.418,
+    "z": 3445.914,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 766",
+    "x": -1863.834,
+    "y": 362.147,
+    "z": 3486.926,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 767",
+    "x": -1731.475,
+    "y": 305.16,
+    "z": 3540.345,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 768",
+    "x": -1659.373,
+    "y": 284.718,
+    "z": 3530.051,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 769",
+    "x": -1712.55,
+    "y": 244.99,
+    "z": 3521.202,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 770",
+    "x": -1752.128,
+    "y": 242.01,
+    "z": 3485.792,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 771",
+    "x": -1825.279,
+    "y": 228.728,
+    "z": 3421.242,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 772",
+    "x": -1795.389,
+    "y": 229.231,
+    "z": 3429.554,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 773",
+    "x": -1728.041,
+    "y": 220.091,
+    "z": 3464.354,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 774",
+    "x": -1692.214,
+    "y": 210.668,
+    "z": 3486.176,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 775",
+    "x": -1659.179,
+    "y": 202.797,
+    "z": 3484.649,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 776",
+    "x": -1645.775,
+    "y": 197.957,
+    "z": 3479.126,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 777",
+    "x": -1624.113,
+    "y": 195.914,
+    "z": 3482.916,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 778",
+    "x": -1636.361,
+    "y": 197.194,
+    "z": 3454.46,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 779",
+    "x": -1677.948,
+    "y": 200.053,
+    "z": 3453.8,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 780",
+    "x": -1702.339,
+    "y": 151.854,
+    "z": 3427.874,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 781",
+    "x": -1773.048,
+    "y": 156.939,
+    "z": 3402.892,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 782",
+    "x": -1800.277,
+    "y": 134.875,
+    "z": 3367.306,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 783",
+    "x": -1828.496,
+    "y": 112.12,
+    "z": 3466.816,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 784",
+    "x": -1733.547,
+    "y": 152.666,
+    "z": 3403.411,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 785",
+    "x": -1702.139,
+    "y": 146.247,
+    "z": 3404.083,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 786",
+    "x": -1656.389,
+    "y": 145.84,
+    "z": 3426.359,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 787",
+    "x": -1618.74,
+    "y": 132.713,
+    "z": 3386.474,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 788",
+    "x": -1654.067,
+    "y": 111.905,
+    "z": 3334.856,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 789",
+    "x": -1628.689,
+    "y": 104.677,
+    "z": 3285.802,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 790",
+    "x": -1546.152,
+    "y": 127.883,
+    "z": 3364.33,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 791",
+    "x": -1577.575,
+    "y": 165.759,
+    "z": 3377.316,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 792",
+    "x": -1567.38,
+    "y": 169.242,
+    "z": 3405.667,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 793",
+    "x": -1535.565,
+    "y": 167.863,
+    "z": 3403.181,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 794",
+    "x": -1504.647,
+    "y": 165.025,
+    "z": 3415.872,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 795",
+    "x": -1528.749,
+    "y": 189.831,
+    "z": 3435.914,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 796",
+    "x": -1507.09,
+    "y": 188.402,
+    "z": 3456.767,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 797",
+    "x": -1579.353,
+    "y": 192.819,
+    "z": 3492.928,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 798",
+    "x": -1553.312,
+    "y": 208.014,
+    "z": 3482.66,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 799",
+    "x": -1546.273,
+    "y": 217.714,
+    "z": 3522.988,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 800",
+    "x": -1659.919,
+    "y": 315.588,
+    "z": 3584.995,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 801",
+    "x": -1648.093,
+    "y": 320.211,
+    "z": 3617.173,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 802",
+    "x": -1637.646,
+    "y": 309.818,
+    "z": 3657.314,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 803",
+    "x": -1576.877,
+    "y": 275.175,
+    "z": 3668.082,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 804",
+    "x": -1546.104,
+    "y": 270.381,
+    "z": 3682.038,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 805",
+    "x": -1505.926,
+    "y": 249.182,
+    "z": 3690.566,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 806",
+    "x": -1476.937,
+    "y": 287.076,
+    "z": 3677.202,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 807",
+    "x": -1521.297,
+    "y": 272.736,
+    "z": 3642.165,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 808",
+    "x": -1489.288,
+    "y": 275.636,
+    "z": 3643.877,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 809",
+    "x": -1449.107,
+    "y": 331.163,
+    "z": 3644.982,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 810",
+    "x": -1405.396,
+    "y": 344.796,
+    "z": 3640.226,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 811",
+    "x": -1421.159,
+    "y": 339.543,
+    "z": 3610.956,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 812",
+    "x": -1422.301,
+    "y": 270.727,
+    "z": 3549.485,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 813",
+    "x": -1388.189,
+    "y": 265.095,
+    "z": 3558.012,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 814",
+    "x": -1361.822,
+    "y": 267.574,
+    "z": 3579.4,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 815",
+    "x": -1330.927,
+    "y": 268.211,
+    "z": 3580.481,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 816",
+    "x": -1300.379,
+    "y": 267.711,
+    "z": 3573.484,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 817",
+    "x": -1263.427,
+    "y": 261.938,
+    "z": 3560.863,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 818",
+    "x": -1262.614,
+    "y": 197.18,
+    "z": 3499.033,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 819",
+    "x": -1331.029,
+    "y": 203.309,
+    "z": 3521.928,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 820",
+    "x": -1415.884,
+    "y": 209.855,
+    "z": 3502.807,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 821",
+    "x": -1468.586,
+    "y": 253.5,
+    "z": 3449.509,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 822",
+    "x": -1440.578,
+    "y": 170.951,
+    "z": 3411.372,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 823",
+    "x": -1397.531,
+    "y": 131.71,
+    "z": 3398.847,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 824",
+    "x": -1331.219,
+    "y": 127.019,
+    "z": 3399.639,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 825",
+    "x": -1307.008,
+    "y": 127.646,
+    "z": 3426.706,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 826",
+    "x": -1367.167,
+    "y": 141.653,
+    "z": 3447.025,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 827",
+    "x": -1357.372,
+    "y": 183.756,
+    "z": 3476.687,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 828",
+    "x": -1331.264,
+    "y": 180.627,
+    "z": 3455.286,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 829",
+    "x": -1354.522,
+    "y": 173.689,
+    "z": 3338.624,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 830",
+    "x": -1313.728,
+    "y": 169.877,
+    "z": 3350.341,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 831",
+    "x": -1283.181,
+    "y": 182.874,
+    "z": 3326.978,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 832",
+    "x": -1295.245,
+    "y": 183.592,
+    "z": 3312.924,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 833",
+    "x": -1293.42,
+    "y": 188.6,
+    "z": 3283.825,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 834",
+    "x": -1289.194,
+    "y": 205.52,
+    "z": 3252.421,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 835",
+    "x": -1253.568,
+    "y": 237.801,
+    "z": 3319.638,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 836",
+    "x": -1234.328,
+    "y": 238.459,
+    "z": 3298.157,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 837",
+    "x": -1247.009,
+    "y": 238.34,
+    "z": 3268.474,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 838",
+    "x": -1215.587,
+    "y": 239.982,
+    "z": 3279.673,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 839",
+    "x": -1187.106,
+    "y": 282.236,
+    "z": 3246.203,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 840",
+    "x": -1164.389,
+    "y": 287.668,
+    "z": 3229.028,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 841",
+    "x": -1155.025,
+    "y": 279.762,
+    "z": 3177.511,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 842",
+    "x": -1126.588,
+    "y": 256.858,
+    "z": 3108.646,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 843",
+    "x": -1160.473,
+    "y": 242.748,
+    "z": 3086.32,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 844",
+    "x": -1185.331,
+    "y": 243.289,
+    "z": 3117.942,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 845",
+    "x": -1240.474,
+    "y": 213.719,
+    "z": 3070.172,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 846",
+    "x": -1238.907,
+    "y": 213.56,
+    "z": 3097.755,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 847",
+    "x": -1237.343,
+    "y": 219.794,
+    "z": 3140.245,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 848",
+    "x": -1229.402,
+    "y": 233.72,
+    "z": 3176.123,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 849",
+    "x": -1272.14,
+    "y": 202.481,
+    "z": 3161.833,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 850",
+    "x": -1283.54,
+    "y": 198.608,
+    "z": 3137.239,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 851",
+    "x": -1331.634,
+    "y": 217.763,
+    "z": 3041.083,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 852",
+    "x": -1331.259,
+    "y": 237.766,
+    "z": 3004.436,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 853",
+    "x": -1296.715,
+    "y": 233.368,
+    "z": 2978.069,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 854",
+    "x": -1359.675,
+    "y": 273.107,
+    "z": 2934.955,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 855",
+    "x": -1395.913,
+    "y": 277.355,
+    "z": 2920.102,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 856",
+    "x": -1401.135,
+    "y": 254.63,
+    "z": 2951.174,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 857",
+    "x": -1379.496,
+    "y": 187.579,
+    "z": 2903.188,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 858",
+    "x": -1325.206,
+    "y": 275.715,
+    "z": 2865.815,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 859",
+    "x": -1299.149,
+    "y": 284.175,
+    "z": 2839.774,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 860",
+    "x": -1363.819,
+    "y": 277.769,
+    "z": 2843.55,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 861",
+    "x": -1371.446,
+    "y": 270.881,
+    "z": 2800.596,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 862",
+    "x": -1411.93,
+    "y": 268.046,
+    "z": 2861.194,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 863",
+    "x": -1420.196,
+    "y": 258.033,
+    "z": 2830.173,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 864",
+    "x": -1452.166,
+    "y": 227.321,
+    "z": 2765.947,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 865",
+    "x": -1455.46,
+    "y": 204.134,
+    "z": 2740.803,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 866",
+    "x": -1506.147,
+    "y": 247.586,
+    "z": 2825.345,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 867",
+    "x": -1535.081,
+    "y": 220.365,
+    "z": 2782.291,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 868",
+    "x": -1591.592,
+    "y": 229.238,
+    "z": 2829.499,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 869",
+    "x": -1536.394,
+    "y": 243.387,
+    "z": 2857.357,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 870",
+    "x": -1477.431,
+    "y": 270.113,
+    "z": 2846.646,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 871",
+    "x": -1455.852,
+    "y": 247.782,
+    "z": 2934.422,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 872",
+    "x": -1420.808,
+    "y": 229.209,
+    "z": 2980.03,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 873",
+    "x": -1406.275,
+    "y": 238.294,
+    "z": 3049.136,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 874",
+    "x": -1326.272,
+    "y": 178.925,
+    "z": 3091.042,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 875",
+    "x": -1347.378,
+    "y": 178.267,
+    "z": 3167.611,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 876",
+    "x": -1299.719,
+    "y": 201.486,
+    "z": 3182.751,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 877",
+    "x": -1298.46,
+    "y": 200.097,
+    "z": 3223.91,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 878",
+    "x": -1344.221,
+    "y": 202.943,
+    "z": 3223.51,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 879",
+    "x": -1339.735,
+    "y": 202.762,
+    "z": 3247.237,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 880",
+    "x": -1332.086,
+    "y": 203.062,
+    "z": 3261.808,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 881",
+    "x": -1352.07,
+    "y": 202.405,
+    "z": 3253.406,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 882",
+    "x": -1370.299,
+    "y": 202.77,
+    "z": 3246.297,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 883",
+    "x": -1381.766,
+    "y": 177.607,
+    "z": 3217.514,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 884",
+    "x": -1412.76,
+    "y": 182.781,
+    "z": 3238.188,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 885",
+    "x": -1428.497,
+    "y": 187.543,
+    "z": 3272.105,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 886",
+    "x": -1466.077,
+    "y": 181.313,
+    "z": 3288.47,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 887",
+    "x": -1482.53,
+    "y": 174.261,
+    "z": 3326.888,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 888",
+    "x": -1512.668,
+    "y": 173.22,
+    "z": 3350.071,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 889",
+    "x": -1551.678,
+    "y": 174.103,
+    "z": 3286.351,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 890",
+    "x": -1487.017,
+    "y": 224.3,
+    "z": 3252.28,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 891",
+    "x": -1573.407,
+    "y": 209.734,
+    "z": 3230.401,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 892",
+    "x": -1579.353,
+    "y": 178.329,
+    "z": 3211.992,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 893",
+    "x": -1550.313,
+    "y": 205.587,
+    "z": 3187.337,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 894",
+    "x": -1514.949,
+    "y": 209.726,
+    "z": 3169.514,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 895",
+    "x": -1449.17,
+    "y": 217.577,
+    "z": 3167.23,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 896",
+    "x": -1381.772,
+    "y": 195.351,
+    "z": 3139.425,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 897",
+    "x": -1398.438,
+    "y": 212.788,
+    "z": 3101.778,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 898",
+    "x": -1423.841,
+    "y": 247.004,
+    "z": 3088.167,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 899",
+    "x": -1459.356,
+    "y": 233.228,
+    "z": 3136.21,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 900",
+    "x": -1490.193,
+    "y": 222.703,
+    "z": 3142.307,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 901",
+    "x": -1476.438,
+    "y": 227.423,
+    "z": 3107.244,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 902",
+    "x": -1494.358,
+    "y": 222.993,
+    "z": 3114.855,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 903",
+    "x": -1509.229,
+    "y": 229.544,
+    "z": 3109.728,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 904",
+    "x": -1508.239,
+    "y": 220.849,
+    "z": 3128.927,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 905",
+    "x": -1553.332,
+    "y": 213.167,
+    "z": 3141.351,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 906",
+    "x": -1596.5,
+    "y": 252.633,
+    "z": 3110.919,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 907",
+    "x": -1496.019,
+    "y": 279.13,
+    "z": 3049.693,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 908",
+    "x": -1464.9,
+    "y": 269.54,
+    "z": 3038.842,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 909",
+    "x": -1457.248,
+    "y": 265.949,
+    "z": 2993.071,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 910",
+    "x": -1490.017,
+    "y": 260.765,
+    "z": 2999.057,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 911",
+    "x": -1515.874,
+    "y": 279.665,
+    "z": 3020.458,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 912",
+    "x": -1575.796,
+    "y": 291.292,
+    "z": 3028.522,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 913",
+    "x": -1655.563,
+    "y": 226.684,
+    "z": 3033.353,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 914",
+    "x": -1587.522,
+    "y": 235.205,
+    "z": 2978.6,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 915",
+    "x": -1589.32,
+    "y": 231.592,
+    "z": 2950.552,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 916",
+    "x": -1628.182,
+    "y": 219.302,
+    "z": 2934.854,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 917",
+    "x": -1618.929,
+    "y": 219.475,
+    "z": 2889.113,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 918",
+    "x": -1646.526,
+    "y": 220.613,
+    "z": 2915.059,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 919",
+    "x": -1645.822,
+    "y": 236.231,
+    "z": 2826.351,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 920",
+    "x": -1674.712,
+    "y": 226.952,
+    "z": 2869.664,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 921",
+    "x": -1708.364,
+    "y": 235.239,
+    "z": 2888.176,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 922",
+    "x": -1700.055,
+    "y": 232.071,
+    "z": 2933.138,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 923",
+    "x": -1705.339,
+    "y": 225.816,
+    "z": 2973.582,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 924",
+    "x": -1734.619,
+    "y": 229.427,
+    "z": 2940.153,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 925",
+    "x": -1781.531,
+    "y": 232.739,
+    "z": 2966.601,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 926",
+    "x": -1822.14,
+    "y": 219.451,
+    "z": 2982.823,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 927",
+    "x": -1751.081,
+    "y": 181.054,
+    "z": 3013.078,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 928",
+    "x": -1705.852,
+    "y": 194.479,
+    "z": 3024.739,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 929",
+    "x": -1745.283,
+    "y": 185.259,
+    "z": 3052.275,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 930",
+    "x": -1723.51,
+    "y": 208.098,
+    "z": 3103.266,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 931",
+    "x": -1739.96,
+    "y": 203.86,
+    "z": 3120.306,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 932",
+    "x": -1720.851,
+    "y": 224.922,
+    "z": 3147.968,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 933",
+    "x": -1642.429,
+    "y": 177.798,
+    "z": 3132.786,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 934",
+    "x": -1595.226,
+    "y": 167.1,
+    "z": 3167.804,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 935",
+    "x": -1649.637,
+    "y": 105.447,
+    "z": 3190.898,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 936",
+    "x": -1666.918,
+    "y": 112.739,
+    "z": 3164.589,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 937",
+    "x": -1797.101,
+    "y": 96.818,
+    "z": 3128.027,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 938",
+    "x": -1852.092,
+    "y": 135.099,
+    "z": 3098.542,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 939",
+    "x": -1856.854,
+    "y": 217.491,
+    "z": 2962.189,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 940",
+    "x": -1880.487,
+    "y": 214.012,
+    "z": 2963.88,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 941",
+    "x": -1902.469,
+    "y": 206.316,
+    "z": 2994.283,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 942",
+    "x": -1948.224,
+    "y": 206.251,
+    "z": 2982.018,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 943",
+    "x": -1903.925,
+    "y": 193.345,
+    "z": 3119.613,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 944",
+    "x": -1934.399,
+    "y": 204.339,
+    "z": 3139.857,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 945",
+    "x": -1890.625,
+    "y": 199.71,
+    "z": 3168.291,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 946",
+    "x": -1863.054,
+    "y": 168.282,
+    "z": 3176.23,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 947",
+    "x": -1859.876,
+    "y": 154.917,
+    "z": 3268.753,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 948",
+    "x": -1862.837,
+    "y": 170.165,
+    "z": 3351.038,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 949",
+    "x": -1867.317,
+    "y": 177.628,
+    "z": 3321.205,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 950",
+    "x": -1914.999,
+    "y": 208.04,
+    "z": 3301.009,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 951",
+    "x": -1909.733,
+    "y": 207.31,
+    "z": 3247.439,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 952",
+    "x": -1890.794,
+    "y": 295.899,
+    "z": 3207.421,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 953",
+    "x": -1954.447,
+    "y": 221.018,
+    "z": 3248.584,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 954",
+    "x": -1955.926,
+    "y": 223.206,
+    "z": 3269.953,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 955",
+    "x": -1923.011,
+    "y": 216.962,
+    "z": 3276.818,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 956",
+    "x": -1951.077,
+    "y": 224.52,
+    "z": 3302.515,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 957",
+    "x": -1926.324,
+    "y": 247.34,
+    "z": 3340.56,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 958",
+    "x": -1955.605,
+    "y": 264.16,
+    "z": 3354.884,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 959",
+    "x": -1991.587,
+    "y": 280.443,
+    "z": 3330.246,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 960",
+    "x": -2014.805,
+    "y": 282.413,
+    "z": 3355.479,
+    "delay_ms": 0
+  },
+  {
+    "name": "Res SumeruRose 961",
+    "x": -1973.168,
+    "y": 294.015,
+    "z": 3409.542,
+    "delay_ms": 0
+  }
+]

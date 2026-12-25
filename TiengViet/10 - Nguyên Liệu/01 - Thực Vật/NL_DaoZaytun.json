@@ -1,0 +1,828 @@
+[
+  {
+    "name": "NL DaoZaytun 1",
+    "x": -1676.474,
+    "y": 452.203,
+    "z": 2221.397,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 2",
+    "x": -1661.613,
+    "y": 469.587,
+    "z": 2172.996,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 3",
+    "x": -1648.445,
+    "y": 497.593,
+    "z": 2158.987,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 4",
+    "x": -1353.868,
+    "y": 413.92,
+    "z": 1896.243,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 5",
+    "x": -1344.158,
+    "y": 417.477,
+    "z": 1908.341,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 6",
+    "x": -1295.51,
+    "y": 377.837,
+    "z": 1880.196,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 7",
+    "x": -1281.799,
+    "y": 371.258,
+    "z": 1926.687,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 8",
+    "x": -1306.087,
+    "y": 373.407,
+    "z": 1965.576,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 9",
+    "x": -1415.194,
+    "y": 324.391,
+    "z": 1995.836,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 10",
+    "x": -1416.523,
+    "y": 345.428,
+    "z": 2041.3,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 11",
+    "x": -1471.965,
+    "y": 357.288,
+    "z": 2040.836,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 12",
+    "x": -1679.293,
+    "y": 181.614,
+    "z": 2074.509,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 13",
+    "x": -1556.492,
+    "y": 151.808,
+    "z": 2162.378,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 14",
+    "x": -1551.922,
+    "y": 125.887,
+    "z": 2211.203,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 15",
+    "x": -1637.938,
+    "y": 120.827,
+    "z": 2296.516,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 16",
+    "x": -1364.263,
+    "y": 291.183,
+    "z": 2188.24,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 17",
+    "x": -1321.023,
+    "y": 282.089,
+    "z": 2189.67,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 18",
+    "x": -1288.373,
+    "y": 281.457,
+    "z": 2192.03,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 19",
+    "x": -1295.971,
+    "y": 241.004,
+    "z": 2217.734,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 20",
+    "x": -1098.511,
+    "y": 281.392,
+    "z": 2056.332,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 21",
+    "x": -1058.253,
+    "y": 263.175,
+    "z": 2052.101,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 22",
+    "x": -1101.653,
+    "y": 287.68,
+    "z": 2109.004,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 23",
+    "x": -1088.219,
+    "y": 282.968,
+    "z": 2129.218,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 24",
+    "x": -1137.587,
+    "y": 297.532,
+    "z": 2495.013,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 25",
+    "x": -888.987,
+    "y": 194.257,
+    "z": 2306.161,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 26",
+    "x": -900.825,
+    "y": 204.256,
+    "z": 2502.841,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 27",
+    "x": -870.786,
+    "y": 199.401,
+    "z": 2535.874,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 28",
+    "x": -820.965,
+    "y": 182.726,
+    "z": 2532.321,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 29",
+    "x": -1022.953,
+    "y": 229.891,
+    "z": 2563.643,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 30",
+    "x": -912.382,
+    "y": 209.932,
+    "z": 2609.87,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 31",
+    "x": -776.63,
+    "y": 221.495,
+    "z": 2681.78,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 32",
+    "x": -835.572,
+    "y": 202.148,
+    "z": 2733.926,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 33",
+    "x": -868.249,
+    "y": 205.146,
+    "z": 2771.369,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 34",
+    "x": -1003.956,
+    "y": 218.164,
+    "z": 2801.05,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 35",
+    "x": -1085.548,
+    "y": 237.993,
+    "z": 2838.222,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 36",
+    "x": -1124.299,
+    "y": 249.137,
+    "z": 2782.968,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 37",
+    "x": -1188.106,
+    "y": 275.095,
+    "z": 2880.085,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 38",
+    "x": -1031.945,
+    "y": 297.985,
+    "z": 2963.383,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 39",
+    "x": -1223.812,
+    "y": 241.523,
+    "z": 3182.518,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 40",
+    "x": -1455.85,
+    "y": 197.474,
+    "z": 3250.469,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 41",
+    "x": -1787.013,
+    "y": 109.97,
+    "z": 3209.445,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 42",
+    "x": -1869.37,
+    "y": 181.917,
+    "z": 3136.802,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 43",
+    "x": -1859.734,
+    "y": 179.449,
+    "z": 3151.104,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 44",
+    "x": -1887.603,
+    "y": 197.663,
+    "z": 3254.515,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 45",
+    "x": -1896.545,
+    "y": 212.653,
+    "z": 3274.987,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 46",
+    "x": -1805.007,
+    "y": 2.362,
+    "z": 3307.228,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 47",
+    "x": -1772.185,
+    "y": -3.391,
+    "z": 3313.999,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 48",
+    "x": -1755.858,
+    "y": 247.774,
+    "z": 2908.702,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 49",
+    "x": -1987.778,
+    "y": 236.292,
+    "z": 2725.507,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 50",
+    "x": -1733.407,
+    "y": 238.272,
+    "z": 2727.244,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 51",
+    "x": -1592.494,
+    "y": 216.848,
+    "z": 2775.116,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 52",
+    "x": -1525.538,
+    "y": 218.379,
+    "z": 2515.21,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 53",
+    "x": -1464.901,
+    "y": 210.333,
+    "z": 2511.651,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 54",
+    "x": -1542.568,
+    "y": 212.525,
+    "z": 2674.482,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 55",
+    "x": -1297.376,
+    "y": 273.493,
+    "z": 2597.908,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 56",
+    "x": -1340.34,
+    "y": 204.397,
+    "z": 2696.992,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 57",
+    "x": -1299.186,
+    "y": 277.032,
+    "z": 2887.927,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 58",
+    "x": -1508.786,
+    "y": 233.036,
+    "z": 2939.91,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 59",
+    "x": -1596.908,
+    "y": 279.226,
+    "z": 3027.594,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 60",
+    "x": -1606.737,
+    "y": 276.585,
+    "z": 3038.673,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 61",
+    "x": -1192.607,
+    "y": 222.74,
+    "z": 3065.786,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 62",
+    "x": -886.816,
+    "y": 66.573,
+    "z": 3212.484,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 63",
+    "x": -853.067,
+    "y": 49.142,
+    "z": 3195.616,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 64",
+    "x": -754.744,
+    "y": 216.39,
+    "z": 3098.97,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 65",
+    "x": -838.397,
+    "y": 300.072,
+    "z": 3155.477,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 66",
+    "x": -709.129,
+    "y": 255.854,
+    "z": 3356.41,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 67",
+    "x": -587.067,
+    "y": 239.663,
+    "z": 3261.045,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 68",
+    "x": -446.032,
+    "y": 175.379,
+    "z": 3177.139,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 69",
+    "x": -369.637,
+    "y": 239.315,
+    "z": 2892.074,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 70",
+    "x": -431.89,
+    "y": 240.235,
+    "z": 2863.698,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 71",
+    "x": -607.038,
+    "y": 201.77,
+    "z": 2875.447,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 72",
+    "x": -497.83,
+    "y": 214.85,
+    "z": 2572.683,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 73",
+    "x": -507.055,
+    "y": 162.45,
+    "z": 2553.848,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 74",
+    "x": -478.945,
+    "y": 216.789,
+    "z": 2319.27,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 75",
+    "x": -504.612,
+    "y": 277.191,
+    "z": 2242.935,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 76",
+    "x": -653.256,
+    "y": 286.998,
+    "z": 2188.416,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 77",
+    "x": -417.815,
+    "y": 314.944,
+    "z": 2096.258,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 78",
+    "x": -393.192,
+    "y": 284.145,
+    "z": 2188.25,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 79",
+    "x": -429.484,
+    "y": 214.333,
+    "z": 2318.457,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 80",
+    "x": -239.199,
+    "y": 245.298,
+    "z": 2258.639,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 81",
+    "x": -106.141,
+    "y": 328.64,
+    "z": 2231.609,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 82",
+    "x": 68.678,
+    "y": 429.32,
+    "z": 2009.164,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 83",
+    "x": -21.088,
+    "y": 271.198,
+    "z": 2405.066,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 84",
+    "x": -73.252,
+    "y": 269.048,
+    "z": 2504.614,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 85",
+    "x": -200.625,
+    "y": 224.274,
+    "z": 2548.551,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 86",
+    "x": -81.304,
+    "y": 162.949,
+    "z": 2560.196,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 87",
+    "x": -75.991,
+    "y": 275.242,
+    "z": 2721.845,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 88",
+    "x": 62.312,
+    "y": 197.099,
+    "z": 2746.892,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 89",
+    "x": 83.134,
+    "y": 248.664,
+    "z": 2801.488,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 90",
+    "x": 101.932,
+    "y": 248.998,
+    "z": 2798.034,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 91",
+    "x": 92.386,
+    "y": 249.274,
+    "z": 2836.026,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 92",
+    "x": 116.871,
+    "y": 250.12,
+    "z": 2841.295,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 93",
+    "x": 142.284,
+    "y": 251.616,
+    "z": 2781.85,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 94",
+    "x": 130.465,
+    "y": 252.352,
+    "z": 2505.949,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 95",
+    "x": 312.225,
+    "y": 360.061,
+    "z": 2535.69,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 96",
+    "x": 428.91,
+    "y": 286.358,
+    "z": 2146.288,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 97",
+    "x": 493.851,
+    "y": 307.259,
+    "z": 2019.536,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 98",
+    "x": 484.356,
+    "y": 305.37,
+    "z": 2138.668,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 99",
+    "x": 530.565,
+    "y": 314.719,
+    "z": 2468.563,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 100",
+    "x": 183.541,
+    "y": 274.147,
+    "z": 2876.14,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 101",
+    "x": 91.269,
+    "y": 270.865,
+    "z": 2979.374,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 102",
+    "x": -125.453,
+    "y": 237.125,
+    "z": 2983.243,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 103",
+    "x": -151.95,
+    "y": 260.094,
+    "z": 3149.711,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 104",
+    "x": -265.128,
+    "y": 244.219,
+    "z": 3377.097,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 105",
+    "x": -389.188,
+    "y": 268.885,
+    "z": 3377.132,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 106",
+    "x": -440.837,
+    "y": 182.19,
+    "z": 3551.057,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 107",
+    "x": -706.422,
+    "y": 236.466,
+    "z": 3670.331,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 108",
+    "x": -1134.254,
+    "y": 83.776,
+    "z": 3865.473,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 109",
+    "x": -1149.217,
+    "y": 186.573,
+    "z": 3626.368,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 110",
+    "x": -997.219,
+    "y": 198.461,
+    "z": 3618.65,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 111",
+    "x": -859.91,
+    "y": 213.623,
+    "z": 3601.881,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 112",
+    "x": -567.543,
+    "y": 163.706,
+    "z": 3589.999,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 113",
+    "x": -433.99,
+    "y": 198.123,
+    "z": 3801.187,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 114",
+    "x": -354.914,
+    "y": 225.36,
+    "z": 3664.291,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 115",
+    "x": -248.03,
+    "y": 248.127,
+    "z": 3549.277,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 116",
+    "x": -233.766,
+    "y": 238.589,
+    "z": 3522.734,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 117",
+    "x": -195.019,
+    "y": 260.467,
+    "z": 3456.922,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL DaoZaytun 118",
+    "x": -178.965,
+    "y": 241.495,
+    "z": 3753.153,
+    "delay_ms": 0
+  }
+]

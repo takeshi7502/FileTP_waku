@@ -1,0 +1,240 @@
+[
+  {
+    "name": "NL HatBoCongAnh 1",
+    "x": 1126.396,
+    "y": 321.205,
+    "z": -1359.81,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 2",
+    "x": 1139.669,
+    "y": 318.934,
+    "z": -1369.395,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 3",
+    "x": 1370.057,
+    "y": 274.016,
+    "z": -1674.781,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 4",
+    "x": 1466.287,
+    "y": 328.142,
+    "z": -2022.295,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 5",
+    "x": 1554.088,
+    "y": 258.546,
+    "z": -1693.317,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 6",
+    "x": 1680.796,
+    "y": 257.377,
+    "z": -1454.334,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 7",
+    "x": 1705.512,
+    "y": 263.604,
+    "z": -1272.744,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 8",
+    "x": 2093.863,
+    "y": 229.194,
+    "z": -1723.534,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 9",
+    "x": 2443.443,
+    "y": 290.505,
+    "z": -1567.952,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 10",
+    "x": 2988.017,
+    "y": 239.78,
+    "z": -1703.377,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 11",
+    "x": 2776.839,
+    "y": 269.276,
+    "z": -1189.702,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 12",
+    "x": 2594.892,
+    "y": 228.565,
+    "z": -1096.423,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 13",
+    "x": 2495.473,
+    "y": 213.893,
+    "z": -1282.328,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 14",
+    "x": 2486.719,
+    "y": 212.695,
+    "z": -1268.51,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 15",
+    "x": 2135.188,
+    "y": 223.503,
+    "z": -1194.491,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 16",
+    "x": 2195.351,
+    "y": 211.006,
+    "z": -943.077,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 17",
+    "x": 2242.117,
+    "y": 211.152,
+    "z": -973.677,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 18",
+    "x": 2247.953,
+    "y": 210.99,
+    "z": -930.537,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 19",
+    "x": 2322.507,
+    "y": 206.342,
+    "z": -969.256,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 20",
+    "x": 2369.57,
+    "y": 207.209,
+    "z": -902.874,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 21",
+    "x": 2317.978,
+    "y": 271.453,
+    "z": -754.293,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 22",
+    "x": 1929.959,
+    "y": 236.962,
+    "z": -959.84,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 23",
+    "x": 1932.774,
+    "y": 216.965,
+    "z": -666.487,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 24",
+    "x": 1696.96,
+    "y": 232.422,
+    "z": -534.229,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 25",
+    "x": 1928.648,
+    "y": 251.705,
+    "z": -446.936,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 26",
+    "x": 1967.475,
+    "y": 238.91,
+    "z": -388.581,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 27",
+    "x": 2058.123,
+    "y": 267.619,
+    "z": -382.575,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 28",
+    "x": 2327.374,
+    "y": 277.458,
+    "z": -354.617,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 29",
+    "x": 1687.43,
+    "y": 256.293,
+    "z": -100.413,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 30",
+    "x": 1651.467,
+    "y": 256.695,
+    "z": -89.099,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 31",
+    "x": 1667.203,
+    "y": 268.908,
+    "z": -53.659,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 32",
+    "x": 1637.355,
+    "y": 261.797,
+    "z": -70.257,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 33",
+    "x": 1649.301,
+    "y": 244.079,
+    "z": -167.488,
+    "delay_ms": 0
+  },
+  {
+    "name": "NL HatBoCongAnh 34",
+    "x": 1588.185,
+    "y": 240.989,
+    "z": -130.086,
+    "delay_ms": 0
+  }
+]

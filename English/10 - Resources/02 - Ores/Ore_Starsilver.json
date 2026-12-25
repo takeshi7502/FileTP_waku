@@ -1,0 +1,191 @@
+[
+  {
+    "name": "Ore Starsilver 1",
+    "x": 789.633,
+    "y": 328.56,
+    "z": -519.76,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 2",
+    "x": 1015.005,
+    "y": 347.542,
+    "z": -587.342,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 3",
+    "x": 1072.519,
+    "y": 381.0,
+    "z": -616.824,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 4",
+    "x": 1090.938,
+    "y": 381.594,
+    "z": -622.42,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 5",
+    "x": 1139.996,
+    "y": 273.034,
+    "z": -508.984,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 6",
+    "x": 1151.521,
+    "y": 273.429,
+    "z": -497.816,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 7",
+    "x": 1167.783,
+    "y": 274.704,
+    "z": -468.468,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 8",
+    "x": 1332.67,
+    "y": 291.493,
+    "z": -441.04,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 9",
+    "x": 1407.47,
+    "y": 269.897,
+    "z": -635.764,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 10",
+    "x": 1440.106,
+    "y": 284.495,
+    "z": -757.73,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 11",
+    "x": 1151.929,
+    "y": 407.641,
+    "z": -877.644,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 12",
+    "x": 1148.692,
+    "y": 406.897,
+    "z": -895.074,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 13",
+    "x": 1354.795,
+    "y": 347.303,
+    "z": -924.936,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 14",
+    "x": 1425.473,
+    "y": 284.065,
+    "z": -1017.808,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 15",
+    "x": 1386.805,
+    "y": 288.787,
+    "z": -1032.015,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 16",
+    "x": 1263.552,
+    "y": 275.756,
+    "z": -1174.76,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 17",
+    "x": 1098.825,
+    "y": 200.495,
+    "z": -1260.356,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 18",
+    "x": 936.418,
+    "y": 205.135,
+    "z": -1162.174,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 19",
+    "x": 731.224,
+    "y": 240.962,
+    "z": -1120.777,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 20",
+    "x": 635.992,
+    "y": 225.812,
+    "z": -810.469,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 21",
+    "x": 639.384,
+    "y": 201.738,
+    "z": -967.543,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 22",
+    "x": 674.23,
+    "y": 219.437,
+    "z": -1109.736,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 23",
+    "x": 675.136,
+    "y": 219.208,
+    "z": -1143.538,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 24",
+    "x": 679.931,
+    "y": 207.369,
+    "z": -1152.866,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 25",
+    "x": 570.244,
+    "y": 205.731,
+    "z": -1155.527,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 26",
+    "x": 564.979,
+    "y": 204.153,
+    "z": -1183.138,
+    "delay_ms": 0
+  },
+  {
+    "name": "Ore Starsilver 27",
+    "x": 565.505,
+    "y": 200.768,
+    "z": -1235.386,
+    "delay_ms": 0
+  }
+]
